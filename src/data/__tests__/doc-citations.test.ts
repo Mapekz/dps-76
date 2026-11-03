@@ -220,6 +220,7 @@ const IDENTIFIER_ALLOWLIST = new Set([
   'tsserver',
   'typescript',
   'ignorePatterns',
+  'packageManager',
   // @vitejs/plugin-react / oxc-transform-react option names, not repo code.
   'babel',
   'compilationMode',

@@ -27,9 +27,13 @@ Bun is the package manager and script runner (`bun install`, `bun run <script>`)
 npm, yarn, or pnpm. `package.json` lists every script. These are the parts a script name
 does not reveal.
 
-- Vite and `tsc` run under Node. Their shebangs make `bun run` delegate, and CI pins Node
-  24. Never run Vite under `bun --bun`; Vite 8's Rolldown bundler hits an open Bun N-API
-  bug ([oven-sh/bun#26388](https://github.com/oven-sh/bun/issues/26388)).
+- Vite and `tsc` run under Node. Their shebangs make `bun run` delegate. Never run Vite
+  under `bun --bun`; Vite 8's Rolldown bundler hits an open Bun N-API bug
+  ([oven-sh/bun#26388](https://github.com/oven-sh/bun/issues/26388)).
+- `package.json` is the only place the toolchain versions live. CI's setup actions read
+  Bun from `packageManager` and Node from `devEngines.runtime`, and the workflows carry
+  no version of their own, so bump the version there and nowhere else. Keep `@types/bun`
+  on the same release as `packageManager`.
 - TypeScript 7. `tsc` is the native Go binary and ships no `tsserver`, so editors need the
   dedicated TS7 language-server extension.
 - Vite 8 bundles Rolldown natively. Tailwind v4 via `@tailwindcss/vite`. Base URL is
