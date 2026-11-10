@@ -37,7 +37,7 @@ jobs:
       # `#!/usr/bin/env node` shebangs — `bun run` respects that shebang and
       # delegates to Node rather than the Bun runtime.
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           # Reads `devEngines.runtime` (AGENTS.md "Toolchain").
           node-version-file: package.json
@@ -47,7 +47,7 @@ jobs:
 
       # setup-bun caches the Bun binary but not installed dependencies.
       - name: Cache Bun install cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.bun/install/cache
           key: ${{ runner.os }}-bun-${{ hashFiles('bun.lock') }}
