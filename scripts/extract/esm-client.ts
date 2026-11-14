@@ -43,13 +43,20 @@ export interface EsmSource {
   resolveEdid(formId: string): Promise<string>;
 }
 
+/** A row cap as the CLI takes it: 0 (unlimited) becomes `all`. */
+function capArg(limit: number): string {
+  return limit === 0 ? 'all' : String(limit);
+}
+
 /**
  * Thin wrapper around the `esm` CLI (every subcommand is one-shot and
  * daemon-backed by default).
  *
  * Quirks handled here:
- * - `list()` defaults to an explicit large limit rather than `--limit 0`
- *   (unlimited) — no known reason it needs to now, just an established habit.
+ * - `list()` defaults to an explicit large limit rather than `--limit all`
+ *   — no known reason it needs to now, just an established habit.
+ * - A `limit` of 0 means unlimited here (as in `EsmSource`); the CLI spells
+ *   that `--limit all` and rejects 0, so `capArg` translates it.
  * - `search` requires "*" (not "") to match all records.
  * - `get` results are memo-cached per formid/edid — keyword and damage-type
  *   formids repeat across thousands of records.
@@ -75,7 +82,7 @@ export class EsmClient implements EsmSource {
 
   /** All records of a type (named or not). */
   async list(type: string, limit = 99999): Promise<EsmListRow[]> {
-    const out = await this.run(['list', '--type', type, '--limit', String(limit), '--json']);
+    const out = await this.run(['list', '--type', type, '--limit', capArg(limit), '--json']);
     return JSON.parse(out);
   }
 
@@ -84,7 +91,7 @@ export class EsmClient implements EsmSource {
     pattern: string,
     opts: { type?: string; searchIn?: 'edid' | 'name' | 'both'; limit?: number } = {},
   ): Promise<EsmListRow[]> {
-    const args = ['search', pattern, '--limit', String(opts.limit ?? 99999), '--json'];
+    const args = ['search', pattern, '--limit', capArg(opts.limit ?? 99999), '--json'];
     if (opts.type) args.push('--type', opts.type);
     if (opts.searchIn) args.push('--in', opts.searchIn);
     return JSON.parse(await this.run(args));
@@ -157,7 +164,7 @@ export class EsmClient implements EsmSource {
     const key = `${formId}:${depth}:${limit}:${type ?? ''}:${paths}`;
     let cached = this.refsCache.get(key);
     if (!cached) {
-      const args = ['refs', '--formid', formId, '--depth', String(depth), '--limit', String(limit)];
+      const args = ['refs', '--formid', formId, '--depth', String(depth), '--limit', capArg(limit)];
       if (type) args.push('--type', type);
       if (paths) args.push('--paths');
       args.push('--json');
