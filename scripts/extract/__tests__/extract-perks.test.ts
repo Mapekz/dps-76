@@ -543,7 +543,7 @@ describe('extractPerks (direct entry-point special cases, 2026-08-28)', () => {
             Effect: {
               'Effect Header': { 'Effect Type': { name: 'Entry Point' } },
               'Entry Point': {
-                'Entry Point': { name: 'Mod Add Bullet To Clip Chance' },
+                'Entry Point': { name: 'Mod Ammo Refund Spent Ammo' },
                 Function: { name: 'Set Value' },
               },
               Float: 21,
@@ -553,7 +553,7 @@ describe('extractPerks (direct entry-point special cases, 2026-08-28)', () => {
             Effect: {
               'Effect Header': { 'Effect Type': { name: 'Entry Point' } },
               'Entry Point': {
-                'Entry Point': { name: 'Mod Add Bullet To Clip Chance' },
+                'Entry Point': { name: 'Mod Ammo Refund Spent Ammo' },
                 Function: { name: 'Set Value' },
               },
               Float: 14,
@@ -572,7 +572,7 @@ describe('extractPerks (direct entry-point special cases, 2026-08-28)', () => {
     expect(family?.ranks[0].modifiers).toContainEqual(
       expect.objectContaining({ bucket: 'ammoFreeChance', op: 'ADD', value: 0.14 }),
     );
-    expect(result.unresolved.some((u) => u.includes('Mod Add Bullet To Clip Chance'))).toBe(false);
+    expect(result.unresolved.some((u) => u.includes('Mod Ammo Refund Spent Ammo'))).toBe(false);
   });
 
   it('Bandito01 EP141 → weaponMinRange + weaponMaxRange MUL_ADD 0.25', async () => {

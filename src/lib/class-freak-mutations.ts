@@ -9,7 +9,7 @@ import type { Modifier } from '@/types/modifiers';
  * (src/lib/diet-mutations.ts): each Class Freak rank's own PERK record
  * (ClassFreak01/02/03 — 0x00391F0E/0x00391F11/0x00391F12) carries one
  * "Mod Spell Magnitude" entry point (function Multiply Value, Float
- * 0.75/0.5/0.25) gated on EPAlchemyEffectHasKeyword(
+ * 0.75/0.5/0.25) gated on EPEffectHasKeyword(
  * AbilityTypeMutation_NegativeEffect 0x00391F0F) — "the negative effects of
  * your mutations are reduced by 25%" per rank. Each rank additionally gates
  * HasPerk(next rank)=0, so exactly one factor applies at a time.

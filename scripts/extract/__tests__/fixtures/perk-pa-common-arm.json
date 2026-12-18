@@ -23,7 +23,7 @@
           "Effect Header": { "Effect Type": { "value": 2, "name": "Entry Point" }, "Rank": 0 },
           "Entry Point": {
             "Entry Point": { "value": 51, "name": "Apply Combat Hit Spell" },
-            "Function": { "value": 10, "name": "Select Spell" },
+            "Function": { "value": 10, "name": "Cast Spell" },
             "Perk Condition Tab Count": 3
           },
           "Perk Conditions": [

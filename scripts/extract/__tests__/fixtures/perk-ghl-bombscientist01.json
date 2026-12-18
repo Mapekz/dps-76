@@ -44,7 +44,7 @@
             },
             "Function": {
               "value": 10,
-              "name": "Select Spell"
+              "name": "Cast Spell"
             },
             "Perk Condition Tab Count": 2
           },
@@ -163,7 +163,7 @@
             },
             "Function": {
               "value": 10,
-              "name": "Select Spell"
+              "name": "Cast Spell"
             },
             "Perk Condition Tab Count": 3
           },

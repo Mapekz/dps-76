@@ -295,7 +295,7 @@ const FOOD_SCALE_KEYWORD_EDIDS = new Set([
  * Effect-level gate on Class Freak's own perk ranks (ClassFreak01/02/03,
  * 0x00391F0E/0x00391F11/0x00391F12): each rank's "Mod Spell Magnitude"
  * ×0.75/×0.5/×0.25 applies to spell effects carrying this keyword
- * (EPAlchemyEffectHasKeyword 0x00391F0F). Every mutation "Reduce" MGEF
+ * (EPEffectHasKeyword 0x00391F0F). Every mutation "Reduce" MGEF
  * (Mutation_ReduceStrength & co.) carries it alongside the Detrimental flag —
  * both are required for the penalty tag (the keyword alone also sits on
  * non-stat UI-dummy effects).

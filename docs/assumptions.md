@@ -1331,13 +1331,13 @@ Extractor: `scripts/extract/normalize/mgef.ts` (`PERK_GRANT_ARCHETYPES` chase).
 
 ## LGN Retribution
 
-- **EP28 Mod Power Attack Damage + Select Spell** applies an HP/AP restore
+- **EP28 Apply Block Spell + Cast Spell** applies an HP/AP restore
   buff on block (SPEL LGN_RetributionBuffSpell01), not `powerAttackBonus`.
   **ESM-PROVEN** — note-only.
 
 ## Penetrating (mod_weapon_penetrating)
 
-- **EP105 Mod VATS Penetration Min Visibility** — projectile pierce-through
+- **EP105 Set Weapon Penetrates Actors** — projectile pierce-through
   (up to 3 targets), not enemy `armorPen`. **ESM-PROVEN** — note-only.
 
 ## Voice of Set robot shock proc

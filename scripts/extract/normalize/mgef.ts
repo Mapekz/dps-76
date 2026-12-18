@@ -75,7 +75,6 @@ export const ENTRY_POINT_BUCKETS: Record<string, Bucket> = {
   // ACTOR_VALUE_BUCKETS; folded together in effective-weapon.ts
   // buildEffectiveWeapon).
   'Mod Player Explosion Scale': 'explosionRadiusBonus',
-  'Mod Power Attack Damage': 'powerAttackBonus',
   // Percent-of-meter semantics (Critical Savvy SETs 85/70/55); see crit-meter.ts.
   'Mod VATS Critical Cost': 'critConsumption',
   'Mod VATS Critical Charge': 'critFill',
@@ -263,7 +262,7 @@ const STIMPAK_HEAL_TRIGGER_KEYWORD_EDIDS = new Set([
 const STIMPAK_HEAL_EXCLUDED_PERK_FORM_IDS = new Set(['0x006446B8', '0x008DC2CB']);
 
 function isChemKeywordRow(row: RawCondition): boolean {
-  return row.Function === 'EPAlchemyEffectHasKeyword' || row.Function === 'EPMagic_SpellHasKeyword';
+  return row.Function === 'EPEffectHasKeyword' || row.Function === 'EPMagic_SpellHasKeyword';
 }
 
 /**
@@ -279,7 +278,7 @@ function isChemKeywordRow(row: RawCondition): boolean {
  * Returns the target bucket plus `conditionRows` with the matched
  * keyword-gate rows REMOVED — they're now baked into the bucket choice.
  * Leaving them in would double-gate the modifier AND land as an
- * `{kind:'unresolved'}` condition (EPAlchemyEffectHasKeyword/
+ * `{kind:'unresolved'}` condition (EPEffectHasKeyword/
  * EPMagic_SpellHasKeyword have no other translateConditions case), which
  * would make the modifier permanently inert via `modifierHasEngineEffect`.
  * Any OTHER condition rows on the effect (Doctor's wornPieceCount tab,
@@ -1915,13 +1914,11 @@ export function resolveDirectEntryPointModifiers(
     };
   }
 
-  if (name === 'Mod Power Attack Damage' && functionName === 'Select Spell') {
+  if (name === 'Apply Block Spell' && functionName === 'Cast Spell') {
     return {
       handled: true,
       modifiers: [],
-      notes: [
-        `${perkLabel}: ${name} Select Spell — block-triggered sustain buff, not powerAttackBonus (docs/assumptions.md "LGN Retribution")`,
-      ],
+      notes: [`${perkLabel}: ${name} Cast Spell — block-triggered spell`],
     };
   }
 
@@ -1962,17 +1959,15 @@ export function resolveDirectEntryPointModifiers(
     };
   }
 
-  if (name === 'Mod VATS Penetration Min Visibility') {
+  if (name === 'Set Weapon Penetrates Actors') {
     return {
       handled: true,
       modifiers: [],
-      notes: [
-        `${perkLabel}: ${name} — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md "Penetrating (mod_weapon_penetrating)")`,
-      ],
+      notes: [`${perkLabel}: ${name} — projectile pierce-through (up to 3 targets)`],
     };
   }
 
-  if (name === 'Mod Add Bullet To Clip Chance' && functionName === 'Set Value') {
+  if (name === 'Mod Ammo Refund Spent Ammo' && functionName === 'Set Value') {
     // EP-211 (Nitro Fortunate magazine perk): percentage-point Float (21 → 21%).
     // Same sustain semantics as Tesla Science 5 / EP-172 free-ammo — a fired
     // round returned to the clip (`ammoFreeChance`), NOT `reloadSkipChance`

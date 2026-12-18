@@ -184,7 +184,7 @@ const PROPERTY_IGNORED = new Set([
   'AimModelConeSneakMultiplier',
   'AimModelConeIncreasePerShot',
   'AimModelConeDecreasePerSec',
-  'ZoomDataFOVMult',
+  'ZoomDataFOVMultA',
   'ZoomDataOverlay',
   'ZoomDataIsModFormID',
   'HitBehavior',

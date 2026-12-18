@@ -1679,7 +1679,7 @@ describe("translateGrantedPerk (Fracturer's Function-Type-5 onCripple proc, issu
                 'Effect Header': { 'Effect Type': { name: 'Entry Point' }, Rank: 1 },
                 'Entry Point': {
                   'Entry Point': { name: 'Apply Spell On Actor When Limb Crippled' },
-                  Function: { name: 'Select Spell' },
+                  Function: { name: 'Cast Spell' },
                 },
                 'Perk Conditions': perkConditions(
                   { tab: 0, rows: [eq('GetIsPlayer', 1, { 'Run On': 'Subject' })] },
@@ -1819,7 +1819,7 @@ describe('translateGrantedPerk (Circuit Breaker Function-Type-5 lastRound proc, 
       'Effect Header': { 'Effect Type': { name: 'Entry Point' }, Rank: 0 },
       'Entry Point': {
         'Entry Point': { name: 'Apply Combat Hit Spell' },
-        Function: { name: 'Select Spell' },
+        Function: { name: 'Cast Spell' },
       },
       'Perk Conditions': perkConditions(
         {
@@ -2047,7 +2047,7 @@ describe('translateGrantedPerk (Love Tap Function-Type-5 timed-buff gate, issue 
                 'Effect Header': { 'Effect Type': { name: 'Entry Point' }, Rank: 0 },
                 'Entry Point': {
                   'Entry Point': { name: 'Apply Combat Melee Spell' },
-                  Function: { name: 'Select Spell' },
+                  Function: { name: 'Cast Spell' },
                 },
                 'Function Type': { value: 5, name: 'Spell Item' },
                 Spell: SPEL_ID,
@@ -2245,7 +2245,7 @@ describe('stimpak-heal entry-point routing (Field Surgeon / Doctor / Healing Fac
 
   function stimpakKeywordOrGroup(formIds: string[]): RawCondition[] {
     return formIds.map((fid, i) => ({
-      Function: 'EPAlchemyEffectHasKeyword',
+      Function: 'EPEffectHasKeyword',
       'Parameter 1': fid,
       'Comparison Value': 1,
       Operator: 'Equal To',
@@ -2285,7 +2285,7 @@ describe('stimpak-heal entry-point routing (Field Surgeon / Doctor / Healing Fac
               1.67,
               perkConditions([
                 {
-                  Function: 'EPAlchemyEffectHasKeyword',
+                  Function: 'EPEffectHasKeyword',
                   'Parameter 1': KW.MEDIC,
                   'Comparison Value': 1,
                   Operator: 'Equal To',
@@ -2300,7 +2300,7 @@ describe('stimpak-heal entry-point routing (Field Surgeon / Doctor / Healing Fac
               0.6,
               perkConditions([
                 {
-                  Function: 'EPAlchemyEffectHasKeyword',
+                  Function: 'EPEffectHasKeyword',
                   'Parameter 1': KW.MEDIC,
                   'Comparison Value': 1,
                   Operator: 'Equal To',
@@ -2502,21 +2502,21 @@ describe('stimpak-heal entry-point routing (Field Surgeon / Doctor / Healing Fac
         'AND/OR': 'OR',
       },
       {
-        Function: 'EPAlchemyEffectHasKeyword',
+        Function: 'EPEffectHasKeyword',
         'Parameter 1': RAD,
         'Comparison Value': 1,
         Operator: 'Equal To',
         'AND/OR': 'OR',
       },
       {
-        Function: 'EPAlchemyEffectHasKeyword',
+        Function: 'EPEffectHasKeyword',
         'Parameter 1': DISEASE,
         'Comparison Value': 1,
         Operator: 'Equal To',
         'AND/OR': 'OR',
       },
       {
-        Function: 'EPAlchemyEffectHasKeyword',
+        Function: 'EPEffectHasKeyword',
         'Parameter 1': CHEM,
         'Comparison Value': 1,
         Operator: 'Equal To',
@@ -2553,9 +2553,9 @@ describe('stimpak-heal entry-point routing (Field Surgeon / Doctor / Healing Fac
         tabs: [
           [eq('EPMagic_SpellHasKeyword', 1, { 'Parameter 1': '0xMEAT' })],
           [
-            eq('EPAlchemyEffectHasKeyword', 1, { 'Parameter 1': '0xFOOD', 'AND/OR': 'OR' }),
-            eq('EPAlchemyEffectHasKeyword', 1, { 'Parameter 1': '0xHUNGER', 'AND/OR': 'OR' }),
-            eq('EPAlchemyEffectHasKeyword', 1, { 'Parameter 1': '0xHEALFOOD' }),
+            eq('EPEffectHasKeyword', 1, { 'Parameter 1': '0xFOOD', 'AND/OR': 'OR' }),
+            eq('EPEffectHasKeyword', 1, { 'Parameter 1': '0xHUNGER', 'AND/OR': 'OR' }),
+            eq('EPEffectHasKeyword', 1, { 'Parameter 1': '0xHEALFOOD' }),
           ],
         ],
       }),
@@ -2629,17 +2629,17 @@ describe('extraction pile-1 routes (2026-08-28)', () => {
   const H2H_KW = '0x00226453';
   const UNARMED_KW = '0x0005240E';
 
-  it('mod_weapon_NitroFortunate EP211 Mod Add Bullet To Clip Chance → ammoFreeChance ADD float/100', async () => {
+  it('mod_weapon_NitroFortunate EP211 Mod Ammo Refund Spent Ammo → ammoFreeChance ADD float/100', async () => {
     const perkFormId = '0x00844607';
     const nitroTab = (keyword: string) =>
       perkConditions({ tab: 0, rows: [eq('WornHasKeyword', 1, { 'Parameter 1': keyword })] });
     const nitroFortunatePerk = perkRecord(
       'mod_weapon_NitroFortunate',
-      entryPointEffect('Mod Add Bullet To Clip Chance', 'Set Value', {
+      entryPointEffect('Mod Ammo Refund Spent Ammo', 'Set Value', {
         'Perk Conditions': nitroTab('0x008445CC'),
         Float: 21,
       }),
-      entryPointEffect('Mod Add Bullet To Clip Chance', 'Set Value', {
+      entryPointEffect('Mod Ammo Refund Spent Ammo', 'Set Value', {
         'Perk Conditions': nitroTab('0x008445CB'),
         Float: 14,
       }),
@@ -2661,9 +2661,9 @@ describe('extraction pile-1 routes (2026-08-28)', () => {
     expect(result.modifiers).toContainEqual(
       expect.objectContaining({ bucket: 'ammoFreeChance', op: 'ADD', value: 0.14 }),
     );
-    expect(
-      result.notes.some((n) => n.includes('Mod Add Bullet To Clip Chance — not modeled')),
-    ).toBe(false);
+    expect(result.notes.some((n) => n.includes('Mod Ammo Refund Spent Ammo — not modeled'))).toBe(
+      false,
+    );
   });
 
   it('QuickHands01 EP182 Auto Fill Weapon Clip → reloadSkipChance ADD 0.06', async () => {
@@ -2885,7 +2885,7 @@ describe('extraction pile-1 routes (2026-08-28)', () => {
     );
   });
 
-  it('LGN_Retribution_Perk01 Mod Power Attack Damage Select Spell is note-only', async () => {
+  it('LGN_Retribution_Perk01 Apply Block Spell Cast Spell is note-only', async () => {
     const perkFormId = '0x005AE152';
     const result = await runGrantedPerk(
       fixtureClient({ [perkFormId]: lgnRetribution01 }),
@@ -2894,7 +2894,9 @@ describe('extraction pile-1 routes (2026-08-28)', () => {
       { edidByFormId: new Map([['0x005AF818', 'LGN_Retribution_Perk02']]) },
     );
     expect(result.modifiers.filter((m) => m.bucket === 'powerAttackBonus')).toEqual([]);
-    expect(result.notes.some((n) => n.includes('not powerAttackBonus'))).toBe(true);
+    expect(
+      result.notes.some((n) => n.includes('Apply Block Spell Cast Spell — block-triggered spell')),
+    ).toBe(true);
   });
 
   it('mod_weapon_penetrating EP105 is note-only (not armorPen)', async () => {
@@ -2904,7 +2906,12 @@ describe('extraction pile-1 routes (2026-08-28)', () => {
       'mod_custom_V63GatlingLaser_customName',
       perkFormId,
     );
-    expect(result.notes.some((n) => n.includes('not armorPen'))).toBe(true);
+    expect(result.modifiers.filter((m) => m.bucket === 'armorPen')).toEqual([]);
+    expect(
+      result.notes.some((n) =>
+        n.includes('Set Weapon Penetrates Actors — projectile pierce-through'),
+      ),
+    ).toBe(true);
   });
 
   it('MoM_VoiceofSetPerk EP51 shock spell → dotDamage with enemyType robot', async () => {
@@ -3246,7 +3253,7 @@ describe('resolveDirectEntryPointModifiers (condition-whitelist round K, 2026-08
   it('mod_weapon_NitroFortunate EP211 → ammoFreeChance via resolveDirectEntryPointModifiers', async () => {
     const { resolveDirectEntryPointModifiers } = await import('../normalize/mgef');
     const result = resolveDirectEntryPointModifiers({
-      epName: 'Mod Add Bullet To Clip Chance',
+      epName: 'Mod Ammo Refund Spent Ammo',
       functionName: 'Set Value',
       float: 21,
       conditionRows: [],

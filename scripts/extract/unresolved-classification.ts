@@ -17,6 +17,8 @@ export interface UnresolvedClassifiedSummary {
   byDisposition: Record<string, number>;
 }
 
+// Existing _meta.json files use the former ESM labels until the next extraction.
+// Match both spellings on the same rules so their dispositions stay aligned.
 export const unresolvedClassifications: UnresolvedClassification[] = [
   // ——— record-scoped rules (entry prefix = record edid) ———————————————————
   // Hostile Takeover event-scoped fortify toggles — event content, not player
@@ -229,7 +231,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // Daily Ops execute/weakness gates (Resilient mutation counter-mechanic):
   // a game mode the calculator does not represent.
   {
-    match: /condition: (?:HasSpell\(DailyOps_Mutation_Resilient\)=1|GetIsInDailyOps\(\)=1)/,
+    match: /condition: (?:HasSpell\(DailyOps_Mutation_Resilient\)=1|GetIsInDailyOps?\(\)=1)/,
     disposition: 'out-of-scope',
     reason: 'Daily Ops-mode execute gate; mode not modeled',
   },
@@ -290,7 +292,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // Reaper's, Quick Hands, etc. — is deliberately absent, pending fixes) ————
   {
     match:
-      /^unknown entry point: (?:Mod Item Weight|Mod Crafting Dupe Chance|Mod Item Spawn Count|Mod Crafting Return Quantity|Mod Crafting Creation Recipe Level|Mod Scrap Reward Mult|Mod ingredients harvested|Mod Workshop (?:Repair|Build) Cost|Mod Move Camp Cost|Mod (?:Buy|Sell) Prices|Mod Barter Charisma|Mod Charisma Challenge Chance|Mod Max Barter Currency|Mod Fast Travel Cost|Mod Item Repair (?:Mult|Condition)|Mod Item Condition Loss|Mod Damaged Condition Regen Delay|Mod Crafted Item Bonus Health)$/,
+      /^unknown entry point: (?:Mod Item Weight(?: Mult)?|Mod Crafting Dupe Chance|Mod Item Spawn Count|Mod Crafting Return Quantity|Mod Crafting Creation Recipe Level|Mod Scrap Reward Mult|Mod ingredients harvested|Mod Workshop (?:Repair|Build) Cost|Mod Move Camp Cost|Mod (?:Buy|Sell) Prices|Mod Barter Charisma|Mod Charisma Challenge Chance|Mod Max Barter Currency|Mod Fast Travel Cost|Mod Item Repair (?:Mult|Condition)|Mod Item Condition Loss|Mod Damaged Condition Regen Delay|Mod Crafted Item Bonus Health)$/,
     disposition: 'out-of-scope',
     reason: 'crafting/economy/item-condition entry point',
   },
@@ -313,13 +315,13 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   },
   {
     match:
-      /^unknown entry point: (?:Mod Addiction Chance|Mod Bleedout Time|Mod Breath Timer|Mod Falling Damage|Mod Rads (?:for Rad Health Max|to Health Mult|to Radshield Mult)|Set Rads To Health Mult|Mod Recovered Health|Mod Armor Rating|Mod Evasion Chance|Mod Percent Blocked|Mod Incoming (?:Battery|Explosion|Limb) Damage|Mod Incoming Spell (?:Duration|Magnitude)|Mod Incoming Stagger|Mod Typed Incoming (?:Spell Magnitude|Weapon Damage)|Mod Reflect Damage Chance|Mod Mine Explode Chance|Mod Sprint AP Drain Rate|Mod VATS Attacker Accuracy)$/,
+      /^unknown entry point: (?:Mod Addiction Chance|Mod Bleedout Time|Mod Breath Timer|Mod Falling Damage|Mod Rads (?:for Rad Health Max|to Health Mult|to Radshield Mult)|Set Rads To Health Mult|Mod Recovered Health|Mod Armor Rating|Mod Evasion Chance|Mod Percent Blocked|Mod Incoming (?:Battery|Explosion|Limb) Damage|Mod Incoming Spell (?:Duration|Magnitude)|Mod Incoming Stagger|Mod Typed Incoming (?:Spell Magnitude|Weapon Damage)|Mod Reflect Damage(?: Chance)?|Mod Mine Explode Chance|Mod Sprint AP Drain Rate|Mod VATS Attacker Accuracy)$/,
     disposition: 'out-of-scope',
     reason: 'player-defense/survival entry point (incoming damage, rads, evasion, bleedout)',
   },
   {
     match:
-      /^unknown entry point: (?:Mod Mysterious (?:Stranger|Savior) Chance|Set Team Medic|Set (?:Consume|Alt) Revive Item|Mod Commanded Actor Limit|Apply Friendly Hit Spell|Add Leveled List On Death|Apply On Death Spell|Apply On Kill Participation Spell|Set Can Explode Pants|Activate|Iron-Sights Activate|Mod Actor Grenade Speed Mult|Mod NPC Normalized (?:Level|Max level|Min Level)|Mod Body Part Damage Mult|Apply Weapon Swing Spell|Apply Weapon Attack Spell|Mod VATS Attack Action Points)$/,
+      /^unknown entry point: (?:Mod Mysterious (?:Stranger|Savior) Chance|Set Team Medic|Set (?:Consume|Alt) Revive Item|Mod Commanded Actor Limit|Apply Friendly Hit Spell|Add Leveled List On Death|Apply On Death Spell|Apply On Kill Participation Spell|Set Can Explode Pants|Activate|Iron-Sights Activate|Mod Actor Grenade Speed Mult|Mod NPC Normalized (?:Level|Max level|Min Level)|Mod Body Part Damage Mult|Apply (?:Revive|Weapon Swing) Spell|Apply Weapon Attack Spell|Mod VATS Attack Action Points)$/,
     disposition: 'out-of-scope',
     reason:
       'social/event/NPC-scaling/misc entry point (Swing=ally-heal carriers, Attack=Bullet Shield/event NPCs, Body Part=NPC boss encounters, VATS Attack AP=test/inert carriers — walked 2026-08-27)',
@@ -332,7 +334,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // point:` rules above already exclude — same reasoning, sibling phrasing.
   {
     match:
-      /: entry point (?:Mod Incoming (?:Explosion|Battery|Limb) Damage|Mod Sprint AP Drain Rate|Mod Item Weight|Mod Incoming Stagger|Mod Addiction Chance|Mod Item Condition Loss|Mod Percent Blocked|Mod VATS Attack Action Points|Mod Power Attack Action Points|Mod Spell (?:Magnitude|Duration)|Mod Actor Scope Stability|Mod Incoming Spell (?:Duration|Magnitude)|Mod Evasion Chance|Mod Armor Rating|Mod Recovered Health|Mod Breath Timer|Mod Bleedout Time|Mod Falling Damage) — not modeled/,
+      /: entry point (?:Mod Incoming (?:Explosion|Battery|Limb) Damage|Mod Sprint AP Drain Rate|Mod Item Weight(?: Mult)?|Mod Incoming Stagger|Mod Addiction Chance|Mod Item Condition Loss|Mod Percent Blocked|Mod VATS Attack Action Points|Mod Power Attack Action Points|Mod Spell (?:Magnitude|Duration)|Mod Actor Scope Stability|Mod Incoming Spell (?:Duration|Magnitude)|Mod Evasion Chance|Mod Armor Rating|Mod Recovered Health|Mod Breath Timer|Mod Bleedout Time|Mod Falling Damage) — not modeled/,
     disposition: 'out-of-scope',
     reason:
       'defense/survival/QoL entry point via the OMOD-grant chase; same names excluded in the unknown-entry-point rules above',
@@ -692,11 +694,12 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
     reason:
       'Voice of Set description-mod chase notes; base +20% modeled, Eye of Ra gated on armor loadout',
   },
-  // Penetrating / Nitro VATS pierce-through visibility notes (not armorPen).
+  // Penetrating / Nitro projectile pierce-through.
   {
-    match: /Mod VATS Penetration Min Visibility — VATS pierce-through visibility/,
+    match:
+      /(?:Set Weapon Penetrates Actors — projectile pierce-through|Mod VATS Penetration Min Visibility — VATS pierce-through visibility)/,
     disposition: 'out-of-scope',
-    reason: 'VATS pierce-through visibility entry point; not armorPen (docs/assumptions.md)',
+    reason: 'projectile pierce-through has no armorPen modifier (docs/assumptions.md)',
   },
   // Chameleon/Nocturnal invisibility gates, bleedout gates, gun-state gates.
   {
@@ -749,11 +752,12 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
     disposition: 'out-of-scope',
     reason: 'unmeasured script-set timed damage bonus; no ESM-derivable magnitude',
   },
-  // Nailer block-triggered sustain — not powerAttackBonus (docs/assumptions.md).
+  // Nailer casts a spell on block.
   {
-    match: /perk NailerPerk: Mod Power Attack Damage Select Spell — block-triggered sustain buff/,
+    match:
+      /perk NailerPerk: (?:Apply Block Spell Cast Spell — block-triggered spell|Mod Power Attack Damage Select Spell — block-triggered sustain buff)/,
     disposition: 'out-of-scope',
-    reason: 'Nailer block-triggered sustain buff; not a powerAttackBonus contributor',
+    reason: 'Nailer applies a spell on block with no powerAttackBonus contribution',
   },
   // Self-targeted damage note (Xerxo's etc.).
   {
@@ -844,7 +848,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // Chem/bubblegum spell-magnitude and alchemy-keyword gates.
   {
     match:
-      /perk (?:PerkBubblegumSlowHungerThirstPerk|Magazine_Backwoodsman(?:06|07|08)Perk|FirecrackerWhiskeyBurnEnemies|WST_Backpack_(?:Relief|Pillager)_Perk|W05_mod_BackPack_Effect_Relief): (?:OR-group|EPAlchemyEffectHasKeyword|EPMagic_SpellHasKeyword|HasKeyword\(ObjectType)/,
+      /perk (?:PerkBubblegumSlowHungerThirstPerk|Magazine_Backwoodsman(?:06|07|08)Perk|FirecrackerWhiskeyBurnEnemies|WST_Backpack_(?:Relief|Pillager)_Perk|W05_mod_BackPack_Effect_Relief): (?:OR-group|EP(?:Alchemy)?EffectHasKeyword|EPMagic_SpellHasKeyword|HasKeyword\(ObjectType)/,
     disposition: 'out-of-scope',
     reason: 'chem/brew/backpack alchemy-keyword or spell-magnitude gate; survival/QoL side',
   },
@@ -871,7 +875,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // implementation (Gun Fu splash/blitz siblings already routed elsewhere).
   {
     match:
-      /^unknown entry point: (?:Mod VATS Blitz (?:Dmg Bonus Dist|Max Distance)|Set VATS Blitz Max Dmg Mult|Mod VATS Splash Damage(?: Radius)?|Mod Typed Weapon Attack Damage|Mod Projectile Bounce Count|Apply Combat Melee Spell|Apply Combat Hit Spell(?: Taken)?|Apply Spell On Actor When Limb Crippled|Mod Power Attack Action Points|Mod Bashing Damage|Mod Chain Damage Falloff)$/,
+      /^unknown entry point: (?:Mod VATS Blitz (?:Dmg Bonus Dist|Max Distance)|Set VATS Blitz Max Dmg Mult|Mod (?:Melee|VATS) Splash Damage(?: Radius)?|Mod Typed Weapon Attack Damage|Mod Projectile Bounce Count|Apply Combat Melee Spell|Apply Combat Hit Spell(?: Taken)?|Apply Spell On Actor When Limb Crippled|Mod Power Attack Action Points|Mod Bashing Damage|Mod Chain (?:Explosive Effectiveness|Damage Falloff))$/,
     disposition: 'resolve-pending',
     reason: 'damage-relevant entry point identified in esm-sync sweep; pending engine wiring',
   },
@@ -890,12 +894,12 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
   // Sibling phrasing for unknown EPs on granted-perk chase rows.
   {
     match:
-      /: entry point (?:Mod VATS Blitz (?:Dmg Bonus Dist|Max Distance)|Set VATS Blitz Max Dmg Mult|Mod VATS Splash Damage(?: Radius)?|Mod Typed Weapon Attack Damage|Mod Projectile Bounce Count|Mod Power Attack Action Points|Mod Bashing Damage|Mod Chain Damage Falloff) — not modeled/,
+      /: entry point (?:Mod VATS Blitz (?:Dmg Bonus Dist|Max Distance)|Set VATS Blitz Max Dmg Mult|Mod (?:Melee|VATS) Splash Damage(?: Radius)?|Mod Typed Weapon Attack Damage|Mod Projectile Bounce Count|Mod Power Attack Action Points|Mod Bashing Damage|Mod Chain (?:Explosive Effectiveness|Damage Falloff)) — not modeled/,
     disposition: 'resolve-pending',
     reason: 'damage-relevant entry point via OMOD-grant chase; pending engine wiring',
   },
   {
-    match: /: entry point Mod VATS Player AP On Kill Chance — not modeled/,
+    match: /: entry point Mod VATS Player AP On Kill(?: Chance)? — not modeled/,
     disposition: 'deferred-with-issue',
     issue: '#89',
     reason: 'AP-refund-on-kill entry point; deferred pending enemy TTK modeling',
@@ -1017,7 +1021,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
     reason: 'spell duration/magnitude entry point on chem/consumable plumbing; survival/QoL side',
   },
   {
-    match: /^unknown entry point: Mod VATS Player AP On Kill Chance$/,
+    match: /^unknown entry point: Mod VATS Player AP On Kill(?: Chance)?$/,
     disposition: 'deferred-with-issue',
     issue: '#89',
     reason: 'AP-refund-on-kill entry point; deferred pending enemy TTK modeling',

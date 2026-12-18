@@ -22,7 +22,7 @@
         "Effect": {
           "Effect Header": { "Effect Type": { "value": 2, "name": "Entry Point" }, "Rank": 0 },
           "Entry Point": {
-            "Entry Point": { "value": 105, "name": "Mod VATS Penetration Min Visibility" },
+            "Entry Point": { "value": 105, "name": "Set Weapon Penetrates Actors" },
             "Function": { "value": 2, "name": "Add Value" },
             "Perk Condition Tab Count": 2
           },

@@ -63,6 +63,25 @@ describe('classifyUnresolved', () => {
     expect(result.unclassified).toEqual(['TotallyUnknown_edid', 'AlsoUnknown']);
   });
 
+  it('keeps cached and current ESM labels on the same rules without hiding a lost refund', () => {
+    const cached = [
+      'unknown entry point: Mod VATS Splash Damage Radius',
+      'condition: GetIsInDailyOps()=1',
+      'perk NailerPerk: Mod Power Attack Damage Select Spell — block-triggered sustain buff',
+    ];
+    const current = [
+      'unknown entry point: Mod Melee Splash Damage Radius',
+      'condition: GetIsInDailyOp()=1',
+      'perk NailerPerk: Apply Block Spell Cast Spell — block-triggered spell',
+    ];
+    const lost = 'unknown entry point: Mod Ammo Refund Spent Ammo';
+    const result = classifyUnresolved([...cached, ...current, lost]);
+    expect(result.unclassified).toEqual([lost]);
+    for (const [index, entry] of cached.entries()) {
+      expect([...result.classified.values()]).toContainEqual([entry, current[index]]);
+    }
+  });
+
   it('classifies the seeded HTO rule against default rules', () => {
     const htoRule = unresolvedClassifications[0]!;
     const result = classifyUnresolved(['HTO_crFortifyDamage_test']);

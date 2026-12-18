@@ -25,8 +25,8 @@
         "Effect": {
           "Effect Header": { "Effect Type": { "value": 2, "name": "Entry Point" }, "Rank": 0 },
           "Entry Point": {
-            "Entry Point": { "value": 28, "name": "Mod Power Attack Damage" },
-            "Function": { "value": 10, "name": "Select Spell" },
+            "Entry Point": { "value": 28, "name": "Apply Block Spell" },
+            "Function": { "value": 10, "name": "Cast Spell" },
             "Perk Condition Tab Count": 3
           },
           "Perk Conditions": [
