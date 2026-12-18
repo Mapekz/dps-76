@@ -399,6 +399,34 @@ describe('isCarrierAccounted', () => {
     expect(info['benign-cosmetic-swap']).toBe(1);
   });
 
+  for (const name of [
+    'Mod Chain Explosive Effectiveness',
+    'Set Consecutive Hits Timer',
+    'Mod Killstreak Duration',
+  ]) {
+    it(`flags an unaccounted ability with ${name}`, async () => {
+      const client = auditClient({
+        '0xPERK': stubRecord('PERK', '0xPERK', 'AbilityPerk', {
+          Effects: [
+            {
+              Effect: {
+                'Effect Header': { 'Effect Type': { name: 'Entry Point' } },
+                'Entry Point': { 'Entry Point': { name } },
+              },
+            },
+          ],
+        }),
+      });
+      const { findings } = await auditTier3Carriers(
+        'Carrier',
+        [{ key: 'ability:0xPERK', label: 'Ability 0xPERK' }],
+        { notes: [], modifiers: [], unresolved: [] },
+        { client },
+      );
+      expect(findings.map((finding) => finding.kind)).toEqual(['silent-drop']);
+    });
+  }
+
   it('routes silent non-damage ability carriers to silent-nondamage info', async () => {
     const client = createInMemoryEsmSource({
       records: {

@@ -683,7 +683,7 @@ export function isCosmeticEnchantmentRecord(recordId: string, detail?: string): 
 const DEFENSIVE_EP_RE =
   /\b(incoming|resist|defense|survival|disease|cure|hunger|thirst|rads|heal|carry weight|ap regen|sneak detection|detection)\b/i;
 const OFFENSIVE_EP_RE =
-  /\b(crit|damage|weapon|explosion|sneak attack|limb|vats|power attack|consecutive hit|ammo|reload|gun-fu|blitz|bash|bashing|outgoing|attack)\b/i;
+  /\b(crit|damage|weapon|explosion|explosive|sneak attack|limb|vats|power attack|consecutive hits?|killstreak|ammo|reload|gun-fu|blitz|bash|bashing|outgoing|attack)\b/i;
 
 function isOffensiveEntryPoint(name: string): boolean {
   if (DEFENSIVE_EP_RE.test(name)) return false;

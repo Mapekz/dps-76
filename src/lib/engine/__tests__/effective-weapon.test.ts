@@ -75,6 +75,16 @@ describe('buildEffectiveWeapon with real OMOD data', () => {
   const fixer = getWeapons('pts')['CombatRifle_Fixer'];
   const receiver = getOmodById('pts', 'mod_CombatRifle_Receiver_Damage-Auto')!;
 
+  for (const [magazine, chance] of [
+    ['mod_Nitro_Magazine_Fortunate4', 0.21],
+    ['mod_Nitro_Magazine_Fortunate6', 0.14],
+  ] as const) {
+    it(`applies the EP211 ammo refund once for ${magazine}`, () => {
+      const { weapon } = effective(getWeapons('pts')['Nitro'], [getOmodById('pts', magazine)!]);
+      expect(weapon.ammoFreeChance).toBeCloseTo(chance, 10);
+    });
+  }
+
   it('the receiver is offered in the Fixer receiver slot', () => {
     const slots = getOmodSlots('pts', fixer);
     const receiverSlot = slots.find((s) => s.slot === 'ap_gun_Receiver');

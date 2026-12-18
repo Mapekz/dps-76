@@ -17,8 +17,9 @@ export interface UnresolvedClassifiedSummary {
   byDisposition: Record<string, number>;
 }
 
-// Existing _meta.json files use the former ESM labels until the next extraction.
-// Match both spellings on the same rules so their dispositions stay aligned.
+// Keep the November _meta.json dispositions until the next data sync. Then
+// retire the old names for EP 28, 67, 80, 105, 107, 117, 158, 160 and 212,
+// the stale EP 211 rules, and the GetIsInDailyOps and EPAlchemyEffectHasKeyword aliases.
 export const unresolvedClassifications: UnresolvedClassification[] = [
   // ——— record-scoped rules (entry prefix = record edid) ———————————————————
   // Hostile Takeover event-scoped fortify toggles — event content, not player
@@ -324,7 +325,7 @@ export const unresolvedClassifications: UnresolvedClassification[] = [
       /^unknown entry point: (?:Mod Mysterious (?:Stranger|Savior) Chance|Set Team Medic|Set (?:Consume|Alt) Revive Item|Mod Commanded Actor Limit|Apply Friendly Hit Spell|Add Leveled List On Death|Apply On Death Spell|Apply On Kill Participation Spell|Set Can Explode Pants|Activate|Iron-Sights Activate|Mod Actor Grenade Speed Mult|Mod NPC Normalized (?:Level|Max level|Min Level)|Mod Body Part Damage Mult|Apply (?:Revive|Weapon Swing) Spell|Apply Weapon Attack Spell|Mod VATS Attack Action Points)$/,
     disposition: 'out-of-scope',
     reason:
-      'social/event/NPC-scaling/misc entry point (Swing=ally-heal carriers, Attack=Bullet Shield/event NPCs, Body Part=NPC boss encounters, VATS Attack AP=test/inert carriers — walked 2026-08-27)',
+      'social/event/NPC-scaling/misc entry point (Revive=ally-heal carriers, Attack=Bullet Shield/event NPCs, Body Part=NPC boss encounters, VATS Attack AP=test/inert carriers — walked 2026-08-27)',
   },
 
   // ——— batch 4: tail-walk sweep (every entry below ESM-walked 2026-08-28;
