@@ -15,38 +15,79 @@ the newest `Data/<YYYYMMDD>/SeventySix.esm` per new shell.
 Read `Data/notes/<old>_to_<new>/diff.json` and census the record types
 YOURSELF (don't trust prose): count WEAP/PERK/MGEF/OMOD/SPEL/LGDI/INNR/CURV/
 GLOB/GMST/AMMO/ARMO/LVLI/COBJ/KYWD entries. Also diff
-`Data/<old|new>/misc/curvetables` (byte-compare) and check
-`work/strings-diff.json`. This predicts the whole extract diff in minutes —
-a CELL/QUST/RACE-only churn is a re-save, not a content patch. Check the
-comprehensive.md `zzz_` cut-marker section per the 20260724 lesson.
+`Data/<old|new>/misc/curvetables` (byte-compare) and check the changed text in
+`work/text-changes.jsonl` (`work/strings-diff.json` in older folders; with
+neither, the `Name` and `Description` changes in `diff.json`). This predicts the
+whole extract diff in minutes — a CELL/QUST/RACE-only churn is a re-save, not a
+content patch. Read `patch-summary.md` in the same folder: its gear, combat and
+"Cut / Vaulted" sections are an independent list to check the extracted values
+against after §2. The notes folder covers one dump step. If the last committed
+sync is older than `<old>`, read each step in between.
 
 ## 1. Baselines, then extract
 
+Regenerate the baseline from HEAD every time. `_meta.json` is gitignored: it can
+be missing, belong to another dump, or come from an `--only` run, which keeps the
+old `counts` but replaces `unresolved` with that run's entries.
+
 ```bash
-cp src/data/pts/generated/_meta.json /tmp/meta-<old>.json   # gitignored — only baseline
-bun run audit:inert --mode pts > /tmp/inert-before.txt
-bun run extract --mode pts          # ~3.5 min warm; --esm only if FO76_ESM_PATH is stale
+git log --oneline -3 --grep='extract 20' --grep='sync 20'   # names <old>, the dump HEAD was synced from
+(
+  set -eu -o pipefail                # stop at the first failure; never clean up a worktree this run didn't make
+  repo=$PWD
+  esm=$(realpath ../Data/<old>/SeventySix.esm)
+  base=$(realpath "$(mktemp -d ../dps-76-baseline.XXXXXX)")
+  echo "baseline: $base"
+  git worktree add --detach "$base/tree" HEAD
+  cd "$base/tree"
+  bun install --frozen-lockfile
+  bun run extract --mode pts --esm "$esm"
+  bun run audit:inert --mode pts > "$base/inert-before.txt"
+  cp src/data/pts/generated/_meta.json "$base/meta.json"
+  git diff src/data/pts/generated > "$base/esm-build.diff"   # caused by the esm build, not the patch
+  git -C "$repo" worktree remove --force "$base/tree"
+)
 ```
 
-A shell opened before the snapshot landed still has the old `FO76_ESM_PATH`.
-`esm daemon stop` is needed only after loose sidecar (curvetable) changes.
+Go on only if that block exits 0. The checks below read `meta.json` and
+`inert-before.txt` from the printed folder; delete it at the end. Then extract
+the new dump (~20 s warm, ~1.5 min on its first `esm` run):
+
+```bash
+bun run extract --mode pts
+```
+
+A shell opened before the snapshot landed still has the old `FO76_ESM_PATH`;
+pass `--esm` there.
 
 ## 2. Review checkpoints, in order
 
 | checkpoint | pass condition |
 |---|---|
 | `_meta.json` | `esmDate` == new snapshot; `counts` deltas explained; `unresolved` **set-diff vs baseline** (see below) |
+| `git diff --stat src/data/pts/generated/` | no whole-file churn in `bodyparts`, `npcs`, `healing` or `constants` unless the patch notes explain it — otherwise suspect decoder drift (below) |
 | `bun run extract:diff` | weapons/omods roster+visibility churn all explained (covers ONLY those two files — `git diff --stat src/data/pts/generated/` for the rest) |
 | `bun run vet:weapons` | exit 0, else adjudicate via the **weapon-vetting** skill |
-| `bun run wire-dict:build -- --dry-run` | no RENAMED/MISSING, else decide; removals: delete the id key AND add to `acknowledgedRemovals` (test requires both). MISSING also hides same-FormID edid renames (the builder resolves FormIDs from current data only): map each via HEAD's generated `formId` → `esm get` → new edid, and rename the key in place. A rename that also moves `attachPointEdid` is re-homed at decode (`readWeapon`) |
+| `bun run wire-dict:build -- --dry-run`, then `bun run wire-dict:build` | no RENAMED/MISSING in the dry run, else decide. The real run writes the ADDED ids; a second dry run then reports no changes. Removals: delete the id key AND add to `acknowledgedRemovals` (test requires both). MISSING also hides same-FormID edid renames (the builder resolves FormIDs from current data only): map each via HEAD's generated `formId` → `esm get` → new edid, and rename the key in place. A rename that also moves `attachPointEdid` is dropped from old links with a warning (`readWeapon`): check whether the record was repurposed, and add no migration during alpha |
 | `bun run audit:records` | tier-1/2 clean; tier-3 findings adjudicated (see §4) |
 | `bun run audit:inert --mode pts` diff | badge-count moves explained |
+
+**Decoder drift.** A form-version bump (`header.form_version` in `esm get
+--json`) can move fields the `esm` schema does not know about yet; values then
+decode from the wrong offset without an error. A field that is right in the §1
+baseline and wrong only on the new dump is drift. Fix it in
+`FO76-Tools/esm/schema/fo76.overrides.json`, gated by form version, and
+rebuild. Never patch it here. 20261217 moved form version 211 → 215 and
+widened the body-part flags; `extract-bodyparts.ts` now stops on that
+signature. Entry-point and function labels also change when the decoder is
+corrected, so an unresolved line that is only a rename needs its rule updated,
+not a second rule.
 
 **The unresolved set-diff is the fastest truth** about what a dump or an
 extractor change actually did:
 
 ```bash
-bun -e 'const a=JSON.parse(require("fs").readFileSync("/tmp/meta-<old>.json","utf8")).unresolved;
+bun -e 'const a=JSON.parse(require("fs").readFileSync("<baseline>/meta.json","utf8")).unresolved;
 const b=JSON.parse(require("fs").readFileSync("src/data/pts/generated/_meta.json","utf8")).unresolved;
 const sa=new Set(a),sb=new Set(b);
 console.log("GONE:",a.filter(x=>!sb.has(x)).length,"NEW:",b.filter(x=>!sa.has(x)).length);
@@ -59,19 +100,25 @@ b.filter(x=>!sa.has(x)).slice(0,40).forEach(x=>console.log(" +",x))'
 (dispositions: `out-of-scope` / `resolve-pending` / `deferred-with-issue` +
 `#issue`). The run report prints classified/unclassified; the checked-in
 remainder test (unresolved-classification.test.ts) fails when a NEW gap
-appears — that failure is the signal a patch added something unhandled.
+appears — that failure is the signal a patch added something unhandled. It
+reads the gitignored `_meta.json`, so it passes without checking anything in CI.
 
 - A NEW unclassified entry = walk it (**esm-walk** skill — run its
   "Effect-graph reachability" checklist FIRST: root-refs + consumer check
   before any modeling verdict), then either fix extraction or add a rule
   with the evidence in its comment. Never a blanket
   rule over a live class (e.g. `archetype Script`) — new members must keep
-  surfacing.
+  surfacing. For one record, match the whole entry: a rule that stops at the
+  record or perk name also hides the next patch's new effect on it.
+- "Zero magnitude, no curve" does not mean the effect does nothing. When the
+  effect's own Actor Value is a player counter, the game can read the bonus off
+  that counter; compare the item text with the AV pass-through in `mgef.ts`.
 - Validate rules with a harness run; a zero-match rule = wrong matcher or
   already-resolved entries — delete it.
-- Two distinct backlogs, don't conflate: `_meta.unresolved` = extractor
-  DROPPED it; `audit:inert`'s unresolved-condition census = modifier KEPT
-  but its condition never fires.
+- Two backlogs: `_meta.unresolved` = something the extractor could not
+  translate; `audit:inert`'s unresolved-condition census = modifier KEPT but
+  its condition never fires. They overlap, but neither contains the other
+  (Bodyguards' teammate condition is only in the census), so compare both.
 
 ## 4. Round-trip auditor
 
@@ -126,6 +173,8 @@ bun run typecheck && bun run test`. Test-file isolation is mandatory;
 ## 7. Landing
 
 One commit per coherent round, in the form `docs/agents/commits.md` gives.
+Generated data goes in its own trailing commit whose subject names the dump
+(`data(pts): sync 20261217`), which is how the next cycle finds its baseline.
 Other sessions may share the working tree and index, so stage only this
 round's files and check `git show --stat` after each commit. After a push,
 watch the CI run until it is green.
@@ -137,15 +186,22 @@ watch the CI run until it is green.
   pending a hits-taken model.
 - #89 AP-refund-on-kill (Grim Reaper's Sprint, Combo-Breaker, SlugBuster,
   bulletStormOnKill) — pending enemy TTK.
-- Crusader SCOPE slot: kept on purpose. In 20261026 no record opens
-  `ap_gun_Scope` (its template still lists Iron Sights), and the user expects
-  Bethesda to restore it. Re-check on the next dump.
+- Weapon heat (20261217): USER-CONFIRMED working in game, not modeled, so the
+  V63 Laser Carbine, Gauss Minigun and Melting Point read low. Needs the rate
+  units and overheat behavior measured first — docs/assumptions.md "Deliberate
+  non-modeling".
+- Fallen Deputy's Pack uniques (20261217): Firestorm (fire-only penetration),
+  Crimson Branch (bleed on a critical hit) and Deep Breath (AP leech) are
+  `resolve-pending`, each with the missing engine piece in its rule.
+- Drifter armor bonuses (`mod_custom_Drifter_*`, 20261217) sit on
+  `ap_customName`, which the armor picker does not offer.
 - #98 V63-Z Custom slot families (Stormcutter, 20260914+) — pending
   per-hit/crit/VATS proc triggers and cross-slot HasPerk gates.
-- P62 resolved in 20261026: the Drifter content shipped as Hideouts (HIDE_)
-  and the P62 legendaries (Ruiner's & co) were cut to DEL_/zzz_. If a
-  Ruiner's ever reappears, recheck its `wholeDamage ADD 500` gates before
-  any forceVisible rescue.
+- P62 resolved in 20261026: the Drifter content shipped as Hideouts (HIDE_).
+  Its weapons were renamed in 20261217: Splinter → Foxfire, Tempest → Trencher,
+  Chaos Engine → Cauldron. The P62 legendaries (Ruiner's & co) were cut to
+  DEL_/zzz_. If a Ruiner's ever reappears, recheck its `wholeDamage ADD 500`
+  gates before any forceVisible rescue.
 - Eye of Ra toggle: DONE (ADR-0024, ab8f507). Lady Killer/Black Widow:
   USER-CONFIRMED cut FO4 holdovers, permanently out of scope (ae9a6ef).
   Grenade roster: deferred post-release with the per-throw-framing design

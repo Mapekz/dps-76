@@ -7,7 +7,7 @@ description: Keep the vetted weapon roster in check after an ESM sync. Use when 
 
 The picker's weapon list is **vetted**: every visible entry was adjudicated
 (2026-07-12 pass) and pinned in `src/data/vetted-weapons.ts`
-(`VETTED_WEAPON_IDS`, 143 entries against a 282-record `weapons.json`),
+(`VETTED_WEAPON_IDS`, 143 entries against a 305-record `weapons.json`),
 enforced by `src/data/__tests__/weapons.test.ts`. A fresh extraction only
 requires reviewing the **delta**, not re-vetting the whole roster.
 
@@ -21,11 +21,10 @@ requires reviewing the **delta**, not re-vetting the whole roster.
    curve-driven legendary effects extract with 0 modifiers. If the new dump
    lacks it, copy from the previous dump's `misc/curvetables` (tier tables
    rarely change) and note the copy — or re-run the curvetable dump step.
-   The daemon caches the loose-file view — `esm-cli` skill covers the
-   `esm daemon stop` requirement after adding curvetables.
+   The next `esm` call picks up added curvetables.
 2. `bun run extract --esm <dump> --mode pts` then `bun run extract:diff` — review
    record-level changes (real balance changes vs extraction artifacts;
-   `Data/notes/<old>_to_<new>/comprehensive.md` says which records the patch
+   `Data/notes/<old>_to_<new>/patch-summary.md` says which records the patch
    actually touched, if that diff pipeline has been run for this sync).
 3. `bun run vet:weapons` — prints newly-visible entries (with red-flag
    heuristics), dropped entries (with their exclusion bucket + obtainability
