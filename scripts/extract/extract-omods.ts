@@ -11,6 +11,7 @@ import {
   ARMOR_PENETRATION_AV,
   FALLBACK_AVIF_ROUTES,
   MOD_ARMOR_PEN_ENCH,
+  NO_OP_FLAG_AVIFS,
   ENCH_POWER_ARMOR_COMMON_ARM,
   PA_RUSTY_KNUCKLES_AV,
   UNARMED_ENERGY_DAMAGE_AV,
@@ -237,13 +238,9 @@ const PROPERTY_IGNORED = new Set([
   'MinWeaponDrawTime',
   'ModelSwap',
   'NPCAmmoList',
-  // 'OverheatRateDown'/'OverheatRateUp' — overheat is broken in-game (V63
-  // carbine / gauss minigun), deliberately unmodeled. WEAP.Data carries
-  // Overheat's own fields (MinOverheatIdle, etc.) alongside the charging
-  // FPS/FPDM fields that extract-weapons.ts reads; the two mechanics are
-  // structural neighbors despite only charging being modeled.
-  'OverheatRateDown',
-  'OverheatRateUp',
+  // NOTE: the 'Overheat*' properties are deliberately absent, so they stay in
+  // the unresolved report until heat is modeled (docs/assumptions.md
+  // "Deliberate non-modeling").
   // NOTE: 'OverrideProjectile' is handled explicitly below (Lobber Barrel /
   // Polar Lobber launcher-hazard chase), not ignored.
   'SecondaryDamage',
@@ -273,13 +270,10 @@ const PROPERTY_IGNORED = new Set([
 // only — obtainability derivation is the real gate.
 //
 // NOTE (2026-07-12): `p62_` was REMOVED from this list — it's a real content
-// prefix (The Drifter boss encounter + its unique drops' legendary effects:
-// Splinter/Chaos Engine/Tempest's SpecialEffect mods, PLUS a whole family of
-// unrelated new legendaries — Rebounders, Crusaders, Metabolic, Brutalists,
-// Satiated, SightSeers, Ruiners, OverLoaders, Voltaic, StaggerProof — all
-// verified present in the 20260702 dump with real Names), not a dev/test
-// prefix. It was silently dropping all of them pre-obtainability; found while
-// chasing Splinter's Onslaught contribution (docs/assumptions.md "Onslaught").
+// prefix: the 20260702 dump used it for the Drifter encounter's drops and for
+// a family of new legendaries (Rebounders, Crusaders, Metabolic, Brutalists,
+// Satiated, SightSeers, Ruiners, OverLoaders, Voltaic, StaggerProof), all with
+// real Names. It was silently dropping all of them pre-obtainability.
 //
 // NOTE (2026-07-12): `sdow_` was REMOVED for the same reason as `p62_` — it's
 // a real content prefix (the Severing 4★ legendary, fishing-rod mods, Slasher
@@ -439,9 +433,9 @@ const NON_CRAFT_SLOT_RE = /appearance|paint|skin|customname|item_description|mat
  * by crafting/learning a real recipe — a bare weapon/armor-template ride is
  * NOT a grant path for them. `hasGrantingCobj` is the exact positive signal:
  * every shipped legendary mod's co_mod_* COBJ has the OMOD as its Created
- * Object; the unfinished "Locked" (mod_Legendary_Weapon4_Guns_Locked) instead
- * has a shell COBJ that produces nothing and stays obtainable only by riding
- * HuntingRifle's template. Gated in the verdict loop below (2026-07-15);
+ * Object; the unfinished "Locked" (mod_Legendary_Weapon4_Guns_Locked, cut in
+ * 20261217) instead had a shell COBJ that produced nothing and was reachable
+ * only by riding HuntingRifle's template. Gated in the verdict loop below (2026-07-15);
  * the generic classifier's WEAP/ARMO-ride rule stays correct for non-legendary
  * mods.
  */
@@ -842,6 +836,7 @@ async function translateActorValuesProperty(
       // Composed via enchModArmorPenetration → ModArmorPenetrationPerk chase.
       return;
     }
+    if (NO_OP_FLAG_AVIFS.has(avEdid)) return;
     const flatValue = prop.value2;
     const curvePoints = prop.curvePoints;
     // Bug fix (2026-07-16): this used to collapse every non-MUL_ADD

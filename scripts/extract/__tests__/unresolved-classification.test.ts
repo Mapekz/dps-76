@@ -63,23 +63,32 @@ describe('classifyUnresolved', () => {
     expect(result.unclassified).toEqual(['TotallyUnknown_edid', 'AlsoUnknown']);
   });
 
-  it('keeps cached and current ESM labels on the same rules without hiding a lost refund', () => {
-    const cached = [
-      'unknown entry point: Mod VATS Splash Damage Radius',
-      'condition: GetIsInDailyOps()=1',
-      'perk NailerPerk: Mod Power Attack Damage Select Spell — block-triggered sustain buff',
-    ];
+  it('classifies current ESM labels without hiding a lost refund', () => {
     const current = [
       'unknown entry point: Mod Melee Splash Damage Radius',
       'condition: GetIsInDailyOp()=1',
       'perk NailerPerk: Apply Block Spell Cast Spell — block-triggered spell',
     ];
     const lost = 'unknown entry point: Mod Ammo Refund Spent Ammo';
-    const result = classifyUnresolved([...cached, ...current, lost]);
+    const result = classifyUnresolved([...current, lost]);
     expect(result.unclassified).toEqual([lost]);
-    for (const [index, entry] of cached.entries()) {
-      expect([...result.classified.values()]).toContainEqual([entry, current[index]]);
-    }
+  });
+
+  it('surfaces a new effect on a 20261217 unique whose current gaps are classified', () => {
+    const current = [
+      'mod_Custom_Crybaby: perk mod_Custom_Crybaby_Perk: MGEF CrybabyEffect archetype Script — needs override',
+      'mod_Custom_Crybaby: perk mod_Custom_Crybaby_Perk: HasActiveMagicEffect(CrybabyEffect) Equal To 1',
+      'mod_custom_Drifter_ArmRight_2: perk mod_custom_Drifter_VATAccKillstreak_Perk: entry point Mod VATS Hit Chance uses Multiply 1 + Actor Value Mult — skipped',
+      'mod_custom_Drifter_LegRight_1: MGEF mod_custom_HPRegen_Effect: zero magnitude, no curve — script/scaled, needs override',
+    ];
+    const changed = [
+      'mod_Custom_Crybaby: perk mod_Custom_Crybaby_Perk: GetLastHitCritical()=1',
+      'mod_Custom_Crybaby: perk mod_Custom_Crybaby_Perk: MGEF AbPerkFortifyDmgAll: zero magnitude, no curve — script/scaled, needs override',
+      'mod_custom_Drifter_ArmRight_2: perk mod_custom_Drifter_VATAccKillstreak_Perk: GetLastHitCritical()=1',
+      'mod_custom_Drifter_LegRight_1: MGEF mod_custom_HPRegen_Effect: curve with unmapped input AV 0x00000001 — needs override',
+      'mod_Custom_CorpseStacker: perk mod_Custom_CorpseStacker_Perk: MGEF AbPerkFortifyDmgWeakSpot: curve with unmapped input AV 0x00000001 — needs override',
+    ];
+    expect(classifyUnresolved([...current, ...changed]).unclassified).toEqual(changed);
   });
 
   it('classifies the seeded HTO rule against default rules', () => {

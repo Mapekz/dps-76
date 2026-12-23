@@ -31,6 +31,7 @@ export function effect(overrides: Partial<SpellEffect> = {}): SpellEffect {
     conditionRows: [],
     curvePoints: null,
     curveInputAv: null,
+    hasCurveTable: false,
     magnitudeGlobal: null,
     cooldownDurationSec: null,
     area: null,

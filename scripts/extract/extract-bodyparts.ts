@@ -99,6 +99,19 @@ function toCandidatePart(raw: RawPart, conditionPartsOnly: boolean): CandidatePa
   };
 }
 
+/**
+ * Form version 215 widened the part `Flags` field. An `esm` build with the old
+ * layout reads every later field from the wrong offset, so each part comes back
+ * as `Torso` (value 0) with a wrong multiplier. Stop rather than write that.
+ */
+function assertPartTypesDecoded(rawParts: RawPart[]): void {
+  if (rawParts.length > 1 && rawParts.every((p) => p.Data?.['Part Type']?.value === 0)) {
+    throw new Error(
+      'BPTD parts all decode as Torso: this esm build predates the form version 215 part layout. Update esm and re-extract.',
+    );
+  }
+}
+
 export interface BodyPartsNormalized {
   parts: GeneratedBodyPart[];
   /** Distinct crippable Actor Values — the game-true limb count (a shared condition across named zones, e.g. Titan's Chest+Belly, counts once). */
@@ -110,7 +123,9 @@ export function bptdToParts(
   bptdFields: unknown,
   opts: { conditionPartsOnly?: boolean } = {},
 ): BodyPartsNormalized {
-  const candidates = collectRawParts(bptdFields)
+  const rawParts = collectRawParts(bptdFields);
+  assertPartTypesDecoded(rawParts);
+  const candidates = rawParts
     .map((raw) => toCandidatePart(raw, opts.conditionPartsOnly ?? false))
     .filter((p): p is CandidatePart => p !== null);
 

@@ -38,6 +38,17 @@ describe('bptdToParts', () => {
     expect(crippableLimbCount).toBe(5);
   });
 
+  it('throws when every part decodes as Torso (esm build without the form version 215 layout)', () => {
+    const torso = (name: string) => ({
+      'Part Name': name,
+      Data: { 'Part Type': { name: 'Torso', value: 0 }, 'Damage Mult': 1, 'Actor Value': '0x1' },
+    });
+    expect(() => bptdToParts({ Parts: [torso('Head'), torso('Left Arm')] })).toThrow(
+      'form version 215',
+    );
+    expect(bptdToParts({ Parts: [torso('Core')] }).parts).toHaveLength(1);
+  });
+
   it('Storm Goliath: 9 parts including the Actor-Value-tracked Back Panel weak point, Glass now crippable', () => {
     const { parts, crippableLimbCount } = bptdToParts((stormGoliath as { fields: unknown }).fields);
     expect(parts).toHaveLength(9);

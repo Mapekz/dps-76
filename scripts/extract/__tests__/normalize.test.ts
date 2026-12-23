@@ -228,7 +228,7 @@ describe('translate (flat AV routes → one modifier)', () => {
       modifiers: [addMod('armorPenFlat', 25)],
     },
     {
-      name: 'still routes the same MGEF shape Self-delivered to damageResistGain with negated magnitude (Barbarian/Rooted-style self-buff regression: mag 25 → −25)',
+      name: 'still routes the same MGEF shape Self-delivered to damageResistGain with negated magnitude (Rooted-style self-buff regression: mag 25 → −25)',
       avEdid: 'DamageResist',
       mgef: { archetype: 'Peak Value Modifier', detrimental: true },
       effect: { magnitude: 25 },
@@ -931,22 +931,37 @@ describe('translate (silent-drop guard for unrouted AVs)', () => {
   }
 });
 
-describe('translate (AV pass-through — Barbarian/Mind Over Matter, 2026-08-03)', () => {
-  // AbPerkFortifyStrength/AbPerkFortifyIntelligence shape: Peak Value
-  // Modifier, magnitude 0, no curve table, effect-level Actor Value =
-  // killStreak (0x00000399).
-  const passThroughRows: Array<{ name: string; av: string; avEdid: string; bucket: Bucket }> = [
+describe('translate (AV pass-through — Barbarian/Mind Over Matter/Corpse Stacker)', () => {
+  // AbPerkFortifyStrength/AbPerkFortifyIntelligence/AbPerkFortifyDmgWeakSpot
+  // shape: Peak Value Modifier, magnitude 0, no curve table, effect-level Actor
+  // Value = killStreak (0x00000399).
+  const passThroughRows: Array<{
+    name: string;
+    av: string;
+    avEdid: string;
+    bucket: Bucket;
+    curveScale: number;
+  }> = [
     {
       name: 'a zero-magnitude SPECIAL-fortify effect on the killStreak AV becomes an identity killStreak curve',
       av: '0xSTR',
       avEdid: 'Strength',
       bucket: 'specialStrength',
+      curveScale: 1,
     },
     {
       name: 'applies the same pass-through to Intelligence (Mind Over Matter)',
       av: '0xINT',
       avEdid: 'Intelligence',
       bucket: 'specialIntelligence',
+      curveScale: 1,
+    },
+    {
+      name: 'reads weak-point damage as one percent per kill (Corpse Stacker)',
+      av: '0xWEAK',
+      avEdid: 'STAT_DmgVsWeakSpot',
+      bucket: 'weakpointBonus',
+      curveScale: 0.01,
     },
   ];
 
@@ -971,7 +986,7 @@ describe('translate (AV pass-through — Barbarian/Mind Over Matter, 2026-08-03)
               { x: 10, y: 10 },
             ],
           },
-          curveScale: 1,
+          curveScale: row.curveScale,
           conditions: [],
         },
       ]);
@@ -979,11 +994,11 @@ describe('translate (AV pass-through — Barbarian/Mind Over Matter, 2026-08-03)
   }
 
   const keepsNoteRows = [
-    // Same magnitude/curve/AV shape as Barbarian, but routed to a non-SPECIAL
-    // bucket — mirrors Legendary_Armor_OvereaterAddValue (hungerThirstTier
+    // Same magnitude/curve/AV shape as Barbarian, but routed to a bucket no item
+    // text confirms — mirrors Legendary_Armor_OvereaterAddValue (hungerThirstTier
     // AV), where an identity pass-through would be wrong.
     {
-      name: 'a zero-magnitude NON-SPECIAL effect on the killStreak AV keeps the "needs override" note (no blanket rule)',
+      name: 'a zero-magnitude effect with no confirmed bucket on the killStreak AV keeps the "needs override" note (no blanket rule)',
       av: '0xHUNGER',
       avEdid: 'HungerThirstTier',
       curveInputAv: '0x00000399',
@@ -994,13 +1009,31 @@ describe('translate (AV pass-through — Barbarian/Mind Over Matter, 2026-08-03)
       avEdid: 'Intelligence',
       curveInputAv: '0x00356A14',
     },
+    {
+      name: 'an effect whose Curve Table points could not be read keeps the note (Sole Survivor 0x00915475)',
+      av: '0xWEAK',
+      avEdid: 'STAT_DmgVsWeakSpot',
+      curveInputAv: '0x00000399',
+      hasCurveTable: true,
+    },
+    {
+      name: 'a plain Value Modifier keeps the note',
+      av: '0xWEAK',
+      avEdid: 'STAT_DmgVsWeakSpot',
+      curveInputAv: '0x00000399',
+      archetype: 'Value Modifier',
+    },
   ];
 
   for (const row of keepsNoteRows) {
     it(row.name, () => {
       const r = translate(
-        mgef({ actorValue: row.av, archetype: 'Peak Value Modifier' }),
-        effect({ magnitude: 0, curveInputAv: row.curveInputAv }),
+        mgef({ actorValue: row.av, archetype: row.archetype ?? 'Peak Value Modifier' }),
+        effect({
+          magnitude: 0,
+          curveInputAv: row.curveInputAv,
+          hasCurveTable: row.hasCurveTable ?? false,
+        }),
         noRoutes,
         new Map([[row.av, row.avEdid]]),
       );
@@ -1011,17 +1044,17 @@ describe('translate (AV pass-through — Barbarian/Mind Over Matter, 2026-08-03)
     });
   }
 
-  it('EnableKillStreak is a documented no-op skip, not a "no route for AV" note', () => {
+  // Magnitude 0 is how the Drifter leg mods write the flag (20261217).
+  it.each([1, 0])('EnableKillStreak at magnitude %d is a documented no-op skip', (magnitude) => {
     const enableKillStreakEdids = new Map<string, string>([['0xEKS', 'EnableKillStreak']]);
     const r = translate(
       mgef({ actorValue: '0xEKS' }),
-      effect({ magnitude: 1 }),
+      effect({ magnitude }),
       noRoutes,
       enableKillStreakEdids,
       { noteUnroutedAvs: true },
     );
-    expect(r.modifiers).toHaveLength(0);
-    expect(r.notes.some((n) => n.includes('no route for AV'))).toBe(false);
+    expect(r).toMatchObject({ modifiers: [], notes: [] });
   });
 });
 

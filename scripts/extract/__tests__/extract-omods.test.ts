@@ -1078,6 +1078,7 @@ describe('extractOmods (legendary-crafting obtainability gate, 2026-07-15)', () 
 function makeBulletStormStubClient(): EsmSource {
   const minStacksAvFormId = '0x00919957';
   const onKillAvFormId = '0x00924DB9';
+  const killStreakAvFormId = '0x0080B56A';
   const minStacksOmodFormId = '0x00DEC003';
   const onKillOmodFormId = '0x00DEC004';
   return omodClient({
@@ -1115,6 +1116,12 @@ function makeBulletStormStubClient(): EsmSource {
               'Value 1': onKillAvFormId,
               'Value 2': 1.0,
             },
+            {
+              'Function Type': { name: 'ADD' },
+              Property: { name: 'ActorValues' },
+              'Value 1': killStreakAvFormId,
+              'Value 2': 1.0,
+            },
           ],
         },
       },
@@ -1127,6 +1134,12 @@ function makeBulletStormStubClient(): EsmSource {
     [onKillAvFormId]: {
       header: { signature: 'AVIF', form_id: onKillAvFormId },
       editor_id: 'EnableAmmoSpenderOnKill',
+      fields: {},
+    } as unknown as EsmRecord,
+    // A flag Cauldron writes directly (20261217): skipped, never noted.
+    [killStreakAvFormId]: {
+      header: { signature: 'AVIF', form_id: killStreakAvFormId },
+      editor_id: 'EnableKillStreak',
       fields: {},
     } as unknown as EsmRecord,
   });
@@ -1157,7 +1170,8 @@ describe('extractOmods (Bullet Storm ActorValues — AmmoSpenderMinStacks/Enable
       expect.objectContaining({ bucket: 'bulletStormOnKill', op: 'SET', value: 1 }),
     );
     expect(omod!.modifiers.find((m) => m.bucket === 'bulletStormOnKill')?.op).not.toBe('ADD');
-    expect(omod!.notes).not.toContain('ActorValues on EnableAmmoSpenderOnKill — unmapped');
+    expect(omod!.modifiers).toHaveLength(1);
+    expect(omod!.notes).toEqual([]);
   });
 });
 

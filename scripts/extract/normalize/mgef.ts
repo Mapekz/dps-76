@@ -81,9 +81,9 @@ export const ENTRY_POINT_BUCKETS: Record<string, Bucket> = {
   // Onslaught (2026-07-12): EP190 "Mod Max Consecutive Hits Allowed" (Add
   // Value) ADDs a flat contribution to the shared stack cap — identical
   // entry point across every contributor (Guerrilla/Gunslinger Expert+Master
-  // PERK-direct; Furious/Pounder's/Splinter's via the granted-perk chase).
+  // PERK-direct; Furious/Pounder's via the granted-perk chase).
   'Mod Max Consecutive Hits Allowed': 'onslaughtMaxStacks',
-  // EP189 "Mod Damage on Consecutive Hits" (Furious/Pounder's/Splinter's,
+  // EP189 "Mod Damage on Consecutive Hits" (Furious/Pounder's,
   // function "Add Actor Value Mult"): per-stack dbm. The plain bucket lookup
   // here only supplies the target bucket — `translateGrantedPerk` special-
   // cases this entry point's function to append the `stacks:onslaught`
@@ -136,11 +136,9 @@ export const ENTRY_POINT_BUCKETS: Record<string, Bucket> = {
   // `translateGrantedPerk` below (`MUL_ADD (float − 1)`) handles all three
   // with no special-casing.
   'Mod VATS Hit Chance': 'vatsHitChance',
-  // Mod Incoming Weapon Damage (EP36) — every occurrence in the current ESM
-  // dump is self-targeted (PA_EmergencyProtocols, Legendary_Armor_Heavyweight,
-  // BOUNTY_Legendary_Armor_LucidPerk, UnstoppableMonster_Perk,
-  // Mutation_EmpathPenalty_Perk — verified via _meta.json unresolved-note scan,
-  // 2026-08-03). The offensive, TARGET-redirected half of this same Entry
+  // Mod Incoming Weapon Damage (EP36) — every occurrence the extractor reaches
+  // is self-targeted (e.g. PA_EmergencyProtocols, Legendary_Armor_Heavyweight,
+  // Barbarian01, mod_Custom_Crybaby_Perk). The offensive, TARGET-redirected half of this same Entry
   // Point (Follow Through / Taking One For The Team) is hand-authored
   // separately as `wholeDamage` in src/data/manual-uptime.ts and never reaches
   // this generic routing — no self-vs-target split is needed here today; if a
@@ -750,8 +748,10 @@ const OUT_OF_SCOPE_INSTANT_RESTORE_AVS = new Set(['Health', 'ActionPoints']);
  * Survivor, Mind Over Matter, Adrenal Reaction). EnableKillStreak (AVIF
  * 0x0080B56A) only ENABLES the shared kill-streak counter (AV 0x00000399);
  * every source's actual bonus rides a separate effect that routes normally.
+ * Shared with extract-omods.ts, whose `ActorValues` property writes the same
+ * flag directly (Cauldron, 20261217).
  */
-const NO_OP_FLAG_AVIFS = new Set(['EnableKillStreak']);
+export const NO_OP_FLAG_AVIFS = new Set(['EnableKillStreak']);
 
 /** MGEF archetypes whose stats live on a granted PERK (chase perkToApply). */
 const PERK_GRANT_ARCHETYPES = new Set(['Script', 'Unknown 36', 'Absorb']);
@@ -1006,8 +1006,8 @@ export function collapseRustyKnucklesBleedTiers(modifiers: ModifierFragment[]): 
 /**
  * Counter axes an AV pass-through effect (see the `effect.magnitude === 0`
  * branch below) may be read from, and the counter's cap — the AV pass-through
- * curve's domain runs 0..max. killStreak: 10 — both Barbarian's and Mind Over
- * Matter's card text say "(Max 10)", the MESG HelpAdrenaline help text states
+ * curve's domain runs 0..max. killStreak: 10 — Barbarian's, Mind Over
+ * Matter's and Corpse Stacker's text say "(Max 10)", the MESG HelpAdrenaline help text states
  * the cap, and every sibling kill-streak curve in the ESM (Adrenal, Sole
  * Survivor, Crowd Control) ends its X domain at 10.
  */
@@ -1056,6 +1056,8 @@ export interface SpellEffect {
   conditionRows: RawCondition[];
   /** Value curve: Y at X = effect-level input Actor Value (overrides magnitude). */
   curvePoints: Array<{ x: number; y: number }> | null;
+  /** The effect names a Curve Table. True with null `curvePoints` means its points could not be read. */
+  hasCurveTable: boolean;
   curveInputAv: string | null;
   /**
    * GLOB formid overriding the flat magnitude (Sniper's: unconditional +100 on
@@ -1098,6 +1100,7 @@ export function parseMagicEffects(record: EsmRecord): SpellEffect[] {
       conditionRows: flattenConditionRows(e['Conditions']),
       curvePoints:
         Array.isArray(curveTable?.curve) && curveTable.curve.length > 0 ? curveTable.curve : null,
+      hasCurveTable: e['Curve Table'] != null,
       curveInputAv: (e['Actor Value'] as string) ?? null,
       magnitudeGlobal,
       cooldownDurationSec:
@@ -1428,6 +1431,9 @@ export function translate(
   if (!mgef.actorValue) return result;
 
   const avifEdid = edidByFormId.get(mgef.actorValue) ?? mgef.actorValue;
+  // Documented skip, not a gap. Checked before the zero-magnitude note: the
+  // Drifter leg mods carry the flag at magnitude 0.
+  if (NO_OP_FLAG_AVIFS.has(avifEdid)) return result;
 
   // Value curve (Bloodied, Nerd Rage...): Y at X = input AV; overrides magnitude.
   let curve: ValueCurve | undefined;
@@ -1458,21 +1464,29 @@ export function translate(
     // MGEF AbPerkFortifyStrength 0x004351E3, "+ STR per kill while on a Kill
     // Streak (Max 10).") and Mind Over Matter (PERK 0x008F2AEC → SPEL
     // 0x008F2AEF → MGEF AbPerkFortifyIntelligence 0x004351E1, "Gain +1 INT per
-    // kill while on a Kill Streak (Max 10)"). Guarded on the MGEF's OWN AV
-    // routing to a SPECIAL-point bucket so the units match (counter points in
-    // → SPECIAL points out); a blanket rule would also fire on
+    // kill while on a Kill Streak (Max 10)"), and Corpse Stacker (PERK
+    // 0x00802199 → SPEL 0x008021A2 → MGEF AbPerkFortifyDmgWeakSpot 0x007C92C6,
+    // "+1% Weakpoint Damage per Kill while on a Killstreak (Max 10)", 20261217).
+    // Never for an effect that names a Curve Table: Sole Survivor's SPEL
+    // 0x0091547A has the same shape plus curve 0x00915475 (3 points per kill),
+    // so if its points fail to load it must stay unresolved.
+    // Guarded on the MGEF's OWN AV routing to a bucket whose item text confirms
+    // one point per counter point; a blanket rule would also fire on
     // Legendary_Armor_OvereaterAddValue (AV hungerThirstTier), where identity
-    // would be wrong. ESM census over the 20260724 dump: exactly these two
-    // effects match (ench_IntFromHacking is the only other zero-magnitude
+    // would be wrong. ench_IntFromHacking is the only other zero-magnitude
     // SPECIAL-fortify candidate, but its input AV 0x00356A14 is not in
     // AV_PASSTHROUGH_DOMAINS — only killStreak is — so it correctly falls
-    // through to the note below).
+    // through to the note below.
     const passthroughInput = resolveCurveInput(effect.curveInputAv, mgef.edid);
     const max = passthroughInput ? AV_PASSTHROUGH_DOMAINS[passthroughInput] : undefined;
+    const passthroughBucket = FALLBACK_AVIF_ROUTES[avifEdid]?.bucket;
     if (
+      mgef.archetype === 'Peak Value Modifier' &&
+      !effect.hasCurveTable &&
       passthroughInput &&
       max !== undefined &&
-      FALLBACK_AVIF_ROUTES[avifEdid]?.bucket.startsWith('special')
+      passthroughBucket !== undefined &&
+      (passthroughBucket.startsWith('special') || passthroughBucket === 'weakpointBonus')
     ) {
       curve = {
         input: passthroughInput,
@@ -1602,8 +1616,6 @@ export function translate(
     // RestoreActionPoints/Food, Brain Bombs...) are out of scope by design —
     // the fortify (Peak Value Modifier) route on the same AV is what's modeled
     // (user decisions 2026-07-14 health / 2026-07-15 AP).
-  } else if (NO_OP_FLAG_AVIFS.has(avifEdid)) {
-    // Documented skip, not a gap — see NO_OP_FLAG_AVIFS above.
   } else if (opts.noteUnroutedAvs) {
     // Without this a value-modifier effect vanishes silently and the record
     // looks inexplicably empty in review (the pre-fix Juggernaut's failure mode).
@@ -1914,6 +1926,7 @@ export function resolveDirectEntryPointModifiers(
     };
   }
 
+  // docs/assumptions.md "LGN Retribution"
   if (name === 'Apply Block Spell' && functionName === 'Cast Spell') {
     return {
       handled: true,
@@ -1959,6 +1972,7 @@ export function resolveDirectEntryPointModifiers(
     };
   }
 
+  // docs/assumptions.md "Penetrating (mod_weapon_penetrating)"
   if (name === 'Set Weapon Penetrates Actors') {
     return {
       handled: true,
@@ -2362,7 +2376,7 @@ export async function translateGrantedPerk(
       // Elder's Mark / Ticket to Revenge: reference the LIVE shared Onslaught
       // counter (0x395) directly — Float is already the per-stack magnitude; no
       // private-accumulator Default Value lookup (contrast the EP189 branch
-      // below for Furious/Pounder's/Splinter's private AVs).
+      // below for Furious/Pounder's private AVs).
       if (avFormId === SHARED_ONSLAUGHT_COUNTER_AV) {
         if (functionName === 'Add Actor Value Mult') {
           result.modifiers.push({
@@ -2450,16 +2464,15 @@ export async function translateGrantedPerk(
         functionName === 'Add Actor Value Mult' &&
         name === 'Mod Damage on Consecutive Hits'
       ) {
-        // Onslaught per-stack dbm (Furious/Pounder's/Splinter's EP189): the
+        // Onslaught per-stack dbm (Furious/Pounder's EP189): the
         // function ADDs Float × value(referencedAV), where the referenced AV
         // (Function Parameter 3) is a PRIVATE damage-accumulator — NOT the
         // shared Onslaught counter (0x00000395), and not the private raw hit
         // counter either (e.g. Furious's own LGND_WeaponConsecutiveHits
         // 0x001EF483, 0→9). The accumulator's AVIF Default Value IS the
         // per-stack step (Furious LGND_Furious 0x006C3172: Default 5.0, Max
-        // 45.0 = 5×9; Pounder's Legendary_Pounders_ConsecutiveHits 0x007ACB37
-        // and Splinter's P62_..._MaxConsecutiveHits 0x0080219A: Default 10.0,
-        // Max 100.0) — confirmed via `esm get` 2026-07-15, replacing the prior
+        // 45.0 = 5×9; Pounder's Legendary_Pounders_ConsecutiveHits 0x007ACB37:
+        // Default 10.0, Max 100.0) — confirmed via `esm get` 2026-07-15, replacing the prior
         // (wrong) assumption that the raw Float alone was the per-stack value
         // (docs/assumptions.md "Onslaught"). Modeled as dbm scaled by the
         // SHARED stack count via the existing `stacks` condition, max 99 (a
