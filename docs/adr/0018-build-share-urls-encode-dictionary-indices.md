@@ -47,9 +47,11 @@ resolved value but **must still consume every bit** the entry declared.
 
 ## Do not undo this
 
-Don't delete an `ids` entry and reuse its integer — integer reuse silently
-corrupts published URLs. Retire by leaving the key in place; `nextIndex` is
-the only allocator (`acknowledgedRemovals` is report noise only).
+Don't reuse an integer — reuse silently corrupts published URLs. Retire an id
+whose record is really gone by deleting its key and listing it in
+`acknowledgedRemovals`; its integer stays unused because `nextIndex` is the
+only allocator, and an old link drops it with a warning. Never lower
+`nextIndex`.
 
 Don't make the dictionary per-mode — the wire carries no mode and
 `decodeBuild` resolves through the shared tables regardless of tab.
