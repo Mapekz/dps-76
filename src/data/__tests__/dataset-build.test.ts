@@ -72,6 +72,24 @@ describe('buildDataset OMOD Overlay composition', () => {
     expect(dataset.omods[0].modifiers).toEqual([replacement]);
   });
 
+  it("renames an omod's own modifiers, not ones credited to another record", () => {
+    const own = { ...extracted, source: { ...extracted.source, name: 'Extracted' } };
+    const perk: Modifier = {
+      ...own,
+      id: 'perk',
+      source: { ...own.source, kind: 'perk', edid: 'other' },
+    };
+    const dataset = build([omod([own])], {
+      omodModifierAdditions: { synthetic: [perk] },
+      omodNameOverrides: { synthetic: 'Corrected' },
+    });
+    expect(dataset.omods[0].name).toBe('Corrected');
+    expect(dataset.omods[0].modifiers.map((m) => m.source.name)).toEqual([
+      'Corrected',
+      'Extracted',
+    ]);
+  });
+
   it('concatenates modifier additions onto existing modifiers', () => {
     const dataset = build([omod([extracted])], {
       omodModifierAdditions: { synthetic: [addition] },

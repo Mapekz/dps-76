@@ -32,12 +32,14 @@ A new `SpeedMult` source after `bun run extract` fails CI until dispositioned he
   it can only ever be crafted onto a PA piece, even though its own enchantment carries no ESM
   condition to that effect.
 
+- Accelerated (Tempest leg lining, +5%/leg, 20261217): `moveSpeedBonus`,
+  unconditional — extracted from the record.
+
 ## Excluded (sprint / swim / event — deliberate)
 
-- **Sprint-only** perks: Freight Train (+10%, `IsSprinting()=1`), Dead Man
-  Sprinting r1/r2 (+10/+20%, healthBelowPct + sprint), Jaguar Speed r1/r2
-  (ghoul, +10/+20%, glowAtLeast + sprint) — `IsSprinting()=1` marked inactive
-  at extraction; calculator models non-sprint combat.
+- **Sprint-only** perks: Freight Train (+10%, `IsSprinting()=1`), Jaguar Speed
+  r1/r2 (ghoul, +10/+20%, glowAtLeast + sprint) — `IsSprinting()=1` marked
+  inactive at extraction; calculator models non-sprint combat.
 - **Swimming** perks: Wasteland Survival 1 r7–r9 (`IsSwimming()=1`) — same
   treatment; swimming move-speed is out of scope for Fast Fighter.
 - **Spotlight Player Perk** (+15%, event-global gated): left inert (event-only,

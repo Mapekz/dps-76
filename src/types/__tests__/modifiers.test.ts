@@ -176,7 +176,7 @@ describe('BUCKET_REGISTRY', () => {
     // (Phase 1 engine half — effective-weapon.ts folds them, scenarios.ts
     // threads rangeFalloffMult into paper-damage.ts). armorPen/armorPenFlat
     // are no longer inert either (Phase 2 — mitigation.ts consumes both).
-    // damageResistGain (2026-08-06, Barbarian STR→DR): folded onto the manual
+    // damageResistGain (2026-08-06): folded onto the manual
     // playerDamageResist knob in player-stats.ts — no longer inert.
     // ammoHealthMult (2026-08-20): no longer inert either — see its Bucket
     // doc comment ("Wired 2026-08-20") — though only its weaponKeywordAny-

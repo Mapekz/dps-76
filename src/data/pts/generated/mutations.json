@@ -173,13 +173,13 @@
   "modifiers": [],
   "notes": [
    "Mutation_Carnivore: perk Mutation_EatAllTheMeat_Perk: EPMagic_SpellHasKeyword(IngredientTypeMeat)=1",
-   "Mutation_Carnivore: perk Mutation_EatAllTheMeat_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
+   "Mutation_Carnivore: perk Mutation_EatAllTheMeat_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
    "Mutation_Carnivore: perk Mutation_EatAllTheMeat_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_Carnivore: perk Mutation_EatSafeMeat_Perk: EPMagic_SpellHasKeyword(IngredientTypeMeat)=1",
-   "Mutation_Carnivore: perk Mutation_EatSafeMeat_Perk: OR-group[EPAlchemyEffectHasKeyword(RadiationInjestion)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1 | EPAlchemyEffectHasKeyword(ChemEffect)=1]",
+   "Mutation_Carnivore: perk Mutation_EatSafeMeat_Perk: OR-group[EPEffectHasKeyword(RadiationInjestion)=1 | EPEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1 | EPEffectHasKeyword(ChemEffect)=1]",
    "Mutation_Carnivore: perk Mutation_EatSafeMeat_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_Carnivore: perk Mutation_EatNoVeggies_Perk: EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1",
-   "Mutation_Carnivore: perk Mutation_EatNoVeggies_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
+   "Mutation_Carnivore: perk Mutation_EatNoVeggies_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
    "Mutation_Carnivore: perk Mutation_EatNoVeggies_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_Carnivore: MGEF Mutation_Carnivore_UIDummy archetype Script — needs override",
    "Mutation_Carnivore: MGEF abMutationCount: no route for AV MutationCount — needs mapping"
@@ -786,7 +786,7 @@
   ],
   "notes": [
    "Mutation_HealingFactor: MGEF Mutation_FortifyHealRate: no route for AV HealRate — needs mapping",
-   "Mutation_HealingFactor: perk Mutation_ReduceChemEffect_Perk: OR-group[EPAlchemyEffectHasKeyword(ChemTypeStimpack)=1 | EPAlchemyEffectHasKeyword(ChemTypeRadaway)=1 | EPAlchemyEffectHasKeyword(ChemTypeHealing)=1 | EPAlchemyEffectHasKeyword(ChemEffect)=1 | EPAlchemyEffectHasKeyword(PerkMedic)=1]",
+   "Mutation_HealingFactor: perk Mutation_ReduceChemEffect_Perk: OR-group[EPEffectHasKeyword(ChemTypeStimpack)=1 | EPEffectHasKeyword(ChemTypeRadaway)=1 | EPEffectHasKeyword(ChemTypeHealing)=1 | EPEffectHasKeyword(ChemEffect)=1 | EPEffectHasKeyword(PerkMedic)=1]",
    "Mutation_HealingFactor: MGEF abMutationCount: no route for AV MutationCount — needs mapping"
   ]
  },
@@ -797,12 +797,12 @@
   "kind": "mutation",
   "modifiers": [],
   "notes": [
-   "Mutation_Herbivore: perk Mutation_EatAllTheVeggies_Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
+   "Mutation_Herbivore: perk Mutation_EatAllTheVeggies_Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
    "Mutation_Herbivore: perk Mutation_EatAllTheVeggies_Perk: entry point Mod Spell Magnitude — not modeled",
-   "Mutation_Herbivore: perk Mutation_EatSafeVeggies_Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPAlchemyEffectHasKeyword(RadiationInjestion)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1 | EPAlchemyEffectHasKeyword(ChemEffect)=1]",
+   "Mutation_Herbivore: perk Mutation_EatSafeVeggies_Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPEffectHasKeyword(RadiationInjestion)=1 | EPEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1 | EPEffectHasKeyword(ChemEffect)=1]",
    "Mutation_Herbivore: perk Mutation_EatSafeVeggies_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_Herbivore: perk Mutation_EatNoMeat_Perk: EPMagic_SpellHasKeyword(IngredientTypeMeat)=1",
-   "Mutation_Herbivore: perk Mutation_EatNoMeat_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
+   "Mutation_Herbivore: perk Mutation_EatNoMeat_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeFoodBuff)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
    "Mutation_Herbivore: perk Mutation_EatNoMeat_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_Herbivore: MGEF Mutation_Herbivore_UIDummy archetype Script — needs override",
    "Mutation_Herbivore: MGEF abMutationCount: no route for AV MutationCount — needs mapping"
@@ -1592,9 +1592,9 @@
   ],
   "notes": [
    "Mutation_SpeedDemon: MGEF Mutation_SpeedDemon_UIDummy archetype Script — needs override",
-   "Mutation_SpeedDemon: perk Mutation_IncreasedHungerThirst_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "Mutation_SpeedDemon: perk Mutation_IncreasedHungerThirst_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "Mutation_SpeedDemon: perk Mutation_IncreasedHungerThirst_Perk: entry point Mod Spell Magnitude — not modeled",
-   "Mutation_SpeedDemon: perk GHL_Mutation_IncreasedFeral_Perk: EPAlchemyEffectHasKeyword(GHL_SURV_EffectTypeFeral)=1",
+   "Mutation_SpeedDemon: perk GHL_Mutation_IncreasedFeral_Perk: EPEffectHasKeyword(GHL_SURV_EffectTypeFeral)=1",
    "Mutation_SpeedDemon: perk GHL_Mutation_IncreasedFeral_Perk: entry point Mod Spell Magnitude — not modeled",
    "Mutation_SpeedDemon: MGEF abMutationCount: no route for AV MutationCount — needs mapping"
   ]

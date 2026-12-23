@@ -117,7 +117,7 @@
   "legendaryEffects": [
    "mod_Legendary_Weapon1_Guns_AmmoCapacity4x",
    "mod_Legendary_Weapon2_Guns_DmgSights",
-   "mod_Legendary_Weapon3_Guns_MoveSpeedSights"
+   "mod_Legendary_Weapon3_Nimble"
   ]
  },
  {
@@ -140,8 +140,8 @@
   ]
  },
  {
-  "id": "HIDE_Mod_Custom_Splinter_CustomName",
-  "name": "Splinter",
+  "id": "mod_Custom_Foxfire",
+  "name": "Foxfire",
   "baseWeaponId": "10mmSMG",
   "mods": {
    "ap_gun_Receiver": "mod_10mmSMG_Receiver_CritDMG-HipAccuracy",
@@ -149,7 +149,7 @@
    "ap_gun_Grip": "mod_10mmSMG_Grip_HipAccuracy",
    "ap_gun_Mag": "mod_10mmSMG_Magazine_ArmorPen",
    "ap_gun_Scope": "mod_10mmSMG_SCOPE_Reflex_Base",
-   "ap_customName": "HIDE_Mod_Custom_Splinter_CustomName"
+   "ap_customName": "mod_Custom_Foxfire"
   },
   "legendaryEffects": [
    null,
@@ -230,13 +230,13 @@
   ]
  },
  {
-  "id": "HIDE_Mod_Custom_Tempest_CustomName",
-  "name": "Tempest",
+  "id": "mod_Custom_Trencher",
+  "name": "Trencher",
   "baseWeaponId": "DLC01_AssaultronBlade",
   "mods": {
    "ap_melee_MeleeMod": "dlc01_mod_melee_assaultronblade_Shock",
    "ap_melee_Grip": "mod_Melee_Grip_Default",
-   "ap_customName": "HIDE_Mod_Custom_Tempest_CustomName"
+   "ap_customName": "mod_Custom_Trencher"
   },
   "legendaryEffects": [
    null,
@@ -265,6 +265,7 @@
   "baseWeaponId": "AutoAxe",
   "mods": {
    "ap_customName": "SDOW_Mod_Custom_SlasherAxe_CustomName",
+   "ap_melee_Grip": "mod_Melee_Grip_Default",
    "ap_gun_Scope": "mod_melee_AutoAxe_Null"
   },
   "legendaryEffects": [
@@ -395,6 +396,19 @@
   ]
  },
  {
+  "id": "mod_Custom_CrimsonBranch",
+  "name": "Crimson Branch",
+  "baseWeaponId": "RegularBow",
+  "mods": {
+   "ap_customName": "mod_Custom_CrimsonBranch"
+  },
+  "legendaryEffects": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
   "id": "E09A_mod_Custom_GrandFinale",
   "name": "Grand Finale",
   "baseWeaponId": "Broadsider",
@@ -417,6 +431,7 @@
   "mods": {
    "ap_gun_Barrel": "mod_Chainsaw_Bar_Base",
    "ap_gun_Scope": "mod_Chainsaw_NoMod",
+   "ap_melee_Grip": "mod_Melee_Grip_Default",
    "ap_customName": "RD01_Mod_Custom_Cauterizer_CustomName"
   },
   "legendaryEffects": [
@@ -461,7 +476,8 @@
   "name": "Cosmic Knife",
   "baseWeaponId": "Knife",
   "mods": {
-   "ap_customName": "mod_custom_CosmicKnife"
+   "ap_customName": "mod_custom_CosmicKnife",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    null,
@@ -495,7 +511,8 @@
   "baseWeaponId": "DLC04_CommieWhacker",
   "mods": {
    "ap_melee_MeleeMod": "mod_melee_Null_MeleeMod",
-   "ap_customName": "mod_Custom_CamdenWhacker_Bleed"
+   "ap_customName": "mod_Custom_CamdenWhacker_Bleed",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    null,
@@ -537,6 +554,21 @@
   },
   "legendaryEffects": [
    "mod_Legendary_Weapon1_DmgVsPlayers",
+   null,
+   null
+  ]
+ },
+ {
+  "id": "mod_Custom_CorpseStacker",
+  "name": "Corpse Stacker",
+  "baseWeaponId": "Crossbow",
+  "mods": {
+   "ap_gun_Receiver": "mod_Crossbow_Receiver_Poison",
+   "ap_gun_Scope": "mod_Crossbow_Scope_Sight_Iron",
+   "ap_customName": "mod_Custom_CorpseStacker"
+  },
+  "legendaryEffects": [
+   null,
    null,
    null
   ]
@@ -802,6 +834,20 @@
   ]
  },
  {
+  "id": "mod_Custom_Firestorm",
+  "name": "Firestorm",
+  "baseWeaponId": "GatlingPlasma",
+  "mods": {
+   "ap_gun_Muzzle": "mod_GatlingPlasma_Muzzle_Flamer",
+   "ap_customName": "mod_Custom_Firestorm"
+  },
+  "legendaryEffects": [
+   null,
+   "mod_Legendary_Weapon2_Fire",
+   null
+  ]
+ },
+ {
   "id": "RD01_Mod_Custom_DrillFist_CustomName",
   "name": "Drill Fist",
   "baseWeaponId": "Gauntlet",
@@ -814,6 +860,19 @@
    null,
    null,
    "mod_Legendary_Weapon4_Melee_ComboBreaker"
+  ]
+ },
+ {
+  "id": "mod_Custom_TheBasilisk",
+  "name": "The Basilisk",
+  "baseWeaponId": "GaussPistol",
+  "mods": {
+   "ap_customName": "mod_Custom_TheBasilisk"
+  },
+  "legendaryEffects": [
+   null,
+   null,
+   null
   ]
  },
  {
@@ -833,6 +892,37 @@
    null,
    null,
    "mod_Legendary_Weapon4_Conductors"
+  ]
+ },
+ {
+  "id": "mod_Custom_DeepBreath",
+  "name": "Deep Breath",
+  "baseWeaponId": "GaussRifle",
+  "mods": {
+   "ap_customName": "mod_Custom_DeepBreath"
+  },
+  "legendaryEffects": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "id": "mod_Custom_Crybaby",
+  "name": "Crybaby",
+  "baseWeaponId": "gaussshotgun",
+  "mods": {
+   "ap_Gun_UniversalOffset_Range": "mod_UniversalOffset_Range_Shotgun",
+   "ap_gun_Receiver": "mod_GaussShotgun_Receiver_FastTrigger",
+   "ap_gun_Barrel": "mod_GaussShotgun_Barrel_Short_HipAccuracy",
+   "ap_gun_Mag": "mod_GaussShotgun_Magazine_Reload-ArmorPen",
+   "ap_gun_Scope": "mod_GaussShotgun_Scope_Reflex",
+   "ap_customName": "mod_Custom_Crybaby"
+  },
+  "legendaryEffects": [
+   null,
+   null,
+   null
   ]
  },
  {
@@ -1017,15 +1107,15 @@
   ]
  },
  {
-  "id": "HIDE_Mod_Custom_ChaosEngine_CustomName",
-  "name": "Chaos Engine",
+  "id": "mod_Custom_Cauldron",
+  "name": "Cauldron",
   "baseWeaponId": "M79",
   "mods": {
    "ap_gun_Receiver": "mod_M79_Receiver_Standard",
    "ap_gun_Barrel": "mod_M79_Barrel_Long",
    "ap_gun_Grip": "mod_M79_StockFull_Hipaccuracy",
    "ap_gun_Ammo": "mod_M79_Chamber_Standard",
-   "ap_customName": "HIDE_Mod_Custom_ChaosEngine_CustomName"
+   "ap_customName": "mod_Custom_Cauldron"
   },
   "legendaryEffects": [
    null,
@@ -1097,11 +1187,39 @@
   ]
  },
  {
+  "id": "mod_Custom_PitRaker",
+  "name": "Pit Raker",
+  "baseWeaponId": "MoleMinerGauntlet",
+  "mods": {
+   "ap_melee_MeleeMod": "mod_MoleMinerGauntlet_2Blades",
+   "ap_customName": "mod_Custom_PitRaker"
+  },
+  "legendaryEffects": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "id": "mod_Custom_MrLacerator",
+  "name": "Mr. Lacerator",
+  "baseWeaponId": "DLC01MrHandyBuzzBlade",
+  "mods": {
+   "ap_customName": "mod_Custom_MrLacerator"
+  },
+  "legendaryEffects": [
+   "mod_Legendary_Weapon1_DmgConsecutiveHits",
+   null,
+   null
+  ]
+ },
+ {
   "id": "mod_custom_CultistPiercer_Effect",
   "name": "Cultist Piercer",
   "baseWeaponId": "Pickaxe",
   "mods": {
-   "ap_customName": "mod_custom_CultistPiercer_Effect"
+   "ap_customName": "mod_custom_CultistPiercer_Effect",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    "mod_Legendary_Weapon1_DamageInverseHealth",
@@ -1114,7 +1232,8 @@
   "name": "Head Hunter",
   "baseWeaponId": "Pickaxe",
   "mods": {
-   "ap_customName": "mod_custom_HeadHunter_Effect"
+   "ap_customName": "mod_custom_HeadHunter_Effect",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    null,
@@ -1206,6 +1325,20 @@
   },
   "legendaryEffects": [
    "mod_Legendary_Weapon1_DmgVsGhouls",
+   null,
+   null
+  ]
+ },
+ {
+  "id": "mod_Custom_MeltingPoint",
+  "name": "Melting Point",
+  "baseWeaponId": "PlasmaCaster",
+  "mods": {
+   "ap_gun_Scope": "mod_PlasmaCaster_Scope_Base",
+   "ap_customName": "mod_Custom_MeltingPoint"
+  },
+  "legendaryEffects": [
+   null,
    null,
    null
   ]
@@ -1498,7 +1631,8 @@
   "baseWeaponId": "Switchblade",
   "mods": {
    "ap_customName": "mod_custom_LucaSwitchblade_Effect",
-   "ap_melee_MeleeMod": "mod_melee_Switchblade_Null"
+   "ap_melee_MeleeMod": "mod_melee_Switchblade_Null",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    null,
@@ -1512,7 +1646,8 @@
   "baseWeaponId": "Switchblade",
   "mods": {
    "ap_melee_MeleeMod": "mod_melee_Switchblade_Serrated",
-   "ap_customName": "mod_Custom_TheQuickFix"
+   "ap_customName": "mod_Custom_TheQuickFix",
+   "ap_melee_Grip": "mod_Melee_Grip_Default"
   },
   "legendaryEffects": [
    "mod_Legendary_Weapon1_DamageAddiction",
@@ -1574,7 +1709,7 @@
    "ap_customName": "mod_Custom_TarnishedClaw"
   },
   "legendaryEffects": [
-   null,
+   "mod_Legendary_Weapon1_Adrenal",
    null,
    null
   ]
@@ -1585,6 +1720,7 @@
   "baseWeaponId": "Stormcutter",
   "mods": {
    "ap_melee_MeleeMod": "mod_melee_Stormcutter_Standard",
+   "ap_melee_Grip": "mod_Melee_Grip_Default",
    "ap_customName": "mod_custom_StormSlasher",
    "ap_StormslasherCustom01": "mod_custom_StormSlasher_Empty01",
    "ap_StormslasherCustom02": "mod_custom_StormSlasher_Empty02"

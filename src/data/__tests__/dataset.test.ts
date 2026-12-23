@@ -10,6 +10,7 @@ import { getOmodById } from '@/data/omods';
 import { armorLegendaryValueOverrides } from '@/data/overrides/armor-values';
 import { buffValueOverrides } from '@/data/overrides/buff-overrides';
 import { legendaryValueOverrides } from '@/data/overrides/legendary-values';
+import { omodNameOverrides } from '@/data/overrides/omod-corrections';
 import type { GeneratedUnique } from '@/types/generated';
 import type { Modifier } from '@/types/modifiers';
 
@@ -33,6 +34,21 @@ describe('omod descriptions in the Merged Dataset', () => {
     ).toBe(
       'heals allies for a portion of base damage dealt — DoTs (bleed/burn/poison) never trigger it',
     );
+  });
+});
+
+describe('omod name overrides in the Merged Dataset', () => {
+  it('reach the modifier names the damage breakdown shows', () => {
+    const renamed = getDataset('pts').omods.filter((o) => omodNameOverrides[o.id]);
+    expect(renamed.find((o) => o.id === 'mod_Custom_Trencher')?.modifiers).toEqual([
+      expect.objectContaining({ source: expect.objectContaining({ name: 'Trencher' }) }),
+    ]);
+    const stale = renamed.flatMap((o) =>
+      o.modifiers
+        .filter((m) => m.source.edid === o.id && m.source.name !== o.name)
+        .map((m) => [o.id, m.source.name]),
+    );
+    expect(stale).toEqual([]);
   });
 });
 
@@ -61,7 +77,17 @@ describe('getDataset value overlays', () => {
 
 type MagnitudePolicy =
   | { mode: 'must-match-source' }
-  | { mode: 'pinned-divergence'; pinnedScalars: readonly number[]; note: string };
+  | {
+      mode: 'pinned-divergence';
+      pinnedScalars: readonly number[];
+      note: string;
+      /**
+       * The extracted scalars this entry replaces. Set it when the override only
+       * corrects a value: the record must then still match the override in every
+       * other field, so a changed value, condition or effect fails here.
+       */
+      sourceScalars?: readonly number[];
+    };
 
 /** Shared scalar extractor — curve-driven modifiers carry no scalar `value`. */
 const magnitude = (m: unknown): number | null => {
@@ -86,6 +112,12 @@ function runMagnitudePolicyTests(
             .map(magnitude)
             .filter((v): v is number => v !== null);
           expect(actualScalars).toEqual([...entryPolicy.pinnedScalars]);
+          const { sourceScalars } = entryPolicy;
+          if (sourceScalars) {
+            expect(extractedById.get(id)?.modifiers).toEqual(
+              overridesForId!.map((m, i) => ({ ...m, value: sourceScalars[i] })),
+            );
+          }
           return;
         }
         const extracted = extractedById.get(id);
@@ -122,17 +154,28 @@ function runMagnitudePolicyTests(
  * entries, so shape is deliberately not asserted. A failure means the ESM
  * moved: re-read the record (`esm get <formId>`) and update the override's
  * values, don't relax this test.
+ *
+ * The exception is an entry that corrects a value (Tempest Amplified): give it
+ * `pinned-divergence` with `sourceScalars`, which compares the whole record.
  */
 runMagnitudePolicyTests(
   'armor value overrides',
   armorLegendaryValueOverrides,
   new Map(generatedArmorOmodsPts.map((omod) => [omod.id, omod])),
-  Object.fromEntries(
-    Object.keys(armorLegendaryValueOverrides).map((id): [string, MagnitudePolicy] => [
-      id,
-      { mode: 'must-match-source' },
-    ]),
-  ),
+  {
+    ...Object.fromEntries(
+      Object.keys(armorLegendaryValueOverrides).map((id): [string, MagnitudePolicy] => [
+        id,
+        { mode: 'must-match-source' },
+      ]),
+    ),
+    SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified: {
+      mode: 'pinned-divergence',
+      pinnedScalars: [0.05],
+      sourceScalars: [5],
+      note: 'ESM adds 5 to a fraction AV; the OMOD text says +5%, so 0.05 is used',
+    },
+  },
   0,
 );
 

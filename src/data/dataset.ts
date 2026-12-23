@@ -128,14 +128,24 @@ function applyModifierAddition<T extends { id: string; modifiers: Modifier[] }>(
   });
 }
 
-/** Replace an item's display `.name` when an override is keyed by its id (omods — see omodNameOverrides). */
-function applyNameOverride<T extends { id: string; name: string }>(
+/**
+ * Replace an item's display `.name` when an override is keyed by its id (omods — see omodNameOverrides).
+ * Its own modifiers carry the extracted name in `source.name`, which the breakdown rows show, so those move
+ * too; a modifier credited to another record keeps its name.
+ */
+function applyNameOverride<T extends { id: string; name: string; modifiers: Modifier[] }>(
   items: T[],
   namesById: Readonly<Record<string, string>>,
 ): T[] {
   return items.map((item) => {
     const name = namesById[item.id];
-    return name ? { ...item, name } : item;
+    if (!name) return item;
+    const modifiers = item.modifiers.map((m) =>
+      m.source.kind === 'omod' && m.source.edid === item.id && m.source.name === item.name
+        ? { ...m, source: { ...m.source, name } }
+        : m,
+    );
+    return { ...item, name, modifiers };
   });
 }
 

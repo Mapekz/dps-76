@@ -489,7 +489,7 @@ describe('dual-site bootstrap folds', () => {
 
 describe('materializeDamageTypeComponents (DamageTypeValues conversion, 2026-07-13)', () => {
   const fixer = getWeapons('pts')['CombatRifle_Fixer']; // ballistic-only
-  const gaussMinigun = getWeapons('pts')['GaussMinigun']; // ballistic-only, base 53 @ level 50
+  const gaussMinigun = getWeapons('pts')['GaussMinigun']; // ballistic-only, base 37 @ level 50
   // Tesla Coil Capacitor: baseDamage MUL_ADD −0.2 ballistic-scoped, +0.5
   // energy-scoped — the +0.5 used to silently no-op with no energy component.
   const teslaCapacitor = getOmodById('pts', 'mod_GaussMinigun_Tesla_Capacitor')!;
@@ -537,7 +537,7 @@ describe('materializeDamageTypeComponents (DamageTypeValues conversion, 2026-07-
     ]);
   });
 
-  it('feeds through the engine with no double count: ballistic 53×0.8, energy 53×0.5 (plus their intrinsic 15% explosive twins)', () => {
+  it('feeds through the engine with no double count: ballistic 37×0.8, energy 37×0.5 (plus their intrinsic 15% explosive twins)', () => {
     const { weapon, modifiers } = effective(gaussMinigun, [teslaCapacitor]);
     const result = computeScenarios(scenarioInput(weapon, { modifiers, critRate: 0 }));
     const components = result.freeAim.perHit.components;
@@ -548,13 +548,13 @@ describe('materializeDamageTypeComponents (DamageTypeValues conversion, 2026-07-
     expect(components).toHaveLength(4);
     const [ballisticHit, ballisticTwin, energyHit, energyTwin] = components;
     expect(ballisticHit).toMatchObject({ damageType: 'ballistic' });
-    expect(ballisticHit.base).toBeCloseTo(53 * 0.8, 6); // 53 × (1 − 0.2)
+    expect(ballisticHit.base).toBeCloseTo(37 * 0.8, 6); // 37 × (1 − 0.2)
     expect(ballisticTwin).toMatchObject({ damageType: 'ballistic' });
-    expect(ballisticTwin.base).toBeCloseTo(53 * 0.8 * 0.15, 6);
+    expect(ballisticTwin.base).toBeCloseTo(37 * 0.8 * 0.15, 6);
     expect(energyHit).toMatchObject({ damageType: 'energy' });
-    expect(energyHit.base).toBeCloseTo(53 * 0.5, 6); // materialized scale 0.5, no flat bonus — NOT 53×1.5
+    expect(energyHit.base).toBeCloseTo(37 * 0.5, 6); // materialized scale 0.5, no flat bonus — NOT 37×1.5
     expect(energyTwin).toMatchObject({ damageType: 'energy' });
-    expect(energyTwin.base).toBeCloseTo(53 * 0.5 * 0.15, 6);
+    expect(energyTwin.base).toBeCloseTo(37 * 0.5 * 0.15, 6);
   });
 
   it('a synthetic blanket −30%-on-every-type omod spawns no phantom components on the ballistic-only Fixer', () => {

@@ -73,14 +73,14 @@ export const hiddenOmodIds: ReadonlySet<string> = new Set<string>([
   // records now drop at the extraction root, so the hide entry became a
   // stale overlay key and was removed; re-adjudicate when a future dump
   // drops the POST_ prefix.
-  // P62 "The Drifter" hides REMOVED 2026-10-29: the 20261026 dump ships the
-  // encounter as Hideouts content (HIDE_ prefix). Splinter's grant chain:
-  // QUST HIDEHideoutQuest 0x008B2ED0 → NPC_ HIDE_LvlDrifter_Combatant
-  // 0x008CE231 → CONT HIDE_Lootbag_Drifter 0x00802257 → LVLI
-  // HIDE_crLLD_Drifter_Rewards 0x00802158 → … → HIDE_LL_Weapon_Drifter_
-  // Ranged_Splinter 0x0080215B (10mmSMG filtered by HIDE_if_tmp_Splinter);
-  // Tempest and Chaos Engine hang off sibling lists. The player-side
-  // _SpecialEffect mods were cut (zzz_HIDE_ prefix) and drop at extraction.
+  // P62 "The Drifter" hides REMOVED 2026-10-29: the encounter ships as
+  // Hideouts content (HIDE_ prefix). Foxfire's grant chain (20261217, renamed
+  // from Splinter): QUST HIDEHideoutQuest 0x008B2ED0 → GMRW
+  // HIDE_HideoutQuest_DrifterRewards_GMRW 0x0097B887 → LVLI
+  // HIDE_LL_DrifterKill_Marked 0x0097B88D → HIDE_LL_DrifterUniqueItems
+  // 0x0097B889 → HIDE_LL_DrifterUniqueItems_Weapons 0x0097B88B →
+  // HIDE_LL_Weapon_Drifter_Ranged_Foxfire 0x0080215B (10mmSMG). Trencher
+  // (was Tempest) and Cauldron (was Chaos Engine) hang off sibling lists.
   // LMG ammo-conversion receivers retired by the 20261026 Chamber slot (ammo
   // moved to ap_gun_Ammo's mod_MG42_Chamber_* mods). Their only reverse ref
   // is FLST ModCrafting_WhiteList 0x00569432, the bench's learned-status list,
@@ -222,6 +222,17 @@ export const omodNameOverrides: Readonly<Record<string, string>> = {
   mod_custom_EldersMark_Effect: "Elder's Mark",
   mod_custom_LucaSwitchblade_Effect: "Luca's Switchblade",
   mod_custom_OguaGauntlet_Effect: 'Ogua Gauntlet',
+  // Drifter and Fallen Deputy's Pack uniques (20261217): the identity mods have
+  // no Name. The Drifter's own weapons spell theirs (WEAP HIDE_crDrifter10mmSMG
+  // 0x008035C1, HIDE_crDrifterM79 0x008035C2, HIDE_crDrifterAssaultronBlade
+  // 0x008035C3); the pack uniques match their paint records ("Firestorm Paint"
+  // 0x00986195, "Melting Point Paint" 0x00986194, "Pit Raker Paint" 0x00986193).
+  mod_Custom_Cauldron: 'Cauldron',
+  mod_Custom_Firestorm: 'Firestorm',
+  mod_Custom_Foxfire: 'Foxfire',
+  mod_Custom_MeltingPoint: 'Melting Point',
+  mod_Custom_PitRaker: 'Pit Raker',
+  mod_Custom_Trencher: 'Trencher',
   // Mistress of Mystery uniques' description mods (ap_Item_Description).
   // Voice of Set's carries the weapon's real +20% ballistic modifier and is
   // a DEFAULT part (engine folds it via getDefaultOmods).
@@ -230,9 +241,7 @@ export const omodNameOverrides: Readonly<Record<string, string>> = {
   // The Camden Whacker / Relic Reaper variant-container split (2026-08) once
   // had four entries here (RAD, PerceptiBobble, Pannapictagraphist,
   // PharmaFarma) patching resolveVariantDisplayName's synthesized name —
-  // three were byte-identical no-ops, and RAD's "(Radiation)" only patched
-  // `omod.name`, not the `modifier.source.name` baked at extraction, so the
-  // picker and breakdown rows disagreed. Fixed at the root instead: the
+  // three were byte-identical no-ops. Fixed at the root instead: the
   // synthesizer now title-cases an all-caps suffix token (extract-omods.ts's
   // resolveVariantDisplayName), so RAD synthesizes as "Rad" and all four
   // entries became no-ops. Removed rather than kept defensive — see

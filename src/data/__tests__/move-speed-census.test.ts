@@ -245,6 +245,14 @@ const EXPECTED_MOVE_SPEED_SOURCES: MoveSpeedCensusEntry[] = [
     ],
     disposition: 'modeled',
   },
+  {
+    formId: '0x007551C6',
+    kind: 'armor',
+    name: 'Accelerated',
+    value: 0.05,
+    conditions: [],
+    disposition: 'modeled',
+  },
   // --- excluded (present in extracted data but must not reach the player fold) ---
   {
     formId: '0x00661FDF',

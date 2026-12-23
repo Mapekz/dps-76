@@ -313,8 +313,6 @@ function evalCondition(cond: Condition, ctx: ResolveContext): number | null {
       return (ctx.player.vatsTargetIndex ?? 1) >= cond.min ? 1 : null;
     case 'standingStill':
       return (ctx.player.standingStill ?? false) === cond.value ? 1 : null;
-    case 'unarmored':
-      return (ctx.player.armorWorn === 'none') === cond.value ? 1 : null;
     case 'healthBelowPct': {
       // PLAYER health below pct. Operator is data-driven from the ESM
       // (`inclusive` — absent ⇒ ≤, matching Foundation's Vengeance's

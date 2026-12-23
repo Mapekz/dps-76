@@ -4345,7 +4345,7 @@
   "hasGrantingCobj": true,
   "notes": [
    "perk ATX_Backpack_ScrapRat_Perk: IsJunkItem()=1",
-   "perk ATX_Backpack_ScrapRat_Perk: entry point Mod Item Weight — not modeled"
+   "perk ATX_Backpack_ScrapRat_Perk: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -9498,6 +9498,27 @@
    "dn_HasMaterial_Fanatics",
    "NonPlayerTradable",
    "UnsellableObject"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_ALL_Material_Paint_FasnachtKing_Helmet",
+  "formId": "0x009228AB",
+  "name": "Fasnacht King Paint",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod",
+   "ma_PA_Material"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_FasnachtKingPAHelm"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -16503,6 +16524,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Excavator_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B520",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Excavator",
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Excavator_Helmet_Material_Paint_Fire",
   "formId": "0x00537062",
   "name": "Fire Fighter Paint",
@@ -17009,6 +17053,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Excavator_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51C",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Excavator",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Excavator_LeftArm_Material_Paint_Fire",
   "formId": "0x00537063",
   "name": "Fire Fighter Paint",
@@ -17492,6 +17558,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_BosCamo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Excavator_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51E",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_Excavator",
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -17989,6 +18077,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Excavator_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51D",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Excavator",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Excavator_RightArm_Material_Paint_Fire",
   "formId": "0x00537064",
   "name": "Fire Fighter Paint",
@@ -18472,6 +18582,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_BosCamo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Excavator_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51F",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_Excavator",
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -18969,6 +19101,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Excavator_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B521",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Excavator",
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Excavator_Torso_Material_Paint_Fire",
   "formId": "0x00537067",
   "name": "Fire Fighter Paint",
@@ -19301,6 +19455,112 @@
   "hasEnchantments": false,
   "notes": [],
   "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp",
+  "formId": "0x009228AC",
+  "name": "Fasnacht King",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod",
+   "ma_PA_T45"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp_Blue",
+  "formId": "0x009228AD",
+  "name": "Fasnacht King",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod",
+   "ma_PA_T45"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp_Bright",
+  "formId": "0x009228AE",
+  "name": "Fasnacht King",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod",
+   "ma_PA_T45"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp_Purple",
+  "formId": "0x009228AF",
+  "name": "Fasnacht King",
+  "description": "",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp_RedTactical",
+  "formId": "0x009228B0",
+  "name": "Fasnacht King",
+  "description": "",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod",
+   "ma_PA_T45"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "ATX_mod_PowerArmor_FasnachtKing_Helmet_Headlamp_VaultBoy",
+  "formId": "0x009228B1",
+  "name": "Fasnacht King",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x009228A9",
+  "attachPointEdid": "ATX_ap_PowerArmor_FasnachtKing_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
  },
  {
   "id": "ATX_mod_PowerArmor_FreedomForge_Helmet_Headlamp",
@@ -19711,6 +19971,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Hellcat_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B531",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Hellcat_Helmet_Material_Paint_REUSE",
   "formId": "0x006BEEC2",
   "name": "Guts & Grits Paint",
@@ -19748,6 +20031,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_TaggerdysThunder"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Hellcat_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52E",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -19799,6 +20104,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Hellcat_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52F",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Hellcat_LeftLeg_Material_Paint_REUSE",
   "formId": "0x006BEEC0",
   "name": "Guts & Grits Paint",
@@ -19836,6 +20163,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_TaggerdysThunder"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Hellcat_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B533",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -19887,6 +20236,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Hellcat_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B530",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Hellcat_RightLeg_Material_Paint_REUSE",
   "formId": "0x006BEEC1",
   "name": "Guts & Grits Paint",
@@ -19924,6 +20295,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_TaggerdysThunder"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Hellcat_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B532",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -23925,6 +24318,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T45_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B502",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T45_Helmet_Material_Paint_FreeStates01",
   "formId": "0x00556217",
   "name": "Survivalist Paint",
@@ -24585,6 +25001,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T45_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B4FE",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T45_LeftArm_Material_Paint_FreeStates01",
   "formId": "0x00556218",
   "name": "Survivalist Paint",
@@ -25238,6 +25676,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T45_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B500",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -25909,6 +26369,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T45_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B4FF",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T45_RightArm_Material_Paint_FreeStates01",
   "formId": "0x0055621A",
   "name": "Survivalist Paint",
@@ -26562,6 +27044,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T45_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B501",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -27226,6 +27730,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T45_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B503",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_T45",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -28914,6 +29440,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T51_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B508",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T51_Helmet_Material_Paint_FreeStates01",
   "formId": "0x0055621D",
   "name": "Survivalist Paint",
@@ -29596,6 +30145,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T51_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B504",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T51_LeftArm_Material_Paint_FreeStates01",
   "formId": "0x0055621E",
   "name": "Survivalist Paint",
@@ -30271,6 +30842,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T51_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B506",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -31082,6 +31675,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T51_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B505",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T51_RightArm_Material_Paint_FreeStates01",
   "formId": "0x00556220",
   "name": "Survivalist Paint",
@@ -31764,6 +32379,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T51_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B507",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T51_RightLeg_Material_Paint_FreeStates01",
   "formId": "0x00556221",
   "name": "Survivalist Paint",
@@ -32439,6 +33076,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T51_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B509",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_T51",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -33876,6 +34535,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T60_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50E",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T60_Helmet_Material_Paint_FreeStates01",
   "formId": "0x00556223",
   "name": "Survivalist Paint",
@@ -34536,6 +35218,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T60_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50A",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T60_LeftArm_Material_Paint_FreeStates01",
   "formId": "0x00556224",
   "name": "Survivalist Paint",
@@ -35189,6 +35893,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T60_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50C",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -35958,6 +36684,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T60_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50B",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T60_RightArm_Material_Paint_FreeStates01",
   "formId": "0x00556226",
   "name": "Survivalist Paint",
@@ -36618,6 +37366,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T60_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50D",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T60_RightLeg_Material_Paint_FreeStates01",
   "formId": "0x00556227",
   "name": "Survivalist Paint",
@@ -37271,6 +38041,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T60_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B50F",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_T60",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -38389,6 +39181,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T65_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B514",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T65_Helmet_Material_Paint_KDInkwell",
   "formId": "0x005EECCE",
   "name": "Guild of Antiquities Paint",
@@ -38574,6 +39389,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_T65_Camo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T65_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B510",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -38773,6 +39610,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T65_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B512",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T65_LeftLeg_Material_Paint_KDInkwell",
   "formId": "0x005EECD8",
   "name": "Guild of Antiquities Paint",
@@ -38958,6 +39817,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_T65_Camo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T65_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B511",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -39157,6 +40038,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_T65_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B513",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_T65_RightLeg_Material_Paint_KDInkwell",
   "formId": "0x005EECDC",
   "name": "Guild of Antiquities Paint",
@@ -39342,6 +40245,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_T65_Camo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_T65_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B515",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_T65",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -40275,6 +41200,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Ultracite_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B526",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Ultracite_Helmet_Material_Paint_KDInkwell",
   "formId": "0x005EECE6",
   "name": "Guild of Antiquities Paint",
@@ -40444,6 +41392,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_BosCamo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Ultracite_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B522",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_LArm",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -40627,6 +41597,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Ultracite_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B524",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_LLeg",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Ultracite_LeftLeg_Material_Paint_KDInkwell",
   "formId": "0x005EECE8",
   "name": "Guild of Antiquities Paint",
@@ -40796,6 +41788,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_BosCamo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Ultracite_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B523",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_RArm",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -40979,6 +41993,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Ultracite_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B525",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_RLeg",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Ultracite_RightLeg_Material_Paint_KDInkwell",
   "formId": "0x005EECEA",
   "name": "Guild of Antiquities Paint",
@@ -41148,6 +42184,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_BosCamo"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Ultracite_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B527",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Ultracite",
+   "ma_PA_Ultracite_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -41915,6 +42973,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Union_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52C",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Union_Helmet_Material_Paint_REUSE",
   "formId": "0x006BEEBD",
   "name": "Guts & Grits Paint",
@@ -41974,6 +43055,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_Tricentennial"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Union_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B528",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -42047,6 +43150,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Union_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52A",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Union_LeftLeg_Material_Paint_REUSE",
   "formId": "0x006BEEBB",
   "name": "Guts & Grits Paint",
@@ -42106,6 +43231,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_Tricentennial"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Union_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B529",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -42179,6 +43326,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Union_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52B",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_Union_RightLeg_Material_Paint_REUSE",
   "formId": "0x006BEEBC",
   "name": "Guts & Grits Paint",
@@ -42238,6 +43407,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_Tricentennial"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Union_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B52D",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PA_Union",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -43300,6 +44491,138 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_Vulcan_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B539",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Vulcan_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B534",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Vulcan_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B535",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Vulcan_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B537",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Vulcan_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B536",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_Vulcan_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B538",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Hellcat",
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
   "id": "ATX_mod_PowerArmor_Vulcan_Torso_Misc_JetPack_LadyLibertyPrime",
   "formId": "0x0085726A",
   "name": "Lady Liberty Prime Jetpack",
@@ -43994,6 +45317,29 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_X01_Helmet_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51A",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PA_Material",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_X01_Helmet_Material_Paint_FreeStates01",
   "formId": "0x00556229",
   "name": "Survivalist Paint",
@@ -44647,6 +45993,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_X01_LeftArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B516",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -45314,6 +46682,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_X01_LeftLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B518",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_X01_LeftLeg_Material_Paint_FreeStates01",
   "formId": "0x0055622B",
   "name": "Survivalist Paint",
@@ -45967,6 +47357,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_X01_RightArm_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B517",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -46634,6 +48046,28 @@
   "obtainable": true
  },
  {
+  "id": "ATX_mod_PowerArmor_X01_RightLeg_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B519",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "ATX_mod_PowerArmor_X01_RightLeg_Material_Paint_FreeStates01",
   "formId": "0x0055622D",
   "name": "Survivalist Paint",
@@ -47287,6 +48721,28 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_ATX_Carbon"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "ATX_mod_PowerArmor_X01_Torso_Material_Paint_DeepCavehunter",
+  "formId": "0x0094B51B",
+  "name": "Deep Cave Hunter",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PA_X01",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ATX_dn_HasMaterial_PA_ATX_DeepCavehunter"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -55354,59 +56810,41 @@
   "obtainable": false
  },
  {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_Appearance",
-  "formId": "0x007FFF1A",
-  "name": "Secret Settler Paint",
+  "id": "HIDE_mod_Armor_BOSInfantry_Deaddrop_Paint",
+  "formId": "0x0098DABE",
+  "name": "Dead Drop Paint",
   "description": "",
   "attachPointFormId": "0x001CB99B",
   "attachPointEdid": "ap_armor_Paint",
   "targetKeywords": [
    "ma_armor_Generic_Paint",
-   "ma_armor_SecretService",
-   "HIDE_ma_SecretService_Drifter"
+   "ma_armor_BOSInfantry"
   ],
   "modifiers": [],
-  "addedKeywords": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
   "notes": [],
   "obtainable": true
  },
  {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_CustomName_ArmLeft",
-  "formId": "0x007FFF1E",
-  "name": "Secret Settler Custom Name Arm Left",
+  "id": "HIDE_Mod_Custom_SecretService_Drifter_Appearance",
+  "formId": "0x007FFF1A",
+  "name": "The Drifter Paint",
   "description": "",
-  "attachPointFormId": "0x0047A264",
-  "attachPointEdid": "ap_customName",
-  "targetKeywords": [],
-  "modifiers": [],
-  "addedKeywords": [
-   "ObjectTypeUnique",
-   "CustomItem_SpeciallyNamed",
-   "HIDE_CustomItemName_SecretService_Drifter_Armor",
-   "HIDE_CustomItemName_SecretService_Drifter_ArmLeft"
+  "attachPointFormId": "0x001CB99B",
+  "attachPointEdid": "ap_armor_Paint",
+  "targetKeywords": [
+   "ma_armor_Generic_Paint",
+   "ma_armor_SecretService",
+   "ma_SecretService_Drifter"
   ],
-  "hasEnchantments": false,
-  "notes": [],
-  "obtainable": true
- },
- {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_CustomName_ArmRight",
-  "formId": "0x007FFF1F",
-  "name": "Secret Settler Custom Name Arm Right",
-  "description": "",
-  "attachPointFormId": "0x0047A264",
-  "attachPointEdid": "ap_customName",
-  "targetKeywords": [],
   "modifiers": [],
-  "addedKeywords": [
-   "ObjectTypeUnique",
-   "CustomItem_SpeciallyNamed",
-   "HIDE_CustomItemName_SecretService_Drifter_Armor",
-   "HIDE_CustomItemName_SecretService_Drifter_ArmRight"
-  ],
+  "addedKeywords": [],
   "hasEnchantments": false,
+  "hasGrantingCobj": true,
   "notes": [],
   "obtainable": true
  },
@@ -55430,63 +56868,6 @@
   "obtainable": false
  },
  {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_CustomName_LegLeft",
-  "formId": "0x007FFF1D",
-  "name": "Secret Settler Custom Name Leg Left",
-  "description": "",
-  "attachPointFormId": "0x0047A264",
-  "attachPointEdid": "ap_customName",
-  "targetKeywords": [],
-  "modifiers": [],
-  "addedKeywords": [
-   "ObjectTypeUnique",
-   "CustomItem_SpeciallyNamed",
-   "HIDE_CustomItemName_SecretService_Drifter_Armor",
-   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
-  ],
-  "hasEnchantments": false,
-  "notes": [],
-  "obtainable": true
- },
- {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_CustomName_LegRight",
-  "formId": "0x007FFF19",
-  "name": "Secret Settler Custom Name Leg Right",
-  "description": "",
-  "attachPointFormId": "0x0047A264",
-  "attachPointEdid": "ap_customName",
-  "targetKeywords": [],
-  "modifiers": [],
-  "addedKeywords": [
-   "ObjectTypeUnique",
-   "CustomItem_SpeciallyNamed",
-   "HIDE_CustomItemName_SecretService_Drifter_Armor",
-   "HIDE_CustomItemName_SecretService_Drifter_LegRight"
-  ],
-  "hasEnchantments": false,
-  "notes": [],
-  "obtainable": true
- },
- {
-  "id": "HIDE_Mod_Custom_SecretService_Drifter_CustomName_Torso",
-  "formId": "0x007FFF20",
-  "name": "Secret Settler Custom Name Torso",
-  "description": "",
-  "attachPointFormId": "0x0047A264",
-  "attachPointEdid": "ap_customName",
-  "targetKeywords": [],
-  "modifiers": [],
-  "addedKeywords": [
-   "ObjectTypeUnique",
-   "CustomItem_SpeciallyNamed",
-   "HIDE_CustomItemName_SecretService_Drifter_Armor",
-   "HIDE_CustomItemName_SecretService_Drifter_Torso"
-  ],
-  "hasEnchantments": false,
-  "notes": [],
-  "obtainable": true
- },
- {
   "id": "HIDE_Mod_Custom_SecretService_Drifter_SpecialEffect",
   "formId": "0x007FFF1B",
   "name": "Secret Settler Special Effect",
@@ -55495,7 +56876,7 @@
   "attachPointEdid": "ap_armor_misc",
   "targetKeywords": [
    "ma_armor_SecretService",
-   "HIDE_ma_SecretService_Drifter"
+   "ma_SecretService_Drifter"
   ],
   "modifiers": [],
   "addedKeywords": [],
@@ -56232,7 +57613,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -57501,7 +58882,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -58630,7 +60011,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -59817,7 +61198,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -60664,7 +62045,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -61370,7 +62751,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -62580,7 +63961,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -64031,7 +65412,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -65055,7 +66436,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -66078,7 +67459,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -68454,7 +69835,7 @@
     "conditions": [
      {
       "kind": "weaponKeyword",
-      "keyword": "WeaponTypeThrown",
+      "keyword": "WeaponTypeThrowingKnife",
       "present": true
      }
     ]
@@ -70529,6 +71910,507 @@
   ],
   "hasEnchantments": false,
   "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmLeft_1",
+  "formId": "0x00970628",
+  "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 1)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [
+   {
+    "id": "0x00970628:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x00970628",
+     "edid": "mod_custom_Drifter_ArmLeft_1",
+     "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 1)"
+    },
+    "bucket": "dbm",
+    "op": "ADD",
+    "curve": {
+     "input": "killStreak",
+     "points": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 1,
+       "y": 5
+      },
+      {
+       "x": 10,
+       "y": 50
+      }
+     ]
+    },
+    "curveScale": 0.01,
+    "conditions": [
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeUnarmed",
+       "WeaponTypeMeleeGeneral"
+      ]
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed"
+  ],
+  "hasEnchantments": true,
+  "variantOf": "modcol_custom_Drifter_ArmLeft_Selector",
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmLeft_2",
+  "formId": "0x00970629",
+  "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 2)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [
+   {
+    "id": "0x00970629:perk:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x00970629",
+     "edid": "mod_custom_Drifter_ArmLeft_2",
+     "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 2)"
+    },
+    "bucket": "weaponMinRange",
+    "op": "MUL_ADD",
+    "value": 0.30000000000000004,
+    "conditions": [
+     {
+      "kind": "aimingDownSights",
+      "value": true
+     },
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeRifle",
+       "WeaponTypeShotgun",
+       "WeaponTypePistol"
+      ]
+     },
+     {
+      "kind": "weaponKeyword",
+      "keyword": "WeaponTypeHeavyGun",
+      "present": false
+     }
+    ]
+   },
+   {
+    "id": "0x00970629:perk:1",
+    "source": {
+     "kind": "omod",
+     "formId": "0x00970629",
+     "edid": "mod_custom_Drifter_ArmLeft_2",
+     "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 2)"
+    },
+    "bucket": "weaponMaxRange",
+    "op": "MUL_ADD",
+    "value": 0.30000000000000004,
+    "conditions": [
+     {
+      "kind": "aimingDownSights",
+      "value": true
+     },
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeRifle",
+       "WeaponTypeShotgun",
+       "WeaponTypePistol"
+      ]
+     },
+     {
+      "kind": "weaponKeyword",
+      "keyword": "WeaponTypeHeavyGun",
+      "present": false
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_ArmLeft_Selector",
+  "notes": [
+   "perk Crackshot03: HasPerk(CUT_Crackshot04)=0",
+   "perk Crackshot03: entry point Mod Cone-of-fire Mult — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmLeft_3",
+  "formId": "0x0097062A",
+  "name": "modcol_custom_Drifter_ArmLeft_Selector (mod custom Drifter Arm Left 3)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_ArmLeft_Selector",
+  "notes": [
+   "ActorValues on LastLaughFreeGrenadeChanceAV — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmRight_1",
+  "formId": "0x00970637",
+  "name": "modcol_custom_Drifter_ArmRight_Selector (mod custom Drifter Arm Right 1)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [
+   {
+    "id": "0x00970637:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x00970637",
+     "edid": "mod_custom_Drifter_ArmRight_1",
+     "name": "modcol_custom_Drifter_ArmRight_Selector (mod custom Drifter Arm Right 1)"
+    },
+    "bucket": "dbm",
+    "op": "ADD",
+    "curve": {
+     "input": "killStreak",
+     "points": [
+      {
+       "x": 0,
+       "y": 0
+      },
+      {
+       "x": 1,
+       "y": 5
+      },
+      {
+       "x": 10,
+       "y": 50
+      }
+     ]
+    },
+    "curveScale": 0.01,
+    "conditions": [
+     {
+      "kind": "damageTypeScope",
+      "types": [
+       "explosive"
+      ]
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": true,
+  "variantOf": "modcol_custom_Drifter_ArmRight_Selector",
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmRight_2",
+  "formId": "0x00970638",
+  "name": "modcol_custom_Drifter_ArmRight_Selector (mod custom Drifter Arm Right 2)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_ArmRight_Selector",
+  "notes": [
+   "perk mod_custom_Drifter_VATAccKillstreak_Perk: entry point Mod VATS Hit Chance uses Multiply 1 + Actor Value Mult — skipped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_ArmRight_3",
+  "formId": "0x00970639",
+  "name": "modcol_custom_Drifter_ArmRight_Selector (mod custom Drifter Arm Right 3)",
+  "description": "You are Immune to Your Explosions",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_ArmRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "ImmuneToSelfExplosivesKeyword"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_ArmRight_Selector",
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegLeft_1",
+  "formId": "0x007FFF1D",
+  "name": "modcol_custom_Drifter_LegLeft_Selector (mod custom Drifter Leg Left 1)",
+  "description": "+1% Movement Speed per Kill while on a Kill Streak (Max 10)",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": true,
+  "variantOf": "modcol_custom_Drifter_LegLeft_Selector",
+  "notes": [
+   "MGEF AbFortifyActorSpeedMult: zero magnitude, no curve — script/scaled, needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegLeft_2",
+  "formId": "0x00970626",
+  "name": "modcol_custom_Drifter_LegLeft_Selector (mod custom Drifter Leg Left 2)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_LegLeft_Selector",
+  "notes": [
+   "perk GrimReapersSprint01: entry point Mod VATS Player AP On Kill — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegLeft_3",
+  "formId": "0x00970627",
+  "name": "modcol_custom_Drifter_LegLeft_Selector (mod custom Drifter Leg Left 3)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegLeft",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_LegLeft_Selector",
+  "notes": [
+   "perk mod_custom_Drifter_LLCrit_Perk: IsBleedingOut()=1",
+   "perk mod_custom_Drifter_LLCrit_Perk: entry point Mod My Critical Hit Chance — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegRight_1",
+  "formId": "0x00970634",
+  "name": "modcol_custom_Drifter_LegRight_Selector (mod custom Drifter Leg Right 1)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": true,
+  "variantOf": "modcol_custom_Drifter_LegRight_Selector",
+  "notes": [
+   "MGEF mod_custom_HPRegen_Effect: zero magnitude, no curve — script/scaled, needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegRight_2",
+  "formId": "0x00970635",
+  "name": "modcol_custom_Drifter_LegRight_Selector (mod custom Drifter Leg Right 2)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": true,
+  "variantOf": "modcol_custom_Drifter_LegRight_Selector",
+  "notes": [
+   "MGEF mod_custom_Drifter_APRegen_Effect: zero magnitude, no curve — script/scaled, needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_LegRight_3",
+  "formId": "0x00970636",
+  "name": "modcol_custom_Drifter_LegRight_Selector (mod custom Drifter Leg Right 3)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_LegRight",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "HIDE_CustomItemName_SecretService_Drifter_LegLeft"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_LegRight_Selector",
+  "notes": [
+   "perk mod_custom_Drifter_KillstreakDuration: entry point Mod Killstreak Duration — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_Torso_1",
+  "formId": "0x0097062B",
+  "name": "modcol_custom_Drifter_Torso_Selector (mod custom Drifter Torso 1)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_Torso",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_Torso_Selector",
+  "notes": [
+   "perk mod_custom_Drifter_DRPreKill_Perk: entry point Mod Incoming Weapon Damage uses Multiply 1 + Actor Value Mult — skipped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_Torso_2",
+  "formId": "0x0097062C",
+  "name": "modcol_custom_Drifter_Torso_Selector (mod custom Drifter Torso 2)",
+  "description": "On Taking Fatal Damage Consume All Kill Streak Stacks to Auto Revive",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_Torso",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor",
+   "EnableKillStreakRevive"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_Torso_Selector",
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_custom_Drifter_Torso_3",
+  "formId": "0x0097062D",
+  "name": "modcol_custom_Drifter_Torso_Selector (mod custom Drifter Torso 3)",
+  "description": "",
+  "attachPointFormId": "0x0047A264",
+  "attachPointEdid": "ap_customName",
+  "targetKeywords": [
+   "ma_Armor_Torso",
+   "ma_armor_SecretService"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "ObjectTypeUnique",
+   "CustomItem_SpeciallyNamed",
+   "HIDE_CustomItemName_SecretService_Drifter_Armor"
+  ],
+  "hasEnchantments": false,
+  "variantOf": "modcol_custom_Drifter_Torso_Selector",
+  "notes": [
+   "ActorValues on LastLaughBonusGrenadeAV — unmapped"
+  ],
   "obtainable": true
  },
  {
@@ -73618,7 +75500,7 @@
   "hasGrantingCobj": true,
   "notes": [
    "MGEF Legendary_Armor_GluttonAddPerkGhoulDescription archetype Script — needs override",
-   "perk Legendary_Glutton_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "perk Legendary_Glutton_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "perk Legendary_Glutton_Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "obtainable": true
@@ -74298,7 +76180,7 @@
   "hasEnchantments": true,
   "hasGrantingCobj": true,
   "notes": [
-   "perk LegendaryIncreaseHealingPerk: OR-group[EPAlchemyEffectHasKeyword(ChemDispelRadX)=1 | EPAlchemyEffectHasKeyword(ChemTypeRadaway)=1 | EPAlchemyEffectHasKeyword(ChemTypeStimpack)=1]"
+   "perk LegendaryIncreaseHealingPerk: OR-group[EPEffectHasKeyword(ChemDispelRadX)=1 | EPEffectHasKeyword(ChemTypeRadaway)=1 | EPEffectHasKeyword(ChemTypeStimpack)=1]"
   ],
   "obtainable": true
  },
@@ -74464,6 +76346,29 @@
   "obtainable": true
  },
  {
+  "id": "mod_Legendary_Armor3_Nimble",
+  "formId": "0x0083DA60",
+  "name": "Nimble",
+  "description": "",
+  "attachPointFormId": "0x004E89A9",
+  "attachPointEdid": "ap_Legendary3",
+  "targetKeywords": [
+   "ma_legendarycrafting_armor"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "FeaturedItem",
+   "BOUNTY_HasLegendary_Armor_Reflex",
+   "HasLegendary_Mod"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on STAT_EvadeChance — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
   "id": "mod_Legendary_Armor3_RadsRegen",
   "formId": "0x00606B6D",
   "name": "Dissipating",
@@ -74504,29 +76409,6 @@
   "hasGrantingCobj": true,
   "notes": [
    "ActorValues on STAT_LimbDamageResistance — unmapped"
-  ],
-  "obtainable": true
- },
- {
-  "id": "mod_Legendary_Armor3_Reflex",
-  "formId": "0x0083DA60",
-  "name": "Reflex",
-  "description": "",
-  "attachPointFormId": "0x004E89A9",
-  "attachPointEdid": "ap_Legendary3",
-  "targetKeywords": [
-   "ma_legendarycrafting_armor"
-  ],
-  "modifiers": [],
-  "addedKeywords": [
-   "FeaturedItem",
-   "BOUNTY_HasLegendary_Armor_Reflex",
-   "HasLegendary_Mod"
-  ],
-  "hasEnchantments": false,
-  "hasGrantingCobj": true,
-  "notes": [
-   "ActorValues on STAT_EvadeChance — unmapped"
   ],
   "obtainable": true
  },
@@ -74634,7 +76516,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightAmmoValue — unmapped",
    "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: GetIsObjectType(Ammunition)=1",
-   "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -74658,7 +76540,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightFoodDrinkChemsValue — unmapped",
    "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: OR-group[HasKeyword(ObjectTypeChem)=1 | HasKeyword(ObjectTypeDrink)=1 | HasKeyword(ObjectTypeFood)=1]",
-   "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -74682,7 +76564,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightJunkValue — unmapped",
    "perk Legendary_Armor_WeightJunkPerk: IsJunkItem()=1",
-   "perk Legendary_Armor_WeightJunkPerk: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightJunkPerk: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -74707,7 +76589,7 @@
    "ActorValues on Legendary_Armor_WeightWeaponsValue — unmapped",
    "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: GetIsObjectType(Weapon)=1",
    "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: HasKeyword(ObjectTypeOrdnance)=0",
-   "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -77753,7 +79635,7 @@
   "hasGrantingCobj": true,
   "notes": [
    "MGEF Legendary_Armor_GluttonAddPerkGhoulDescription archetype Script — needs override",
-   "perk Legendary_Glutton_Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "perk Legendary_Glutton_Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "perk Legendary_Glutton_Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "obtainable": true
@@ -78453,7 +80335,7 @@
   "hasEnchantments": true,
   "hasGrantingCobj": true,
   "notes": [
-   "perk LegendaryIncreaseHealingPerk: OR-group[EPAlchemyEffectHasKeyword(ChemDispelRadX)=1 | EPAlchemyEffectHasKeyword(ChemTypeRadaway)=1 | EPAlchemyEffectHasKeyword(ChemTypeStimpack)=1]"
+   "perk LegendaryIncreaseHealingPerk: OR-group[EPEffectHasKeyword(ChemDispelRadX)=1 | EPEffectHasKeyword(ChemTypeRadaway)=1 | EPEffectHasKeyword(ChemTypeStimpack)=1]"
   ],
   "obtainable": true
  },
@@ -78683,7 +80565,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightAmmoValue — unmapped",
    "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: GetIsObjectType(Ammunition)=1",
-   "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightAmmoPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -78708,7 +80590,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightFoodDrinkChemsValue — unmapped",
    "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: OR-group[HasKeyword(ObjectTypeChem)=1 | HasKeyword(ObjectTypeDrink)=1 | HasKeyword(ObjectTypeFood)=1]",
-   "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightFoodDrinkChemsPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -78733,7 +80615,7 @@
   "notes": [
    "ActorValues on Legendary_Armor_WeightJunkValue — unmapped",
    "perk Legendary_Armor_WeightJunkPerk: IsJunkItem()=1",
-   "perk Legendary_Armor_WeightJunkPerk: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightJunkPerk: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -78759,7 +80641,7 @@
    "ActorValues on Legendary_Armor_WeightWeaponsValue — unmapped",
    "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: GetIsObjectType(Weapon)=1",
    "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: HasKeyword(ObjectTypeOrdnance)=0",
-   "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: entry point Mod Item Weight — not modeled"
+   "perk Legendary_Armor_WeightWeaponsPerkDUPLICATE000: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -81469,6 +83351,138 @@
   "modifiers": [],
   "addedKeywords": [
    "dn_HasMaterial_PA_Standard"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_ArmLeft_Material_Paint",
+  "formId": "0x0098663D",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_LArm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_ArmRight_Material_Paint",
+  "formId": "0x0098663C",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_RArm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_Helmet_Material_Paint",
+  "formId": "0x0098663E",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_Helmet"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_LegLeft_Material_Paint",
+  "formId": "0x0098663F",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_LLeg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_LegRight_Material_Paint",
+  "formId": "0x00986640",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_RLeg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "mod_PowerArmor_Hellcat_DeadDrop_Torso_Material_Paint",
+  "formId": "0x00986641",
+  "name": "Dead Drop Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PowerArmorMod",
+   "ma_PA_Material",
+   "ma_PA_Hellcat",
+   "ma_Hellcat_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "HIDE_dn_HasMaterial_DeadDrop"
   ],
   "hasEnchantments": false,
   "hasGrantingCobj": true,
@@ -121052,6 +123066,1257 @@
   "obtainable": true
  },
  {
+  "id": "SCORE_S28_mod_armor_Tempest_Arm_Material_0",
+  "formId": "0x007551CB",
+  "name": "Standard",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Arm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_0"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Arm_Material_1",
+  "formId": "0x007551CC",
+  "name": "Welded",
+  "description": "Better Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Arm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_1",
+   "dn_HasMaterial_1"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Arm_Material_2",
+  "formId": "0x007551C0",
+  "name": "Tempered",
+  "description": "Improved Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Arm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_2",
+   "dn_HasMaterial_2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Arm_Material_3",
+  "formId": "0x007551D0",
+  "name": "Hardened",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Arm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_3",
+   "dn_HasMaterial_3"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Arm_Material_4",
+  "formId": "0x007551CD",
+  "name": "Buttressed",
+  "description": "Exceptional Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Arm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_4",
+   "dn_HasMaterial_4"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Leg_Material_0",
+  "formId": "0x007551CE",
+  "name": "Standard",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Leg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Leg_Material_1",
+  "formId": "0x007551CF",
+  "name": "Welded",
+  "description": "Better Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Leg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_1",
+   "dn_HasMaterial_1"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Leg_Material_2",
+  "formId": "0x007551D1",
+  "name": "Tempered",
+  "description": "Improved Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Leg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_2",
+   "dn_HasMaterial_2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Leg_Material_3",
+  "formId": "0x007551D2",
+  "name": "Hardened",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Leg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_3",
+   "dn_HasMaterial_3"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Leg_Material_4",
+  "formId": "0x007551D4",
+  "name": "Buttressed",
+  "description": "Exceptional Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Leg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_4",
+   "dn_HasMaterial_4"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Limb_ImprovedCarryCapacity",
+  "formId": "0x007551B7",
+  "name": "Pocketed",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_Limb"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ExtraCarryCapacity"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on CarryWeight — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Limb_ImprovedCarryCapacity2",
+  "formId": "0x007551D5",
+  "name": "Deep Pocketed",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_Limb"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ExtraCarryCapacity2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on CarryWeight — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Limb_Lighter",
+  "formId": "0x007551D6",
+  "name": "Lighter Build",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_Limb"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551D6:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551D6",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_Limb_Lighter",
+     "name": "Lighter Build"
+    },
+    "bucket": "apMax",
+    "op": "ADD",
+    "value": 5,
+    "conditions": []
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Lighter"
+  ],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Limb_Lighter2",
+  "formId": "0x007551D3",
+  "name": "Ultra-Light Build",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_Limb"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551D3:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551D3",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_Limb_Lighter2",
+     "name": "Ultra-Light Build"
+    },
+    "bucket": "apMax",
+    "op": "ADD",
+    "value": 10,
+    "conditions": []
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Lighter2"
+  ],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": false
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified",
+  "formId": "0x007551C4",
+  "name": "Amplified",
+  "description": "+5% Energy Weapon Speed",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551C4:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551C4",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified",
+     "name": "Amplified"
+    },
+    "bucket": "fireRateSpeed",
+    "op": "ADD",
+    "value": 5,
+    "conditions": [
+     {
+      "kind": "weaponKeyword",
+      "keyword": "WeaponTypeEnergy",
+      "present": true
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Amplified"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_BetterBlocking",
+  "formId": "0x007551AB",
+  "name": "Braced",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_BetterBlocking"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on ArmorBlockPercent — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Brawler",
+  "formId": "0x007551D7",
+  "name": "Brawling",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551D7:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551D7",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Brawler",
+     "name": "Brawling"
+    },
+    "bucket": "dbm",
+    "op": "ADD",
+    "value": 0.1,
+    "conditions": [
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeHandToHand",
+       "WeaponTypeUnarmed"
+      ]
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Brawler"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_Brawler_AV — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_IgnoreArmor",
+  "formId": "0x007551D8",
+  "name": "Weighted",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551D8:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551D8",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_IgnoreArmor",
+     "name": "Weighted"
+    },
+    "bucket": "armorPenFlat",
+    "op": "ADD",
+    "value": 5,
+    "conditions": [
+     {
+      "kind": "wornPieceCount",
+      "keyword": "dn_HasLining_IgnoreArmor",
+      "count": 1
+     },
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeHandToHand",
+       "WeaponTypeMelee2H",
+       "WeaponTypeMelee1H",
+       "WeaponTypeUnarmed"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "0x007551D8:ench:1",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551D8",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_IgnoreArmor",
+     "name": "Weighted"
+    },
+    "bucket": "armorPenFlat",
+    "op": "ADD",
+    "value": 10,
+    "conditions": [
+     {
+      "kind": "wornPieceCount",
+      "keyword": "dn_HasLining_IgnoreArmor",
+      "count": 2
+     },
+     {
+      "kind": "weaponKeywordAny",
+      "keywords": [
+       "WeaponTypeHandToHand",
+       "WeaponTypeMelee2H",
+       "WeaponTypeMelee1H",
+       "WeaponTypeUnarmed"
+      ]
+     }
+    ]
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_IgnoreArmor"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_IgnoreArmor_AV — unmapped",
+   "perk mod_armor_IgnoreArmorPerk: Mod Target Damage Resistance on Mod_IgnoreArmor_AV — multiplicative arm intentionally not extracted (unverified double-dip vs flat rows)"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_ReducedPowerAttack",
+  "formId": "0x007551BB",
+  "name": "Aerodynamic",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ReducedPowerAttack"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_ReducedPowerAttack_AV — unmapped",
+   "perk mod_armor_ReducedPowerAttackPerk: entry point Mod Power Attack Action Points — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Stabilized",
+  "formId": "0x007551DA",
+  "name": "Stabilized",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbArm"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_Stabilized"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_Stabilized_AV — unmapped",
+   "perk mod_armor_StabilizedPerk: entry point Mod Actor Scope Stability — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_Accelerated",
+  "formId": "0x007551C6",
+  "name": "Accelerated",
+  "description": "+5% Move Speed",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbLeg"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551C6:ench:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551C6",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_Accelerated",
+     "name": "Accelerated"
+    },
+    "bucket": "moveSpeedBonus",
+    "op": "ADD",
+    "value": 0.05,
+    "conditions": []
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Accelerated"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_ReducedFallingDamage",
+  "formId": "0x007551DB",
+  "name": "Cushioned",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbLeg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ReducedFallDamage"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on FallingDamageMod — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_ReducedSprint",
+  "formId": "0x007551DC",
+  "name": "Custom Fitted",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbLeg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ReducedSprint"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_SprintAPArmor_AV — unmapped",
+   "perk mod_armor_ReducedSprintPerk: entry point Mod Sprint AP Drain Rate — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_StealthMove",
+  "formId": "0x007551B5",
+  "name": "Sleek",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Lining_LimbLeg"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_StealthMove"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on Mod_StealthMove_AV — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Acclimatized",
+  "formId": "0x007551C9",
+  "name": "Acclimatized Lining",
+  "description": "Faster recovery from Chill",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_Acclimatized"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on StatusRecoveryCryo — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Explosion1",
+  "formId": "0x007551A6",
+  "name": "Padded",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_Explosion1"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "perk mod_armor_Explosion1Perk: entry point Mod Incoming Explosion Damage — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Explosion2",
+  "formId": "0x007551B0",
+  "name": "Dense",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_Explosion2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "perk mod_armor_Explosion2Perk: entry point Mod Incoming Explosion Damage — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_FlameResistance",
+  "formId": "0x007551AA",
+  "name": "Asbestos Lining",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_FlameResistance"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_ImprovedCarryCapacity",
+  "formId": "0x007551AD",
+  "name": "Pocketed",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ExtraCarryCapacity"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on CarryWeight — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_ImprovedCarryCapacity2",
+  "formId": "0x007551AF",
+  "name": "Deep Pocketed",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ExtraCarryCapacity2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on CarryWeight — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_LessStagger",
+  "formId": "0x007551B2",
+  "name": "Pneumatic",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_LessStagger"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "perk mod_armor_LessStagger: entry point Mod Incoming Stagger — not modeled"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Lighter",
+  "formId": "0x007551B3",
+  "name": "Lighter Build",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551B3:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551B3",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Lighter",
+     "name": "Lighter Build"
+    },
+    "bucket": "apMax",
+    "op": "ADD",
+    "value": 10,
+    "conditions": []
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Lighter"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Lighter2",
+  "formId": "0x007551B9",
+  "name": "Ultra-Light Build",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [
+   {
+    "id": "0x007551B9:0",
+    "source": {
+     "kind": "omod",
+     "formId": "0x007551B9",
+     "edid": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Lighter2",
+     "name": "Ultra-Light Build"
+    },
+    "bucket": "apMax",
+    "op": "ADD",
+    "value": 20,
+    "conditions": []
+   }
+  ],
+  "addedKeywords": [
+   "dn_HasLining_Lighter2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_Mesh_BioComm",
+  "formId": "0x007551BA",
+  "name": "BioCommMesh",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_BioComm"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [
+   "ActorValues on STAT_ChemDuration — unmapped"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Lining_Torso_ResistanceRadiation",
+  "formId": "0x007551BC",
+  "name": "Lead Lined",
+  "description": "",
+  "attachPointFormId": "0x00022821",
+  "attachPointEdid": "ap_armor_Lining",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasLining_ResistanceRadiation"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Torso_Material_0",
+  "formId": "0x007551B4",
+  "name": "Standard",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Torso_Material_1",
+  "formId": "0x007551BD",
+  "name": "Welded",
+  "description": "Better Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_1",
+   "dn_HasMaterial_1"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Torso_Material_2",
+  "formId": "0x007551A7",
+  "name": "Tempered",
+  "description": "Improved Damage Resistance, Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_2",
+   "dn_HasMaterial_2"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Torso_Material_3",
+  "formId": "0x007551BE",
+  "name": "Hardened",
+  "description": "Improved Damage Resistance. Superior Radiation Resistance and Energy Resistance.",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_3",
+   "dn_HasMaterial_3"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_armor_Tempest_Torso_Material_4",
+  "formId": "0x007551AE",
+  "name": "Buttressed",
+  "description": "",
+  "attachPointFormId": "0x000536C6",
+  "attachPointEdid": "ap_armor_Tier",
+  "targetKeywords": [
+   "SCORE_S28_ma_armor_Tempest_Torso"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_HasMaterial_4",
+   "dn_HasMaterial_4"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_BackPack_Effect_CapEater",
+  "formId": "0x00960D68",
+  "name": "Cap Eater",
+  "description": "",
+  "attachPointFormId": "0x00478770",
+  "attachPointEdid": "ap_Backpack_EffectMod",
+  "targetKeywords": [
+   "ma_armor_BackPack_EffectMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "dn_BackPack_effect_CapEater"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_BackPack_NewPaydayBackpack_Material_Default",
+  "formId": "0x0097F58E",
+  "name": "Payday Backpack",
+  "description": "Camera Pack Backpack",
+  "attachPointFormId": "0x0047876F",
+  "attachPointEdid": "ap_Backpack_MaterialMod",
+  "targetKeywords": [
+   "ma_armor_BackPack_Art_MaterialMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_BackPack_Standard_Material_PaydayBackpack"
+  ],
+  "hasEnchantments": false,
+  "hasGrantingCobj": true,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_ArmLeft",
+  "formId": "0x0095A778",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8D",
+  "attachPointEdid": "ap_PowerArmor_LArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmLeft",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_LPauldron_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_ArmRight",
+  "formId": "0x0095A77A",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8E",
+  "attachPointEdid": "ap_PowerArmor_RArmMod",
+  "targetKeywords": [
+   "ma_PA_ArmRight",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_RPauldron_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_Helmet",
+  "formId": "0x0095A77B",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x0003DAFC",
+  "attachPointEdid": "ap_PowerArmor_HeadMod",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze",
+   "PowerArmorHelmetLightOverride"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_Helmet_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_LegLeft",
+  "formId": "0x0095A77C",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F90",
+  "attachPointEdid": "ap_PowerArmor_LLegMod",
+  "targetKeywords": [
+   "ma_PA_LegLeft",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_LLeg_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_LegRight",
+  "formId": "0x0095A77D",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8F",
+  "attachPointEdid": "ap_PowerArmor_RLegMod",
+  "targetKeywords": [
+   "ma_PA_LegRight",
+   "ma_PA_Material",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_RLeg_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_ALL_Material_Paint_Blaze_Torso",
+  "formId": "0x0095A77E",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x00055F8C",
+  "attachPointEdid": "ap_PowerArmor_BodyMod",
+  "targetKeywords": [
+   "ma_PA_Material",
+   "ma_PA_Torso",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [
+   "SCORE_S28_dn_HasMaterial_PA_Blaze"
+  ],
+  "hasEnchantments": true,
+  "hasGrantingCobj": true,
+  "notes": [
+   "MGEF abPowerArmor_Blaze_Torso_VFX archetype Light — needs override"
+  ],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp",
+  "formId": "0x0095A77F",
+  "name": "Blaze of Glory Paint",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp_Blue",
+  "formId": "0x0095A780",
+  "name": "Blaze of Glory Paint",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp_Bright",
+  "formId": "0x0095A781",
+  "name": "Blaze of Glory Paint",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp_Purple",
+  "formId": "0x0095A776",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp_RedTactical",
+  "formId": "0x0095A777",
+  "name": "Blaze of Glory Paint",
+  "description": "",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_mod_PowerArmor_Blaze_Helmet_Headlamp_VaultBoy",
+  "formId": "0x0095A779",
+  "name": "Blaze of Glory Paint",
+  "description": "Adds headlamp.",
+  "attachPointFormId": "0x0095A774",
+  "attachPointEdid": "SCORE_S28_ap_PowerArmor_Blaze_Headlamp",
+  "targetKeywords": [
+   "ma_PA_Helmet",
+   "ma_PowerArmorMod"
+  ],
+  "modifiers": [],
+  "addedKeywords": [],
+  "hasEnchantments": false,
+  "notes": [],
+  "obtainable": true
+ },
+ {
   "id": "SCORE_S3_mod_BackPack_ArmorAce_Helmet_Flair1",
   "formId": "0x005EFF73",
   "name": "Armor Ace Helmet Backpack Flair",
@@ -128153,7 +131418,7 @@
   "hasGrantingCobj": true,
   "notes": [
    "perk WST_Backpack_Relief_Perk: OR-group[HasKeyword(ObjectTypeDrink)=1 | HasKeyword(ObjectTypeFood)=1]",
-   "perk WST_Backpack_Relief_Perk: entry point Mod Item Weight — not modeled"
+   "perk WST_Backpack_Relief_Perk: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  },
@@ -128406,7 +131671,7 @@
   "hasGrantingCobj": true,
   "notes": [
    "perk WST_Backpack_Pillager_Perk: OR-group[HasKeyword(ObjectTypeChem)=1 | HasKeyword(ObjectTypeStimpak)=1]",
-   "perk WST_Backpack_Pillager_Perk: entry point Mod Item Weight — not modeled"
+   "perk WST_Backpack_Pillager_Perk: entry point Mod Item Weight Mult — not modeled"
   ],
   "obtainable": true
  }

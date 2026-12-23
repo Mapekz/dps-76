@@ -23,7 +23,7 @@ export const perks: Record<PerkId, PerkNameEntry> = {
   [PerkId.Basher]: { name: 'Basher' },
   [PerkId.EasyTarget]: { name: 'Easy Target' },
   [PerkId.Incisor]: { name: 'Incisor' },
-  [PerkId.Barbarian]: { name: 'Barbarian' }, // SPECIAL-scaled: DR = STR value
+  [PerkId.Barbarian]: { name: 'Barbarian' }, // STR-scaled damage reduction with melee - not damage
   [PerkId.Blocker]: { name: 'Blocker' },
   [PerkId.NaturalStance]: { name: 'Natural Stance' }, // -25% stagger - not implemented
   [PerkId.BloodLuster]: { name: 'Blood Luster' }, // Team buff - not implemented

@@ -112,22 +112,6 @@ describe('derivePlayerStats', () => {
     );
     expect(stats.damageResistGain).toBe(65);
   });
-
-  it('Barbarian rank 1 at STR 15: armored DR 61, unarmored DR 122 (curve ×2)', () => {
-    const barbarian = getLoadoutModifiers('pts', [{ perkId: PerkId.Barbarian, rank: 1 }]);
-    const armored = derivePlayerStats(barbarian, baseSpecial({ strength: 15 }), {
-      ...conditions,
-      armorWorn: 'body',
-      playerDamageResist: 0,
-    });
-    const unarmored = derivePlayerStats(barbarian, baseSpecial({ strength: 15 }), {
-      ...conditions,
-      armorWorn: 'none',
-      playerDamageResist: 0,
-    });
-    expect(armored.damageResistGain).toBe(61);
-    expect(unarmored.damageResistGain).toBe(122);
-  });
 });
 
 describe('derivePlayerStats: AV pass-through (Barbarian killStreak→specialStrength, 2026-08-03)', () => {

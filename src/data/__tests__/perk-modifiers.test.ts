@@ -232,9 +232,9 @@ describe('perkHasEngineEffect (drives the perk picker\'s "no effect yet" badge)'
       expected: true,
     },
     {
-      name: 'is true for Barbarian (STR→DR damageResistGain fold + Iron Fist synergy)',
+      name: 'is false for Barbarian (STR-scaled damage reduction since 20261217, no longer Damage Resist)',
       perkId: PerkId.Barbarian,
-      expected: true,
+      expected: false,
     },
     // Quick Hands / Wild West Hands were the subject of concurrent work
     // (perk-overrides.ts's extraPerkModifiers, reloadSkipChance) — guard that

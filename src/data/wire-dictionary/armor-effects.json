@@ -1,5 +1,5 @@
 {
-  "nextIndex": 166,
+  "nextIndex": 169,
   "ids": {
     "DLC03_mod_armor_Marine_Arm_Material_0": 0,
     "DLC03_mod_armor_Marine_Arm_Material_1": 1,
@@ -85,7 +85,7 @@
     "mod_Legendary_Armor3_LockPick": 81,
     "mod_Legendary_Armor3_RadsRegen": 82,
     "mod_Legendary_Armor3_ReducedLimbDamage": 83,
-    "mod_Legendary_Armor3_Reflex": 84,
+    "mod_Legendary_Armor3_Nimble": 84,
     "mod_Legendary_Armor3_Sneak": 85,
     "mod_Legendary_Armor3_Toxic": 86,
     "mod_Legendary_Armor3_Waterbreathing": 87,
@@ -166,7 +166,10 @@
     "mod_armor_UnderArmor_style_standard": 162,
     "mod_armor_Wood_Lining_Shrouded": 163,
     "mod_armor_BOSInfantry_Lining_Limb_ThrownDamage": 164,
-    "mod_armor_BOSInfantry_Lining_Torso_RadResistanceReduce": 165
+    "mod_armor_BOSInfantry_Lining_Torso_RadResistanceReduce": 165,
+    "SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified": 166,
+    "SCORE_S28_mod_armor_Tempest_Lining_LimbLeg_Accelerated": 167,
+    "SCORE_S28_mod_armor_Tempest_Lining_Torso_Acclimatized": 168
   },
   "acknowledgedRemovals": []
 }

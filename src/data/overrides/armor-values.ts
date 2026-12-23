@@ -9,7 +9,8 @@ import type { Modifier } from '@/types/modifiers';
  * extracted ESM value; only the condition shape changes. Keyed by armor-OMOD
  * edid; `dataset.ts` applies this the same way `legendaryValueOverrides`
  * applies to weapon omods. `dataset.test.ts` enforces the value-preservation
- * promise above, so an ESM retune can't strand a literal here.
+ * promise above, so an ESM retune can't strand a literal here. The one entry
+ * that changes a value (Tempest Amplified) is pinned there as a divergence.
  *
  * Prefer fixing a translation artifact at its source in
  * `scripts/extract/normalize/mgef.ts` when the extractor has enough
@@ -22,6 +23,27 @@ import type { Modifier } from '@/types/modifiers';
  * own effect) or a gate sourced from an OMOD's prose description.
  */
 export const armorLegendaryValueOverrides: Readonly<Record<string, Modifier[]>> = {
+  // Tempest "Amplified" arm lining (20261217): the OMOD text reads "+5% Energy
+  // Weapon Speed", but its MGEF ArmorAmplifiedEffect 0x007551A5 adds a flat 5
+  // to AV weaponSpeedMult 0x00000312. Every other live writer of that AV uses
+  // fractions (Martial Artist 0.1/0.2/0.3, Thrill-Seeker's 0.03/kill), so the
+  // raw value would be +500% per arm. The text's 0.05 is used until someone
+  // measures it in game (docs/assumptions.md "Armor extraction pipeline").
+  SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified: [
+    {
+      id: '0x007551C4:ench:0',
+      source: {
+        kind: 'omod',
+        formId: '0x007551C4',
+        edid: 'SCORE_S28_mod_armor_Tempest_Lining_LimbArm_Amplified',
+        name: 'Amplified',
+      },
+      bucket: 'fireRateSpeed',
+      op: 'ADD',
+      value: 0.05,
+      conditions: [{ kind: 'weaponKeyword', keyword: 'WeaponTypeEnergy', present: true }],
+    },
+  ],
   // Bruiser's / Ranger's (armor + PA): "Melee/Ranged Weapons Deal +5% Bonus
   // Damage (up to +25% on Full Stack)" per the OMOD's own ESM description —
   // 5% per worn piece, same per-piece-scaling shape as Unyielding/2★ SPECIAL.

@@ -3525,7 +3525,8 @@
    "ma_legendarycrafting_weaponmelee",
    "WeaponTypeAutomaticMelee",
    "ma_legendarycrafting_weapon",
-   "UnsellableObject"
+   "UnsellableObject",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": true,
   "components": [
@@ -3615,6 +3616,7 @@
   ],
   "templateModFormIds": [
    "0x00571D9C",
+   "0x00945D3B",
    "0x005117BF",
    "0x008E075F",
    "0x008E076F",
@@ -3625,6 +3627,7 @@
   ],
   "defaultModFormIds": [
    "0x00571D9C",
+   "0x00945D3B",
    "0x005117BF"
   ],
   "attachParentSlots": [
@@ -3639,7 +3642,8 @@
    "0x00114364",
    "0x0047A264",
    "0x006214D8",
-   "0x00521926"
+   "0x00521926",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -4892,7 +4896,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_Melee_Appearance",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -4982,6 +4987,7 @@
   "templateModFormIds": [
    "0x001A0352",
    "0x005117BF",
+   "0x00945D3B",
    "0x000B9734",
    "0x002302FD",
    "0x00182CCF",
@@ -4995,7 +5001,8 @@
   ],
   "defaultModFormIds": [
    "0x001A0352",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -5007,7 +5014,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x0047A264"
+   "0x0047A264",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -6355,7 +6363,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -6445,6 +6454,7 @@
   "templateModFormIds": [
    "0x000E7C3E",
    "0x005117BF",
+   "0x00945D3B",
    "0x00230301",
    "0x009646CB",
    "0x009646CC",
@@ -6459,7 +6469,8 @@
   ],
   "defaultModFormIds": [
    "0x000E7C3E",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -6469,7 +6480,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -6494,7 +6506,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -6580,10 +6593,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x00349E45"
+   "0x00349E45",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x00349E45"
+   "0x00349E45",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x004E89A8",
@@ -6593,7 +6608,8 @@
    "0x001E32C8",
    "0x0005524C",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -6619,7 +6635,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -6705,10 +6722,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x00349E46"
+   "0x00349E46",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x00349E46"
+   "0x00349E46",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -6717,7 +6736,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -7259,7 +7279,12 @@
   "templateModFormIds": [
    "0x005894AB",
    "0x005894B4",
-   "0x0037D0C1"
+   "0x0037D0C1",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x00972C0D",
+   "0x005B68D8"
   ],
   "defaultModFormIds": [
    "0x005894AB",
@@ -7276,7 +7301,8 @@
    "0x0011103B",
    "0x00022499",
    "0x00114364",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0047A264"
   ],
   "modifiers": [],
   "obtainable": true
@@ -7303,7 +7329,8 @@
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
    "ma_Knife_Blades",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -7392,11 +7419,13 @@
   "templateModFormIds": [
    "0x00424492",
    "0x00424493",
+   "0x00945D3B",
    "0x0067F1E1"
   ],
   "defaultModFormIds": [
    "0x00424492",
-   "0x00424493"
+   "0x00424493",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -7407,6 +7436,7 @@
    "0x004E89AB",
    "0x006214D8",
    "0x001A001E",
+   "0x0092B358",
    "0x0032CD06"
   ],
   "modifiers": [],
@@ -9027,7 +9057,8 @@
    "NonPlayerTradable",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -9120,11 +9151,13 @@
   ],
   "templateModFormIds": [
    "0x00591668",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
    "0x00591668",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -9135,149 +9168,8 @@
    "0x004E89AB",
    "0x0000283C",
    "0x001A001E",
-   "0x006214D8"
-  ],
-  "modifiers": [],
-  "obtainable": true
- },
- {
-  "id": "Chainsaw_76",
-  "formId": "0x0004DF01",
-  "name": "Chainsaw",
-  "weaponTypeName": "TwoHandAxe",
-  "keywords": [
-   "s_40_Chainsaw",
-   "ma_Chainsaw",
-   "ma_CanHaveNullMuzzle",
-   "AnimsChainsaw",
-   "UI_WeaponTypeChainsaw_76",
-   "WeaponTypeChainsaw",
-   "ObjectTypeWeapon",
-   "PhotomodeGripHeavy",
-   "WeaponTypeMelee2H",
-   "WeaponTypeMeleeGeneral",
-   "ma_legendarycrafting_weaponmelee",
-   "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_Gun_Appearance",
-   "WeaponTypeAutomaticMelee",
-   "ma_legendarycrafting_weapon",
-   "ma_CanHavePaint",
-   "ma_ChainsawCanHaveFlamer",
-   "ma_ChainsawCanHaveDualBar"
-  ],
-  "isAutomaticFlag": true,
-  "components": [
-   {
-    "damageType": "ballistic",
-    "damageTypeEdid": null,
-    "amount": 0,
-    "tier": 12,
-    "curve": [
-     {
-      "x": 1,
-      "y": 8
-     },
-     {
-      "x": 5,
-      "y": 9
-     },
-     {
-      "x": 10,
-      "y": 11
-     },
-     {
-      "x": 15,
-      "y": 12
-     },
-     {
-      "x": 20,
-      "y": 14
-     },
-     {
-      "x": 25,
-      "y": 15
-     },
-     {
-      "x": 30,
-      "y": 17
-     },
-     {
-      "x": 35,
-      "y": 19
-     },
-     {
-      "x": 40,
-      "y": 22
-     },
-     {
-      "x": 45,
-      "y": 25
-     },
-     {
-      "x": 50,
-      "y": 28
-     }
-    ]
-   }
-  ],
-  "critDamageMult": 2,
-  "critChargeBonus": 1,
-  "sneakAttackMult": 2,
-  "speed": 1,
-  "attackDelaySec": 1,
-  "animationAttackSec": 2.2,
-  "animationFireSec": 0.6667,
-  "reloadSpeed": 1,
-  "animationReloadSec": 3.3667,
-  "capacity": 0,
-  "ammoPerShot": 1,
-  "actionPointCost": 9,
-  "projectileCount": 1,
-  "reach": 0.8,
-  "secondaryDamage": 1,
-  "damageBonusMult": 1,
-  "minRange": 256,
-  "maxRange": 256,
-  "outOfRangeDamageMult": -1,
-  "fullPowerSeconds": 0,
-  "fullPowerDamageMult": 0,
-  "minimumChargeTime": 0,
-  "eligibleLevels": [
-   20,
-   30,
-   40,
-   50
-  ],
-  "templateModFormIds": [
-   "0x0004DEF8",
-   "0x00597808",
-   "0x0037D0C1",
-   "0x003986EE",
-   "0x00796EB3",
-   "0x00796EB4",
-   "0x007904EA",
-   "0x007904EB",
-   "0x007904EC",
-   "0x007ACBF5"
-  ],
-  "defaultModFormIds": [
-   "0x0004DEF8",
-   "0x00597808",
-   "0x0037D0C1"
-  ],
-  "attachParentSlots": [
-   "0x0002249D",
-   "0x00022499",
-   "0x001E32C8",
-   "0x004E89A8",
-   "0x004E89A9",
-   "0x004E89AA",
-   "0x004E89AB",
    "0x006214D8",
-   "0x00114364",
-   "0x0047A264",
-   "0x001A8B4B",
-   "0x0004B6E1"
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -9285,7 +9177,7 @@
  {
   "id": "HIDE_crDrifterM79",
   "formId": "0x008035C2",
-  "name": "Chaos Engine",
+  "name": "Cauldron",
   "weaponTypeName": "Gun",
   "keywords": [
    "AnimsGripRifleStraight",
@@ -9521,208 +9413,208 @@
    {
     "damageType": "explosive",
     "damageTypeEdid": null,
-    "amount": 0,
-    "tier": 25,
+    "amount": 1,
+    "tier": 45,
     "curve": [
      {
       "x": 1,
-      "y": 19
+      "y": 165
      },
      {
       "x": 12,
-      "y": 22
-     },
-     {
-      "x": 23,
-      "y": 25
-     },
-     {
-      "x": 34,
-      "y": 29
-     },
-     {
-      "x": 45,
-      "y": 33
-     },
-     {
-      "x": 56,
-      "y": 38
-     },
-     {
-      "x": 67,
-      "y": 43
-     },
-     {
-      "x": 78,
-      "y": 49
-     },
-     {
-      "x": 89,
-      "y": 56
-     },
-     {
-      "x": 100,
-      "y": 64
-     },
-     {
-      "x": 111,
-      "y": 73
-     },
-     {
-      "x": 122,
-      "y": 84
-     },
-     {
-      "x": 133,
-      "y": 96
-     },
-     {
-      "x": 144,
-      "y": 109
-     },
-     {
-      "x": 155,
-      "y": 124
-     },
-     {
-      "x": 166,
-      "y": 142
-     },
-     {
-      "x": 177,
-      "y": 162
-     },
-     {
-      "x": 188,
       "y": 184
      },
      {
+      "x": 23,
+      "y": 205
+     },
+     {
+      "x": 34,
+      "y": 229
+     },
+     {
+      "x": 45,
+      "y": 256
+     },
+     {
+      "x": 56,
+      "y": 286
+     },
+     {
+      "x": 67,
+      "y": 319
+     },
+     {
+      "x": 78,
+      "y": 356
+     },
+     {
+      "x": 89,
+      "y": 397
+     },
+     {
+      "x": 100,
+      "y": 444
+     },
+     {
+      "x": 111,
+      "y": 495
+     },
+     {
+      "x": 122,
+      "y": 553
+     },
+     {
+      "x": 133,
+      "y": 617
+     },
+     {
+      "x": 144,
+      "y": 689
+     },
+     {
+      "x": 155,
+      "y": 769
+     },
+     {
+      "x": 166,
+      "y": 858
+     },
+     {
+      "x": 177,
+      "y": 958
+     },
+     {
+      "x": 188,
+      "y": 1069
+     },
+     {
       "x": 199,
-      "y": 210
+      "y": 1194
      },
      {
       "x": 210,
-      "y": 239
+      "y": 1332
      },
      {
       "x": 221,
-      "y": 273
+      "y": 1487
      },
      {
       "x": 232,
-      "y": 311
+      "y": 1660
      },
      {
       "x": 243,
-      "y": 355
+      "y": 1853
      },
      {
       "x": 254,
-      "y": 405
+      "y": 2069
      },
      {
       "x": 265,
-      "y": 462
+      "y": 2309
      },
      {
       "x": 276,
-      "y": 527
+      "y": 2577
      },
      {
       "x": 287,
-      "y": 601
+      "y": 2877
      },
      {
       "x": 298,
-      "y": 685
+      "y": 3212
      },
      {
       "x": 309,
-      "y": 781
+      "y": 3585
      },
      {
       "x": 320,
-      "y": 891
+      "y": 4002
      },
      {
       "x": 331,
-      "y": 1016
+      "y": 4467
      },
      {
       "x": 342,
-      "y": 1159
+      "y": 4986
      },
      {
       "x": 353,
-      "y": 1322
+      "y": 5566
      },
      {
       "x": 364,
-      "y": 1508
+      "y": 6213
      },
      {
       "x": 375,
-      "y": 1721
+      "y": 6936
      },
      {
       "x": 386,
-      "y": 1963
+      "y": 7742
      },
      {
       "x": 397,
-      "y": 2239
+      "y": 8642
      },
      {
       "x": 408,
-      "y": 2554
+      "y": 9647
      },
      {
       "x": 419,
-      "y": 2914
+      "y": 10769
      },
      {
       "x": 430,
-      "y": 3324
+      "y": 12021
      },
      {
       "x": 441,
-      "y": 3792
+      "y": 13419
      },
      {
       "x": 452,
-      "y": 4326
+      "y": 14980
      },
      {
       "x": 463,
-      "y": 4935
+      "y": 16721
      },
      {
       "x": 474,
-      "y": 5630
+      "y": 18666
      },
      {
       "x": 485,
-      "y": 6423
+      "y": 20837
      },
      {
       "x": 496,
-      "y": 7327
+      "y": 23260
      },
      {
       "x": 507,
-      "y": 8359
+      "y": 25965
      },
      {
       "x": 518,
-      "y": 9537
+      "y": 28984
      },
      {
       "x": 529,
-      "y": 10880
+      "y": 32355
      },
      {
       "x": 540,
-      "y": 12412
+      "y": 36117
      }
     ],
     "fromExplosion": true
@@ -9744,8 +9636,8 @@
   "reach": 1,
   "secondaryDamage": 15,
   "damageBonusMult": 1,
-  "minRange": 1250,
-  "maxRange": 5000,
+  "minRange": 256,
+  "maxRange": 3437,
   "outOfRangeDamageMult": 0.1,
   "fullPowerSeconds": 0,
   "fullPowerDamageMult": 0,
@@ -9759,20 +9651,12 @@
   "templateModFormIds": [
    "0x0008F0FB",
    "0x0008F173",
-   "0x0008F10A",
-   "0x004F6D76",
-   "0x00802184",
-   "0x00802185",
-   "0x00835A70"
+   "0x0008F10A"
   ],
   "defaultModFormIds": [
    "0x0008F0FB",
    "0x0008F173",
-   "0x0008F10A",
-   "0x004F6D76",
-   "0x00802184",
-   "0x00802185",
-   "0x00835A70"
+   "0x0008F10A"
   ],
   "attachParentSlots": [
    "0x0047A264",
@@ -9803,6 +9687,152 @@
   ],
   "modifiers": [],
   "obtainable": false
+ },
+ {
+  "id": "Chainsaw_76",
+  "formId": "0x0004DF01",
+  "name": "Chainsaw",
+  "weaponTypeName": "TwoHandAxe",
+  "keywords": [
+   "s_40_Chainsaw",
+   "ma_Chainsaw",
+   "ma_CanHaveNullMuzzle",
+   "AnimsChainsaw",
+   "UI_WeaponTypeChainsaw_76",
+   "WeaponTypeChainsaw",
+   "ObjectTypeWeapon",
+   "PhotomodeGripHeavy",
+   "WeaponTypeMelee2H",
+   "WeaponTypeMeleeGeneral",
+   "ma_legendarycrafting_weaponmelee",
+   "ma_Misc_Legendarycrafting_Weapon_Melee4",
+   "ma_Gun_Appearance",
+   "WeaponTypeAutomaticMelee",
+   "ma_legendarycrafting_weapon",
+   "ma_CanHavePaint",
+   "ma_ChainsawCanHaveFlamer",
+   "ma_ChainsawCanHaveDualBar",
+   "ma_MeleeGrip"
+  ],
+  "isAutomaticFlag": true,
+  "components": [
+   {
+    "damageType": "ballistic",
+    "damageTypeEdid": null,
+    "amount": 0,
+    "tier": 12,
+    "curve": [
+     {
+      "x": 1,
+      "y": 8
+     },
+     {
+      "x": 5,
+      "y": 9
+     },
+     {
+      "x": 10,
+      "y": 11
+     },
+     {
+      "x": 15,
+      "y": 12
+     },
+     {
+      "x": 20,
+      "y": 14
+     },
+     {
+      "x": 25,
+      "y": 15
+     },
+     {
+      "x": 30,
+      "y": 17
+     },
+     {
+      "x": 35,
+      "y": 19
+     },
+     {
+      "x": 40,
+      "y": 22
+     },
+     {
+      "x": 45,
+      "y": 25
+     },
+     {
+      "x": 50,
+      "y": 28
+     }
+    ]
+   }
+  ],
+  "critDamageMult": 2,
+  "critChargeBonus": 1,
+  "sneakAttackMult": 2,
+  "speed": 1,
+  "attackDelaySec": 1,
+  "animationAttackSec": 2.2,
+  "animationFireSec": 0.6667,
+  "reloadSpeed": 1,
+  "animationReloadSec": 3.3667,
+  "capacity": 0,
+  "ammoPerShot": 1,
+  "actionPointCost": 9,
+  "projectileCount": 1,
+  "reach": 0.8,
+  "secondaryDamage": 1,
+  "damageBonusMult": 1,
+  "minRange": 256,
+  "maxRange": 256,
+  "outOfRangeDamageMult": -1,
+  "fullPowerSeconds": 0,
+  "fullPowerDamageMult": 0,
+  "minimumChargeTime": 0,
+  "eligibleLevels": [
+   20,
+   30,
+   40,
+   50
+  ],
+  "templateModFormIds": [
+   "0x0004DEF8",
+   "0x00597808",
+   "0x00945D3B",
+   "0x0037D0C1",
+   "0x003986EE",
+   "0x00796EB3",
+   "0x00796EB4",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x007ACBF5"
+  ],
+  "defaultModFormIds": [
+   "0x0004DEF8",
+   "0x00597808",
+   "0x00945D3B",
+   "0x0037D0C1"
+  ],
+  "attachParentSlots": [
+   "0x0002249D",
+   "0x00022499",
+   "0x001E32C8",
+   "0x004E89A8",
+   "0x004E89A9",
+   "0x004E89AA",
+   "0x004E89AB",
+   "0x006214D8",
+   "0x00114364",
+   "0x0047A264",
+   "0x001A8B4B",
+   "0x0092B358",
+   "0x0004B6E1"
+  ],
+  "modifiers": [],
+  "obtainable": true
  },
  {
   "id": "CharGen_GolfClub_NoName",
@@ -11582,7 +11612,8 @@
    "ObjectTypeToy",
    "ChallengeTypeCommieWhacker",
    "ma_legendarycrafting_weapon",
-   "ma_legendarycrafting_weaponmelee"
+   "ma_legendarycrafting_weaponmelee",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -11671,6 +11702,7 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x0050E3F4",
    "0x007904EA",
    "0x007904EB",
@@ -11683,7 +11715,8 @@
    "0x008EDF2B"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -11693,7 +11726,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x0047A264"
+   "0x0047A264",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -12692,7 +12726,8 @@
    "WeaponTypeBow",
    "ma_legendarycrafting_weaponranged",
    "IsSingleShotWeapon",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_Gun_Appearance"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -12782,7 +12817,13 @@
    "0x0032CEDC",
    "0x00572760",
    "0x0057275E",
-   "0x0057275F"
+   "0x0057275F",
+   "0x0059045B",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x0094E88A",
+   "0x0097E7F1"
   ],
   "defaultModFormIds": [
    "0x001ACE9D",
@@ -12797,6 +12838,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
+   "0x00114364",
+   "0x0047A264",
    "0x0002249C",
    "0x0004B6E1",
    "0x0007F058",
@@ -13110,9 +13153,9 @@
    "0x0002249F",
    "0x0002249D",
    "0x0005D4D7",
+   "0x00022499",
    "0x0004B6E1",
    "0x0002249C",
-   "0x00022499",
    "0x0003579B"
   ],
   "modifiers": [],
@@ -16043,7 +16086,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "WeaponTypeAutomaticMelee",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": true,
   "components": [
@@ -16129,10 +16173,12 @@
    50
   ],
   "templateModFormIds": [
-   "0x0000270B"
+   "0x0000270B",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x0000270B"
+   "0x0000270B",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -16143,7 +16189,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -16213,7 +16260,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_ElectroEnforcer",
    "ma_Melee_Appearance",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -16300,11 +16348,13 @@
   ],
   "templateModFormIds": [
    "0x00630C78",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
    "0x00630C78",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -16314,7 +16364,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x0032CD06",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -17289,7 +17340,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -17376,10 +17428,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x00494A35"
+   "0x00494A35",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x00494A35"
+   "0x00494A35",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x004E89A8",
@@ -17389,7 +17443,8 @@
    "0x001E32C8",
    "0x0005524C",
    "0x001A001E",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -20101,6 +20156,314 @@
   "obtainable": true
  },
  {
+  "id": "HIDE_crDrifter10mmSMG",
+  "formId": "0x008035C1",
+  "name": "Foxfire",
+  "weaponTypeName": "Gun",
+  "keywords": [
+   "Anims10mmSMG",
+   "s_40_RifleSubmachineGun10mm",
+   "QuickkeyGun",
+   "s_IronSightsPistol",
+   "WeaponTypeBallistic",
+   "ma_BallisticGun",
+   "ma_10mmSMG",
+   "ObjectTypeWeapon",
+   "modskill_Guns",
+   "WeaponTypeRanged",
+   "WeaponTypeAutomatic",
+   "s_30_Auto",
+   "WeaponTypeRifle",
+   "ma_Gun_Appearance",
+   "ma_legendarycrafting_weaponranged",
+   "ma_Misc_Legendarycrafting_Weapon_Ranged4",
+   "ma_legendarycrafting_weapon",
+   "ma_legendarycrafting_weaponexplosivebullets",
+   "UI_WeaponTypeMachineGun"
+  ],
+  "isAutomaticFlag": true,
+  "components": [
+   {
+    "damageType": "ballistic",
+    "damageTypeEdid": null,
+    "amount": 7,
+    "tier": 20,
+    "curve": [
+     {
+      "x": 1,
+      "y": 11
+     },
+     {
+      "x": 12,
+      "y": 13
+     },
+     {
+      "x": 23,
+      "y": 15
+     },
+     {
+      "x": 34,
+      "y": 17
+     },
+     {
+      "x": 45,
+      "y": 20
+     },
+     {
+      "x": 56,
+      "y": 23
+     },
+     {
+      "x": 67,
+      "y": 26
+     },
+     {
+      "x": 78,
+      "y": 30
+     },
+     {
+      "x": 89,
+      "y": 35
+     },
+     {
+      "x": 100,
+      "y": 40
+     },
+     {
+      "x": 111,
+      "y": 46
+     },
+     {
+      "x": 122,
+      "y": 52
+     },
+     {
+      "x": 133,
+      "y": 60
+     },
+     {
+      "x": 144,
+      "y": 69
+     },
+     {
+      "x": 155,
+      "y": 79
+     },
+     {
+      "x": 166,
+      "y": 91
+     },
+     {
+      "x": 177,
+      "y": 104
+     },
+     {
+      "x": 188,
+      "y": 119
+     },
+     {
+      "x": 199,
+      "y": 137
+     },
+     {
+      "x": 210,
+      "y": 157
+     },
+     {
+      "x": 221,
+      "y": 180
+     },
+     {
+      "x": 232,
+      "y": 206
+     },
+     {
+      "x": 243,
+      "y": 237
+     },
+     {
+      "x": 254,
+      "y": 271
+     },
+     {
+      "x": 265,
+      "y": 311
+     },
+     {
+      "x": 276,
+      "y": 357
+     },
+     {
+      "x": 287,
+      "y": 410
+     },
+     {
+      "x": 298,
+      "y": 470
+     },
+     {
+      "x": 309,
+      "y": 539
+     },
+     {
+      "x": 320,
+      "y": 619
+     },
+     {
+      "x": 331,
+      "y": 710
+     },
+     {
+      "x": 342,
+      "y": 815
+     },
+     {
+      "x": 353,
+      "y": 935
+     },
+     {
+      "x": 364,
+      "y": 1073
+     },
+     {
+      "x": 375,
+      "y": 1231
+     },
+     {
+      "x": 386,
+      "y": 1412
+     },
+     {
+      "x": 397,
+      "y": 1621
+     },
+     {
+      "x": 408,
+      "y": 1860
+     },
+     {
+      "x": 419,
+      "y": 2135
+     },
+     {
+      "x": 430,
+      "y": 2450
+     },
+     {
+      "x": 441,
+      "y": 2812
+     },
+     {
+      "x": 452,
+      "y": 3228
+     },
+     {
+      "x": 463,
+      "y": 3705
+     },
+     {
+      "x": 474,
+      "y": 4252
+     },
+     {
+      "x": 485,
+      "y": 4880
+     },
+     {
+      "x": 496,
+      "y": 5602
+     },
+     {
+      "x": 507,
+      "y": 6429
+     },
+     {
+      "x": 518,
+      "y": 7380
+     },
+     {
+      "x": 529,
+      "y": 8471
+     },
+     {
+      "x": 540,
+      "y": 9723
+     }
+    ]
+   }
+  ],
+  "critDamageMult": 2,
+  "critChargeBonus": 1,
+  "sneakAttackMult": 2,
+  "speed": 1,
+  "attackDelaySec": 0.2,
+  "animationAttackSec": 2.2,
+  "animationFireSec": 0,
+  "reloadSpeed": 1,
+  "animationReloadSec": 3,
+  "capacity": 250,
+  "ammoPerShot": 1,
+  "actionPointCost": 10,
+  "projectileCount": 1,
+  "reach": 1,
+  "secondaryDamage": 10,
+  "damageBonusMult": 1,
+  "minRange": 256,
+  "maxRange": 1250,
+  "outOfRangeDamageMult": 0.5,
+  "fullPowerSeconds": 0,
+  "fullPowerDamageMult": 0,
+  "minimumChargeTime": 0,
+  "eligibleLevels": [
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  "templateModFormIds": [
+   "0x0002D344",
+   "0x002FD904",
+   "0x0010D8B3",
+   "0x002FD90F",
+   "0x0072AECB",
+   "0x00802187"
+  ],
+  "defaultModFormIds": [
+   "0x0002D344",
+   "0x002FD904",
+   "0x0010D8B3",
+   "0x002FD90F",
+   "0x0072AECB",
+   "0x00802187"
+  ],
+  "attachParentSlots": [
+   "0x00024004",
+   "0x001E32C8",
+   "0x004E89A8",
+   "0x004E89A9",
+   "0x004E89AA",
+   "0x004E89AB",
+   "0x0047A264",
+   "0x00114364",
+   "0x006214D8",
+   "0x00521926",
+   "0x001A8B4B",
+   "0x0012ECEC",
+   "0x0004B6E1",
+   "0x0002249D",
+   "0x0005D4D7",
+   "0x0002249F",
+   "0x00022499",
+   "0x00149CA8",
+   "0x0003579B",
+   "0x0007F058",
+   "0x0003579A"
+  ],
+  "modifiers": [],
+  "obtainable": false
+ },
+ {
   "id": "FusionCoreWeapon",
   "formId": "0x000897FF",
   "name": "Fusion Core Ejector",
@@ -21762,7 +22125,16 @@
    "0x0001EC60",
    "0x00485581",
    "0x0019A7F5",
-   "0x0017E6C9"
+   "0x0017E6C9",
+   "0x00975F1D",
+   "0x007B23D7",
+   "0x00975F1E",
+   "0x00975F1F",
+   "0x007904EA",
+   "0x00849316",
+   "0x007904EC",
+   "0x00802186",
+   "0x00986195"
   ],
   "defaultModFormIds": [
    "0x0001EC4E",
@@ -21780,6 +22152,7 @@
    "0x004E89AB",
    "0x00114364",
    "0x006214D8",
+   "0x0047A264",
    "0x0012ECEC",
    "0x0004B6E1",
    "0x0002249D",
@@ -21963,51 +22336,51 @@
     "damageType": "ballistic",
     "damageTypeEdid": null,
     "amount": 50,
-    "tier": 17,
+    "tier": 14,
     "curve": [
      {
       "x": 1,
-      "y": 16
+      "y": 11
      },
      {
       "x": 5,
-      "y": 18
+      "y": 12
      },
      {
       "x": 10,
-      "y": 20
+      "y": 14
      },
      {
       "x": 15,
-      "y": 23
+      "y": 16
      },
      {
       "x": 20,
-      "y": 26
+      "y": 18
      },
      {
       "x": 25,
-      "y": 29
+      "y": 20
      },
      {
       "x": 30,
-      "y": 33
+      "y": 23
      },
      {
       "x": 35,
-      "y": 37
+      "y": 26
      },
      {
       "x": 40,
-      "y": 42
+      "y": 29
      },
      {
       "x": 45,
-      "y": 47
+      "y": 33
      },
      {
       "x": 50,
-      "y": 53
+      "y": 37
      }
     ]
    }
@@ -22186,7 +22559,17 @@
    "0x0054A176",
    "0x0054A178",
    "0x0054A170",
-   "0x0054A172"
+   "0x0054A172",
+   "0x00984BBD",
+   "0x00984BBA",
+   "0x00984BBE",
+   "0x00984BBC",
+   "0x00984BBB",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x0094E88B",
+   "0x00984BBF"
   ],
   "defaultModFormIds": [
    "0x0058BCFC",
@@ -22209,6 +22592,7 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
+   "0x0047A264",
    "0x0004B6E1",
    "0x0003579B",
    "0x0012ECEC"
@@ -22668,7 +23052,9 @@
    "0x007904EA",
    "0x007904EB",
    "0x007904EC",
-   "0x007ACB0B"
+   "0x007ACB0B",
+   "0x0094E88C",
+   "0x00985095"
   ],
   "defaultModFormIds": [
    "0x00133A7C",
@@ -23137,7 +23523,16 @@
    "0x00589363",
    "0x00589366",
    "0x00589367",
-   "0x005A3522"
+   "0x005A3522",
+   "0x00573741",
+   "0x005A7BE3",
+   "0x0094902A",
+   "0x00949026",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x0094E888",
+   "0x00986192"
   ],
   "defaultModFormIds": [
    "0x000498A1",
@@ -23168,6 +23563,7 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
+   "0x0047A264",
    "0x00050F03",
    "0x0004B6E1"
   ],
@@ -23196,7 +23592,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -23284,10 +23681,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x0002B52A"
+   "0x0002B52A",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x0002B52A"
+   "0x0002B52A",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -23296,7 +23695,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x001E32C8",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -23678,7 +24078,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_legendarycrafting_weapon",
-   "WeaponTypeBleedDamage"
+   "WeaponTypeBleedDamage",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -23764,11 +24165,13 @@
   ],
   "templateModFormIds": [
    "0x005117BF",
-   "0x008B8109"
+   "0x008B8109",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
    "0x005117BF",
-   "0x008B8109"
+   "0x008B8109",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x001E32C8",
@@ -23779,7 +24182,8 @@
    "0x001A001E",
    "0x0005524C",
    "0x006214D8",
-   "0x0032CD06"
+   "0x0032CD06",
+   "0x0092B358"
   ],
   "modifiers": [
    {
@@ -23993,7 +24397,8 @@
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_CanHaveNullMeleeMod",
    "ma_legendarycrafting_weapon",
-   "WeaponTypeBleedDamage"
+   "WeaponTypeBleedDamage",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -24079,10 +24484,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -24092,7 +24499,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x001A001E",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [
    {
@@ -24194,7 +24602,8 @@
    "WeaponTypeWeird",
    "ma_CanHaveNullMeleeShaftMod",
    "ma_CanHaveNullMeleeBladeMod",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -24280,6 +24689,7 @@
    50
   ],
   "templateModFormIds": [
+   "0x00945D3B",
    "0x0064687D",
    "0x00647233",
    "0x00647234",
@@ -24290,6 +24700,7 @@
    "0x0063E38A"
   ],
   "defaultModFormIds": [
+   "0x00945D3B",
    "0x0064687D",
    "0x00647233",
    "0x00647234"
@@ -24304,7 +24715,8 @@
    "0x0032CD06",
    "0x006214D8",
    "0x0064722C",
-   "0x0064722B"
+   "0x0064722B",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -24995,7 +25407,11 @@
    "0x0031B1DD",
    "0x0031B1AC",
    "0x0031B1CA",
-   "0x0031B19A"
+   "0x0031B19A",
+   "0x004F6AB1",
+   "0x0052414F",
+   "0x00524154",
+   "0x007AC88D"
   ],
   "defaultModFormIds": [
    "0x0004F21D",
@@ -25566,7 +25982,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -25657,11 +26074,13 @@
   "templateModFormIds": [
    "0x000E7C3E",
    "0x005117BF",
+   "0x00945D3B",
    "0x005117C0"
   ],
   "defaultModFormIds": [
    "0x000E7C3E",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x004E89A8",
@@ -25671,7 +26090,8 @@
    "0x001E32C8",
    "0x0005524C",
    "0x001A001E",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -27619,7 +28039,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -27709,10 +28130,12 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00230311"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -27722,7 +28145,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -29023,7 +29447,7 @@
      },
      {
       "kind": "unresolved",
-      "raw": "GetIsInDailyOps()=1"
+      "raw": "GetIsInDailyOp()=1"
      },
      {
       "kind": "unresolved",
@@ -30262,7 +30686,12 @@
    "0x007904EB",
    "0x007904EC",
    "0x0064781F",
-   "0x0066275B"
+   "0x0066275B",
+   "0x00121D55",
+   "0x00527F84",
+   "0x004ED02C",
+   "0x004F5772",
+   "0x00792979"
   ],
   "defaultModFormIds": [
    "0x00121D53",
@@ -31404,7 +31833,12 @@
   "templateModFormIds": [
    "0x0000E973",
    "0x005117BF",
-   "0x0000E972"
+   "0x0000E972",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x00835A71",
+   "0x00986193"
   ],
   "defaultModFormIds": [
    "0x0000E973",
@@ -31418,7 +31852,9 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x001A001E",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0047A264",
+   "0x00114364"
   ],
   "modifiers": [],
   "obtainable": true
@@ -35770,7 +36206,12 @@
   ],
   "templateModFormIds": [
    "0x0010FB91",
-   "0x00945D3B"
+   "0x00945D3B",
+   "0x004F577D",
+   "0x007904EB",
+   "0x007904EC",
+   "0x0094CE31",
+   "0x0097E813"
   ],
   "defaultModFormIds": [
    "0x0010FB91",
@@ -35784,7 +36225,9 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x0092B358"
+   "0x0092B358",
+   "0x0047A264",
+   "0x001A001E"
   ],
   "modifiers": [],
   "obtainable": true
@@ -35807,7 +36250,8 @@
    "UI_WeaponTypemelee2HSharp",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -35894,8 +36338,12 @@
    35,
    45
   ],
-  "templateModFormIds": [],
-  "defaultModFormIds": [],
+  "templateModFormIds": [
+   "0x00945D3B"
+  ],
+  "defaultModFormIds": [
+   "0x00945D3B"
+  ],
   "attachParentSlots": [
    "0x0005524C",
    "0x001E32C8",
@@ -35903,7 +36351,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -41126,7 +41575,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -41215,11 +41665,13 @@
   ],
   "templateModFormIds": [
    "0x000268E2",
+   "0x00945D3B",
    "0x001791A2",
    "0x0003A1D0"
   ],
   "defaultModFormIds": [
-   "0x000268E2"
+   "0x000268E2",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -41230,7 +41682,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -42148,7 +42601,14 @@
    "0x00575E81",
    "0x00584FB8",
    "0x00584FB9",
-   "0x0037D0C1"
+   "0x0037D0C1",
+   "0x00975F1C",
+   "0x00975F1B",
+   "0x007904EA",
+   "0x007904EB",
+   "0x007904EC",
+   "0x00835A70",
+   "0x00986194"
   ],
   "defaultModFormIds": [
    "0x00575E81",
@@ -42165,6 +42625,7 @@
    "0x00024004",
    "0x00114364",
    "0x006214D8",
+   "0x0047A264",
    "0x0012ECEC",
    "0x0004B6E1",
    "0x0002249D",
@@ -43129,7 +43590,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -43217,10 +43679,12 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00111730"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -43229,7 +43693,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -43388,7 +43853,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -43477,10 +43943,12 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00230305"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -43489,7 +43957,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -46287,7 +46756,8 @@
    "WeaponTypeMeleeGeneral",
    "WeaponTypeAutomaticMelee",
    "ma_legendarycrafting_weapon",
-   "ma_Melee_Appearance"
+   "ma_Melee_Appearance",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": true,
   "components": [
@@ -46373,11 +46843,13 @@
   "templateModFormIds": [
    "0x000FA2F7",
    "0x005117BF",
+   "0x00945D3B",
    "0x00230308"
   ],
   "defaultModFormIds": [
    "0x000FA2F7",
-   "0x005117BF"
+   "0x005117BF",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -46387,7 +46859,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -46412,7 +46885,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -46503,6 +46977,7 @@
   "templateModFormIds": [
    "0x0014943D",
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00230309",
    "0x00149424",
    "0x0014941C",
@@ -46514,7 +46989,8 @@
   ],
   "defaultModFormIds": [
    "0x0014943D",
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -46526,7 +47002,8 @@
    "0x004E89AB",
    "0x00521926",
    "0x006214D8",
-   "0x009302C8"
+   "0x009302C8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -46686,7 +47163,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -46773,10 +47251,12 @@
    50
   ],
   "templateModFormIds": [
-   "0x003F7F1E"
+   "0x003F7F1E",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x003F7F1E"
+   "0x003F7F1E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -46786,7 +47266,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -47044,7 +47525,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -47131,9 +47613,11 @@
    50
   ],
   "templateModFormIds": [
+   "0x00945D3B",
    "0x003F7F1F"
   ],
   "defaultModFormIds": [
+   "0x00945D3B",
    "0x003F7F1F"
   ],
   "attachParentSlots": [
@@ -47144,7 +47628,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x0032CD06",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -47169,7 +47654,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -47256,10 +47742,12 @@
    50
   ],
   "templateModFormIds": [
-   "0x003F5100"
+   "0x003F5100",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x003F5100"
+   "0x003F5100",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -47268,7 +47756,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -47777,7 +48266,8 @@
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_legendarycrafting_weapon",
-   "WeaponTypeBleedDamage"
+   "WeaponTypeBleedDamage",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -47867,6 +48357,7 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00527F84",
    "0x001A7BDA",
    "0x005299FD",
@@ -47875,7 +48366,8 @@
    "0x001A7C39"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0000283C",
@@ -47887,6 +48379,7 @@
    "0x00521926",
    "0x006214D8",
    "0x009302C8",
+   "0x0092B358",
    "0x0005524C"
   ],
   "modifiers": [
@@ -49462,320 +49955,6 @@
   "obtainable": true
  },
  {
-  "id": "HIDE_crDrifter10mmSMG",
-  "formId": "0x008035C1",
-  "name": "Splinter",
-  "weaponTypeName": "Gun",
-  "keywords": [
-   "Anims10mmSMG",
-   "s_40_RifleSubmachineGun10mm",
-   "QuickkeyGun",
-   "s_IronSightsPistol",
-   "WeaponTypeBallistic",
-   "ma_BallisticGun",
-   "ma_10mmSMG",
-   "ObjectTypeWeapon",
-   "modskill_Guns",
-   "WeaponTypeRanged",
-   "WeaponTypeAutomatic",
-   "s_30_Auto",
-   "WeaponTypeRifle",
-   "ma_Gun_Appearance",
-   "ma_legendarycrafting_weaponranged",
-   "ma_Misc_Legendarycrafting_Weapon_Ranged4",
-   "ma_legendarycrafting_weapon",
-   "ma_legendarycrafting_weaponexplosivebullets",
-   "UI_WeaponTypeMachineGun"
-  ],
-  "isAutomaticFlag": true,
-  "components": [
-   {
-    "damageType": "ballistic",
-    "damageTypeEdid": null,
-    "amount": 7,
-    "tier": 15,
-    "curve": [
-     {
-      "x": 1,
-      "y": 6
-     },
-     {
-      "x": 12,
-      "y": 8
-     },
-     {
-      "x": 23,
-      "y": 9
-     },
-     {
-      "x": 34,
-      "y": 10
-     },
-     {
-      "x": 45,
-      "y": 12
-     },
-     {
-      "x": 56,
-      "y": 14
-     },
-     {
-      "x": 67,
-      "y": 16
-     },
-     {
-      "x": 78,
-      "y": 18
-     },
-     {
-      "x": 89,
-      "y": 21
-     },
-     {
-      "x": 100,
-      "y": 24
-     },
-     {
-      "x": 111,
-      "y": 28
-     },
-     {
-      "x": 122,
-      "y": 32
-     },
-     {
-      "x": 133,
-      "y": 37
-     },
-     {
-      "x": 144,
-      "y": 43
-     },
-     {
-      "x": 155,
-      "y": 50
-     },
-     {
-      "x": 166,
-      "y": 57
-     },
-     {
-      "x": 177,
-      "y": 66
-     },
-     {
-      "x": 188,
-      "y": 76
-     },
-     {
-      "x": 199,
-      "y": 88
-     },
-     {
-      "x": 210,
-      "y": 102
-     },
-     {
-      "x": 221,
-      "y": 117
-     },
-     {
-      "x": 232,
-      "y": 135
-     },
-     {
-      "x": 243,
-      "y": 156
-     },
-     {
-      "x": 254,
-      "y": 180
-     },
-     {
-      "x": 265,
-      "y": 207
-     },
-     {
-      "x": 276,
-      "y": 239
-     },
-     {
-      "x": 287,
-      "y": 276
-     },
-     {
-      "x": 298,
-      "y": 319
-     },
-     {
-      "x": 309,
-      "y": 368
-     },
-     {
-      "x": 320,
-      "y": 425
-     },
-     {
-      "x": 331,
-      "y": 491
-     },
-     {
-      "x": 342,
-      "y": 566
-     },
-     {
-      "x": 353,
-      "y": 654
-     },
-     {
-      "x": 364,
-      "y": 755
-     },
-     {
-      "x": 375,
-      "y": 872
-     },
-     {
-      "x": 386,
-      "y": 1007
-     },
-     {
-      "x": 397,
-      "y": 1163
-     },
-     {
-      "x": 408,
-      "y": 1343
-     },
-     {
-      "x": 419,
-      "y": 1550
-     },
-     {
-      "x": 430,
-      "y": 1791
-     },
-     {
-      "x": 441,
-      "y": 2068
-     },
-     {
-      "x": 452,
-      "y": 2389
-     },
-     {
-      "x": 463,
-      "y": 2759
-     },
-     {
-      "x": 474,
-      "y": 3187
-     },
-     {
-      "x": 485,
-      "y": 3681
-     },
-     {
-      "x": 496,
-      "y": 4252
-     },
-     {
-      "x": 507,
-      "y": 4911
-     },
-     {
-      "x": 518,
-      "y": 5673
-     },
-     {
-      "x": 529,
-      "y": 6553
-     },
-     {
-      "x": 540,
-      "y": 7570
-     }
-    ]
-   }
-  ],
-  "critDamageMult": 2,
-  "critChargeBonus": 1,
-  "sneakAttackMult": 2,
-  "speed": 1,
-  "attackDelaySec": 0.2,
-  "animationAttackSec": 2.2,
-  "animationFireSec": 0.00001,
-  "reloadSpeed": 1,
-  "animationReloadSec": 3.00001,
-  "capacity": 250,
-  "ammoPerShot": 1,
-  "actionPointCost": 10,
-  "projectileCount": 1,
-  "reach": 1,
-  "secondaryDamage": 10,
-  "damageBonusMult": 1,
-  "minRange": 256,
-  "maxRange": 1250,
-  "outOfRangeDamageMult": 0.5,
-  "fullPowerSeconds": 0,
-  "fullPowerDamageMult": 0,
-  "minimumChargeTime": 0,
-  "eligibleLevels": [
-   10,
-   20,
-   30,
-   40,
-   50
-  ],
-  "templateModFormIds": [
-   "0x0002D344",
-   "0x002FD904",
-   "0x0010D8B3",
-   "0x002FD90F",
-   "0x0072AECB",
-   "0x004F5771",
-   "0x00802187",
-   "0x00802188",
-   "0x00802189"
-  ],
-  "defaultModFormIds": [
-   "0x0002D344",
-   "0x002FD904",
-   "0x0010D8B3",
-   "0x002FD90F",
-   "0x0072AECB",
-   "0x004F5771",
-   "0x00802187",
-   "0x00802188",
-   "0x00802189"
-  ],
-  "attachParentSlots": [
-   "0x00024004",
-   "0x001E32C8",
-   "0x004E89A8",
-   "0x004E89A9",
-   "0x004E89AA",
-   "0x004E89AB",
-   "0x0047A264",
-   "0x00114364",
-   "0x006214D8",
-   "0x00521926",
-   "0x001A8B4B",
-   "0x0012ECEC",
-   "0x0004B6E1",
-   "0x0002249D",
-   "0x0005D4D7",
-   "0x0002249F",
-   "0x00022499",
-   "0x00149CA8",
-   "0x0003579B",
-   "0x0007F058",
-   "0x0003579A"
-  ],
-  "modifiers": [],
-  "obtainable": false
- },
- {
   "id": "Bounty_crStormcutter_Lost",
   "formId": "0x0092BD7E",
   "name": "Storm Cutter",
@@ -50182,7 +50361,14 @@
    "0x007904EA",
    "0x0052414F",
    "0x00663B0C",
-   "0x00685D56"
+   "0x00685D56",
+   "0x001CA8D1",
+   "0x001B2900",
+   "0x0015B046",
+   "0x001B28F9",
+   "0x00188A66",
+   "0x00524150",
+   "0x007AC88D"
   ],
   "defaultModFormIds": [
    "0x0015B044",
@@ -50514,7 +50700,8 @@
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
    "ma_Melee_Appearance",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -50602,6 +50789,7 @@
   ],
   "templateModFormIds": [
    "0x001796C3",
+   "0x00945D3B",
    "0x005117BF",
    "0x0023030C",
    "0x007904EA",
@@ -50616,6 +50804,7 @@
   ],
   "defaultModFormIds": [
    "0x001796C3",
+   "0x00945D3B",
    "0x005117BF"
   ],
   "attachParentSlots": [
@@ -50628,7 +50817,8 @@
    "0x006214D8",
    "0x001A001E",
    "0x00521926",
-   "0x0047A264"
+   "0x0047A264",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -50885,293 +51075,6 @@
   "obtainable": true
  },
  {
-  "id": "HIDE_crDrifterAssaultronBlade",
-  "formId": "0x008035C3",
-  "name": "Tempest",
-  "weaponTypeName": "OneHandSword",
-  "keywords": [
-   "Anims1hmWeapon",
-   "WeaponTypeMelee1H",
-   "QuickkeyMelee",
-   "ObjectTypeWeapon",
-   "ma_AssaultronBlade",
-   "WeaponTypeMeleeGeneral",
-   "WeaponTypeBladed",
-   "WeaponTypeSword",
-   "ma_Melee_Appearance",
-   "ma_legendarycrafting_weaponmelee",
-   "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_1hMelee",
-   "ma_legendarycrafting_weapon",
-   "UI_WeaponTypemelee2HBlade"
-  ],
-  "isAutomaticFlag": false,
-  "components": [
-   {
-    "damageType": "ballistic",
-    "damageTypeEdid": null,
-    "amount": 17,
-    "tier": 25,
-    "curve": [
-     {
-      "x": 1,
-      "y": 19
-     },
-     {
-      "x": 12,
-      "y": 22
-     },
-     {
-      "x": 23,
-      "y": 25
-     },
-     {
-      "x": 34,
-      "y": 29
-     },
-     {
-      "x": 45,
-      "y": 33
-     },
-     {
-      "x": 56,
-      "y": 38
-     },
-     {
-      "x": 67,
-      "y": 43
-     },
-     {
-      "x": 78,
-      "y": 49
-     },
-     {
-      "x": 89,
-      "y": 56
-     },
-     {
-      "x": 100,
-      "y": 64
-     },
-     {
-      "x": 111,
-      "y": 73
-     },
-     {
-      "x": 122,
-      "y": 84
-     },
-     {
-      "x": 133,
-      "y": 96
-     },
-     {
-      "x": 144,
-      "y": 109
-     },
-     {
-      "x": 155,
-      "y": 124
-     },
-     {
-      "x": 166,
-      "y": 142
-     },
-     {
-      "x": 177,
-      "y": 162
-     },
-     {
-      "x": 188,
-      "y": 184
-     },
-     {
-      "x": 199,
-      "y": 210
-     },
-     {
-      "x": 210,
-      "y": 239
-     },
-     {
-      "x": 221,
-      "y": 273
-     },
-     {
-      "x": 232,
-      "y": 311
-     },
-     {
-      "x": 243,
-      "y": 355
-     },
-     {
-      "x": 254,
-      "y": 405
-     },
-     {
-      "x": 265,
-      "y": 462
-     },
-     {
-      "x": 276,
-      "y": 527
-     },
-     {
-      "x": 287,
-      "y": 601
-     },
-     {
-      "x": 298,
-      "y": 685
-     },
-     {
-      "x": 309,
-      "y": 781
-     },
-     {
-      "x": 320,
-      "y": 891
-     },
-     {
-      "x": 331,
-      "y": 1016
-     },
-     {
-      "x": 342,
-      "y": 1159
-     },
-     {
-      "x": 353,
-      "y": 1322
-     },
-     {
-      "x": 364,
-      "y": 1508
-     },
-     {
-      "x": 375,
-      "y": 1721
-     },
-     {
-      "x": 386,
-      "y": 1963
-     },
-     {
-      "x": 397,
-      "y": 2239
-     },
-     {
-      "x": 408,
-      "y": 2554
-     },
-     {
-      "x": 419,
-      "y": 2914
-     },
-     {
-      "x": 430,
-      "y": 3324
-     },
-     {
-      "x": 441,
-      "y": 3792
-     },
-     {
-      "x": 452,
-      "y": 4326
-     },
-     {
-      "x": 463,
-      "y": 4935
-     },
-     {
-      "x": 474,
-      "y": 5630
-     },
-     {
-      "x": 485,
-      "y": 6423
-     },
-     {
-      "x": 496,
-      "y": 7327
-     },
-     {
-      "x": 507,
-      "y": 8359
-     },
-     {
-      "x": 518,
-      "y": 9537
-     },
-     {
-      "x": 529,
-      "y": 10880
-     },
-     {
-      "x": 540,
-      "y": 12412
-     }
-    ]
-   }
-  ],
-  "critDamageMult": 2,
-  "critChargeBonus": 1,
-  "sneakAttackMult": 2,
-  "speed": 1,
-  "attackDelaySec": 0,
-  "animationAttackSec": 1.1388938,
-  "animationFireSec": 0,
-  "reloadSpeed": 1,
-  "animationReloadSec": 0,
-  "capacity": 0,
-  "ammoPerShot": 1,
-  "actionPointCost": 10,
-  "projectileCount": 1,
-  "reach": 0.8,
-  "secondaryDamage": 10,
-  "damageBonusMult": 1,
-  "minRange": 64,
-  "maxRange": 256,
-  "outOfRangeDamageMult": -1,
-  "fullPowerSeconds": 0,
-  "fullPowerDamageMult": 0,
-  "minimumChargeTime": 0,
-  "eligibleLevels": [
-   25,
-   35,
-   45
-  ],
-  "templateModFormIds": [
-   "0x0010F3F3",
-   "0x0080218A",
-   "0x0080218B",
-   "0x00835A71"
-  ],
-  "defaultModFormIds": [
-   "0x0010F3F3",
-   "0x0080218A",
-   "0x0080218B",
-   "0x00835A71"
-  ],
-  "attachParentSlots": [
-   "0x0005524C",
-   "0x001E32C8",
-   "0x004E89A8",
-   "0x004E89A9",
-   "0x004E89AA",
-   "0x004E89AB",
-   "0x0047A264",
-   "0x001A001E",
-   "0x006214D8",
-   "0x00521926",
-   "0x001A8B4B"
-  ],
-  "modifiers": [],
-  "obtainable": false
- },
- {
   "id": "MeatTenderizer",
   "formId": "0x00553295",
   "name": "Tenderizer",
@@ -51189,7 +51092,8 @@
    "ma_Melee_Appearance",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -51272,10 +51176,12 @@
    50
   ],
   "templateModFormIds": [
-   "0x005528E2"
+   "0x005528E2",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x005528E2"
+   "0x005528E2",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -51286,7 +51192,8 @@
    "0x004E89AB",
    "0x0047A264",
    "0x001A001E",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -53804,7 +53711,7 @@
      },
      {
       "kind": "unresolved",
-      "raw": "GetIsInDailyOps()=1"
+      "raw": "GetIsInDailyOp()=1"
      },
      {
       "kind": "unresolved",
@@ -54092,7 +53999,7 @@
      },
      {
       "kind": "unresolved",
-      "raw": "GetIsInDailyOps()=1"
+      "raw": "GetIsInDailyOp()=1"
      },
      {
       "kind": "unresolved",
@@ -54224,7 +54131,7 @@
      },
      {
       "kind": "unresolved",
-      "raw": "GetIsInDailyOps()=1"
+      "raw": "GetIsInDailyOp()=1"
      },
      {
       "kind": "unresolved",
@@ -54262,7 +54169,8 @@
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
    "ma_Melee_Appearance",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -54352,10 +54260,12 @@
   ],
   "templateModFormIds": [
    "0x000E7C3E",
+   "0x00945D3B",
    "0x00184AFA"
   ],
   "defaultModFormIds": [
-   "0x000E7C3E"
+   "0x000E7C3E",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -54365,7 +54275,8 @@
    "0x004E89AA",
    "0x004E89AB",
    "0x006214D8",
-   "0x001A001E"
+   "0x001A001E",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -54484,7 +54395,7 @@
      },
      {
       "kind": "unresolved",
-      "raw": "GetIsInDailyOps()=1"
+      "raw": "GetIsInDailyOp()=1"
      },
      {
       "kind": "unresolved",
@@ -54634,6 +54545,289 @@
   ],
   "modifiers": [],
   "obtainable": true
+ },
+ {
+  "id": "HIDE_crDrifterAssaultronBlade",
+  "formId": "0x008035C3",
+  "name": "Trencher",
+  "weaponTypeName": "OneHandSword",
+  "keywords": [
+   "Anims1hmWeapon",
+   "WeaponTypeMelee1H",
+   "QuickkeyMelee",
+   "ObjectTypeWeapon",
+   "ma_AssaultronBlade",
+   "WeaponTypeMeleeGeneral",
+   "WeaponTypeBladed",
+   "WeaponTypeSword",
+   "ma_Melee_Appearance",
+   "ma_legendarycrafting_weaponmelee",
+   "ma_Misc_Legendarycrafting_Weapon_Melee4",
+   "ma_1hMelee",
+   "ma_legendarycrafting_weapon",
+   "UI_WeaponTypemelee2HBlade"
+  ],
+  "isAutomaticFlag": false,
+  "components": [
+   {
+    "damageType": "ballistic",
+    "damageTypeEdid": null,
+    "amount": 17,
+    "tier": 40,
+    "curve": [
+     {
+      "x": 1,
+      "y": 96
+     },
+     {
+      "x": 12,
+      "y": 108
+     },
+     {
+      "x": 23,
+      "y": 121
+     },
+     {
+      "x": 34,
+      "y": 136
+     },
+     {
+      "x": 45,
+      "y": 153
+     },
+     {
+      "x": 56,
+      "y": 171
+     },
+     {
+      "x": 67,
+      "y": 192
+     },
+     {
+      "x": 78,
+      "y": 216
+     },
+     {
+      "x": 89,
+      "y": 242
+     },
+     {
+      "x": 100,
+      "y": 272
+     },
+     {
+      "x": 111,
+      "y": 305
+     },
+     {
+      "x": 122,
+      "y": 342
+     },
+     {
+      "x": 133,
+      "y": 384
+     },
+     {
+      "x": 144,
+      "y": 430
+     },
+     {
+      "x": 155,
+      "y": 483
+     },
+     {
+      "x": 166,
+      "y": 542
+     },
+     {
+      "x": 177,
+      "y": 608
+     },
+     {
+      "x": 188,
+      "y": 682
+     },
+     {
+      "x": 199,
+      "y": 765
+     },
+     {
+      "x": 210,
+      "y": 858
+     },
+     {
+      "x": 221,
+      "y": 963
+     },
+     {
+      "x": 232,
+      "y": 1080
+     },
+     {
+      "x": 243,
+      "y": 1211
+     },
+     {
+      "x": 254,
+      "y": 1359
+     },
+     {
+      "x": 265,
+      "y": 1525
+     },
+     {
+      "x": 276,
+      "y": 1711
+     },
+     {
+      "x": 287,
+      "y": 1919
+     },
+     {
+      "x": 298,
+      "y": 2153
+     },
+     {
+      "x": 309,
+      "y": 2416
+     },
+     {
+      "x": 320,
+      "y": 2710
+     },
+     {
+      "x": 331,
+      "y": 3041
+     },
+     {
+      "x": 342,
+      "y": 3411
+     },
+     {
+      "x": 353,
+      "y": 3827
+     },
+     {
+      "x": 364,
+      "y": 4294
+     },
+     {
+      "x": 375,
+      "y": 4818
+     },
+     {
+      "x": 386,
+      "y": 5405
+     },
+     {
+      "x": 397,
+      "y": 6064
+     },
+     {
+      "x": 408,
+      "y": 6804
+     },
+     {
+      "x": 419,
+      "y": 7634
+     },
+     {
+      "x": 430,
+      "y": 8565
+     },
+     {
+      "x": 441,
+      "y": 9609
+     },
+     {
+      "x": 452,
+      "y": 10781
+     },
+     {
+      "x": 463,
+      "y": 12096
+     },
+     {
+      "x": 474,
+      "y": 13572
+     },
+     {
+      "x": 485,
+      "y": 15227
+     },
+     {
+      "x": 496,
+      "y": 17085
+     },
+     {
+      "x": 507,
+      "y": 19169
+     },
+     {
+      "x": 518,
+      "y": 21507
+     },
+     {
+      "x": 529,
+      "y": 24130
+     },
+     {
+      "x": 540,
+      "y": 27074
+     }
+    ]
+   }
+  ],
+  "critDamageMult": 2,
+  "critChargeBonus": 1,
+  "sneakAttackMult": 2,
+  "speed": 1,
+  "attackDelaySec": 0,
+  "animationAttackSec": 1.1388938,
+  "animationFireSec": 0,
+  "reloadSpeed": 1,
+  "animationReloadSec": 0,
+  "capacity": 0,
+  "ammoPerShot": 1,
+  "actionPointCost": 10,
+  "projectileCount": 1,
+  "reach": 0.8,
+  "secondaryDamage": 10,
+  "damageBonusMult": 1,
+  "minRange": 64,
+  "maxRange": 256,
+  "outOfRangeDamageMult": -1,
+  "fullPowerSeconds": 0,
+  "fullPowerDamageMult": 0,
+  "minimumChargeTime": 0,
+  "eligibleLevels": [
+   25,
+   35,
+   45
+  ],
+  "templateModFormIds": [
+   "0x0010F3F3",
+   "0x0080218A"
+  ],
+  "defaultModFormIds": [
+   "0x0010F3F3",
+   "0x0080218A"
+  ],
+  "attachParentSlots": [
+   "0x0005524C",
+   "0x001E32C8",
+   "0x004E89A8",
+   "0x004E89A9",
+   "0x004E89AA",
+   "0x004E89AB",
+   "0x0047A264",
+   "0x001A001E",
+   "0x006214D8",
+   "0x00521926",
+   "0x001A8B4B"
+  ],
+  "modifiers": [],
+  "obtainable": false
  },
  {
   "id": "ATX_TurkeyRipper",
@@ -55727,7 +55921,8 @@
    "0x007904EC",
    "0x0079297A",
    "0x00959089",
-   "0x0094E889"
+   "0x0094E889",
+   "0x0080F549"
   ],
   "defaultModFormIds": [
    "0x005117BF",
@@ -57288,8 +57483,8 @@
   "reach": 1,
   "secondaryDamage": 21,
   "damageBonusMult": 1,
-  "minRange": 2094,
-  "maxRange": 4189,
+  "minRange": 1410,
+  "maxRange": 2820,
   "outOfRangeDamageMult": 0.5,
   "fullPowerSeconds": 0,
   "fullPowerDamageMult": 0,
@@ -57303,17 +57498,21 @@
   ],
   "templateModFormIds": [
    "0x007970E8",
-   "0x00797B88",
+   "0x00797D0B",
    "0x00797B89",
    "0x00797B8A",
-   "0x0037D0C1"
+   "0x0037D0C1",
+   "0x00970669",
+   "0x0097066B"
   ],
   "defaultModFormIds": [
    "0x007970E8",
-   "0x00797B88",
+   "0x00797D0B",
    "0x00797B89",
    "0x00797B8A",
-   "0x0037D0C1"
+   "0x0037D0C1",
+   "0x00970669",
+   "0x0097066B"
   ],
   "attachParentSlots": [
    "0x00024004",
@@ -57325,6 +57524,8 @@
    "0x0047A264",
    "0x00114364",
    "0x006214D8",
+   "0x0094CE5A",
+   "0x0005D4D7",
    "0x00022499",
    "0x0002249D",
    "0x0002249F",
@@ -57332,6 +57533,9 @@
    "0x0012ECEE",
    "0x00050F03",
    "0x0003477E",
+   "0x0002249C",
+   "0x0004B6E1",
+   "0x0012ECF2",
    "0x00035784"
   ],
   "modifiers": [],
@@ -57356,7 +57560,8 @@
    "UI_WeaponTypemelee2HBlade",
    "WeaponTypeEnergy",
    "ma_legendarycrafting_weapon",
-   "ma_legendarycrafting_weaponmelee"
+   "ma_legendarycrafting_weaponmelee",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -57442,6 +57647,7 @@
   ],
   "templateModFormIds": [
    "0x00914C8A",
+   "0x00945D3B",
    "0x008B0902",
    "0x00606B73",
    "0x0052414B",
@@ -57451,7 +57657,8 @@
    "0x008EC317"
   ],
   "defaultModFormIds": [
-   "0x00914C8A"
+   "0x00914C8A",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -57464,7 +57671,8 @@
    "0x001A001E",
    "0x008B08D6",
    "0x008B08DB",
-   "0x00521926"
+   "0x00521926",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -58086,7 +58294,8 @@
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
    "ma_1hMelee",
    "ma_Melee_Appearance",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -58177,11 +58386,13 @@
   "templateModFormIds": [
    "0x000E7C3E",
    "0x0047737B",
+   "0x00945D3B",
    "0x00230314"
   ],
   "defaultModFormIds": [
    "0x000E7C3E",
-   "0x0047737B"
+   "0x0047737B",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -58192,7 +58403,7 @@
    "0x004E89AB",
    "0x0032CD06",
    "0x006214D8",
-   "0x001A001E"
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true
@@ -58218,7 +58429,8 @@
    "WeaponTypeMelee2H",
    "ma_legendarycrafting_weaponmelee",
    "ma_Misc_Legendarycrafting_Weapon_Melee4",
-   "ma_legendarycrafting_weapon"
+   "ma_legendarycrafting_weapon",
+   "ma_MeleeGrip"
   ],
   "isAutomaticFlag": false,
   "components": [
@@ -58304,10 +58516,12 @@
    45
   ],
   "templateModFormIds": [
-   "0x000690B1"
+   "0x000690B1",
+   "0x00945D3B"
   ],
   "defaultModFormIds": [
-   "0x000690B1"
+   "0x000690B1",
+   "0x00945D3B"
   ],
   "attachParentSlots": [
    "0x0005524C",
@@ -58316,7 +58530,8 @@
    "0x004E89A9",
    "0x004E89AA",
    "0x004E89AB",
-   "0x006214D8"
+   "0x006214D8",
+   "0x0092B358"
   ],
   "modifiers": [],
   "obtainable": true

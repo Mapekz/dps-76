@@ -61,8 +61,7 @@ function classifyWeaponClass(gw: GeneratedWeapon): Weapon['weaponClass'] {
 
 /**
  * Exported for tests that exercise mechanics carried by records hidden from
- * the app (e.g. the unreleased P62 "Splinter" and its built-in Onslaught
- * effect) — the visibility filter below strips them from `weapons`.
+ * the app — the visibility filter below strips them from `weapons`.
  */
 export function adaptWeapon(
   gw: GeneratedWeapon,

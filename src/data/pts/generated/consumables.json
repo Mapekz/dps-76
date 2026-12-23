@@ -532,7 +532,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_Backwoodsman07_Potion: perk Magazine_Backwoodsman07Perk: OR-group[EPMagic_SpellHasKeyword(ObjectTypeFood)=1 | EPMagic_SpellHasKeyword(ObjectTypeDrink)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1]",
+   "Magazine_Backwoodsman07_Potion: perk Magazine_Backwoodsman07Perk: OR-group[EPMagic_SpellHasKeyword(ObjectTypeFood)=1 | EPMagic_SpellHasKeyword(ObjectTypeDrink)=1 | EPEffectHasKeyword(SURV_EffectTypeDiseaseVector)=1]",
    "Magazine_Backwoodsman07_Potion: perk Magazine_Backwoodsman07Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "magazine",
@@ -620,7 +620,7 @@
   "modifiers": [],
   "notes": [
    "Magazine_Backwoodsman06_Potion: perk Magazine_Backwoodsman06Perk: EPMagic_SpellHasKeyword(MealTypeCooked)=1",
-   "Magazine_Backwoodsman06_Potion: perk Magazine_Backwoodsman06Perk: EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1",
+   "Magazine_Backwoodsman06_Potion: perk Magazine_Backwoodsman06Perk: EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1",
    "Magazine_Backwoodsman06_Potion: perk Magazine_Backwoodsman06Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "magazine",
@@ -673,7 +673,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_Backwoodsman08_Potion: perk Magazine_Backwoodsman08Perk: OR-group[EPMagic_SpellHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPMagic_SpellHasKeyword(SURV_EffectTypeDrink)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeDrink)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHunger)=1]",
+   "Magazine_Backwoodsman08_Potion: perk Magazine_Backwoodsman08Perk: OR-group[EPMagic_SpellHasKeyword(SURV_EffectTypeFoodHunger)=1 | EPMagic_SpellHasKeyword(SURV_EffectTypeDrink)=1 | EPEffectHasKeyword(SURV_EffectTypeDrink)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHunger)=1]",
    "Magazine_Backwoodsman08_Potion: perk Magazine_Backwoodsman08Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "magazine",
@@ -2274,6 +2274,61 @@
   "obtainable": false
  },
  {
+  "id": "SeasonalFish_Meal_SpringCandy",
+  "formId": "0x00984B62",
+  "name": "Candied Comrade",
+  "kind": "consumable",
+  "modifiers": [
+   {
+    "id": "0x00984B62:0",
+    "source": {
+     "kind": "consumable",
+     "formId": "0x00984B62",
+     "edid": "SeasonalFish_Meal_SpringCandy",
+     "name": "Candied Comrade"
+    },
+    "bucket": "specialEndurance",
+    "op": "ADD",
+    "value": 4,
+    "conditions": []
+   },
+   {
+    "id": "0x00984B62:1",
+    "source": {
+     "kind": "consumable",
+     "formId": "0x00984B62",
+     "edid": "SeasonalFish_Meal_SpringCandy",
+     "name": "Candied Comrade"
+    },
+    "bucket": "energyResistGain",
+    "op": "ADD",
+    "value": 60,
+    "conditions": []
+   }
+  ],
+  "notes": [
+   "SeasonalFish_Meal_SpringCandy: condition: HasPerk(PA_RadScrubbers)=0",
+   "SeasonalFish_Meal_SpringCandy: MGEF DamageRadiationEating: no route for AV Rads — needs mapping",
+   "SeasonalFish_Meal_SpringCandy: MGEF SURV_Food_Effect: no route for AV SURV_Hunger — needs mapping",
+   "SeasonalFish_Meal_SpringCandy: MGEF FortifyResistFireFood: no route for AV FireResist — needs mapping"
+  ],
+  "category": "food",
+  "dispelKeys": [
+   "FoodDispelEffect_Endurance|FoodEffect|SURV_EffectTypeFoodBuff",
+   "FoodDispelEffect_ResistEnergy|FoodEffect|SURV_EffectTypeFoodBuff",
+   "FoodDispelEffect_ResistFire|FoodEffect|SURV_EffectTypeFoodBuff"
+  ],
+  "ingredientKeywords": [
+   "MealTypeCooked",
+   "IngredientTypeMeat"
+  ],
+  "foodScalableModifierIds": [
+   "0x00984B62:0",
+   "0x00984B62:1"
+  ],
+  "obtainable": true
+ },
+ {
   "id": "MirelurkQueenMeatTasty_Cannery",
   "formId": "0x007FDA58",
   "name": "Canned Aged Mirelurk Queen Steak",
@@ -3551,7 +3606,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "PerkBubblegumCola: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "PerkBubblegumCola: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "PerkBubblegumCola: perk PerkBubblegumSlowHungerThirstPerk: entry point Mod Spell Magnitude — not modeled",
    "PerkBubblegumCola: MGEF FortifyResistRadIngestion: no route for AV STAT_ResistRadIngestion — needs mapping"
   ],
@@ -6089,7 +6144,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "PerkBubblegumGrape: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "PerkBubblegumGrape: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "PerkBubblegumGrape: perk PerkBubblegumSlowHungerThirstPerk: entry point Mod Spell Magnitude — not modeled",
    "PerkBubblegumGrape: MGEF SURV_IncreaseDiseaseResistance_Food_Effect: no route for AV SURV_DiseaseResistance — needs mapping"
   ],
@@ -6449,7 +6504,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_GrognakTheBarbarian06_Potion: perk Magazine_GrognakTheBarbarian06Perk: entry point Mod Item Weight — not modeled"
+   "Magazine_GrognakTheBarbarian06_Potion: perk Magazine_GrognakTheBarbarian06Perk: entry point Mod Item Weight Mult — not modeled"
   ],
   "category": "magazine",
   "dispelKeys": [
@@ -7917,7 +7972,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_LiveAndLove03_Potion: perk Magazine_LiveAndLove03Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
+   "Magazine_LiveAndLove03_Potion: perk Magazine_LiveAndLove03Perk: OR-group[EPMagic_SpellHasKeyword(IngredientTypeVegetable)=1 | EPMagic_SpellHasKeyword(IngredientTypeFruit)=1 | EPMagic_SpellHasKeyword(IngredientTypeHerb)=1 | EPEffectHasKeyword(SURV_EffectTypeFoodHealing)=1]",
    "Magazine_LiveAndLove03_Potion: perk Magazine_LiveAndLove03Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "magazine",
@@ -10339,6 +10394,41 @@
   "obtainable": true
  },
  {
+  "id": "SeasonalFish_Meal_SpringBowl",
+  "formId": "0x0095599E",
+  "name": "Piercing Poke Bowl",
+  "kind": "consumable",
+  "modifiers": [
+   {
+    "id": "0x0095599E:0",
+    "source": {
+     "kind": "consumable",
+     "formId": "0x0095599E",
+     "edid": "SeasonalFish_Meal_SpringBowl",
+     "name": "Piercing Poke Bowl"
+    },
+    "bucket": "armorPen",
+    "op": "ADD",
+    "value": 0.19999999999999996,
+    "conditions": []
+   }
+  ],
+  "notes": [
+   "SeasonalFish_Meal_SpringBowl: condition: HasPerk(PA_RadScrubbers)=0",
+   "SeasonalFish_Meal_SpringBowl: MGEF DamageRadiationEating: no route for AV Rads — needs mapping",
+   "SeasonalFish_Meal_SpringBowl: MGEF SURV_Food_Effect: no route for AV SURV_Hunger — needs mapping"
+  ],
+  "category": "food",
+  "dispelKeys": [],
+  "ingredientKeywords": [
+   "MealTypeCooked"
+  ],
+  "foodScalableModifierIds": [
+   "0x0095599E:0"
+  ],
+  "obtainable": true
+ },
+ {
   "id": "AnglerMeatCooked",
   "formId": "0x00110BA5",
   "name": "Poached Angler",
@@ -11878,7 +11968,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_ScoutsLife03_Potion: perk Magazine_ScoutsLife03Perk: entry point Mod Item Weight — not modeled"
+   "Magazine_ScoutsLife03_Potion: perk Magazine_ScoutsLife03Perk: entry point Mod Item Weight Mult — not modeled"
   ],
   "category": "magazine",
   "dispelKeys": [
@@ -11929,7 +12019,7 @@
   "kind": "consumable",
   "modifiers": [],
   "notes": [
-   "Magazine_ScoutsLife06_Potion: perk Magazine_ScoutsLife06Perk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "Magazine_ScoutsLife06_Potion: perk Magazine_ScoutsLife06Perk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "Magazine_ScoutsLife06_Potion: perk Magazine_ScoutsLife06Perk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "magazine",
@@ -13552,7 +13642,7 @@
    }
   ],
   "notes": [
-   "PerkBubblegumStrawberry: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPAlchemyEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPAlchemyEffectHasKeyword(SURV_EffectTypeThirst)=1]",
+   "PerkBubblegumStrawberry: perk PerkBubblegumSlowHungerThirstPerk: OR-group[EPEffectHasKeyword(SURV_EffectTypeHunger)=1 | EPEffectHasKeyword(SURV_EffectTypeThirst)=1]",
    "PerkBubblegumStrawberry: perk PerkBubblegumSlowHungerThirstPerk: entry point Mod Spell Magnitude — not modeled"
   ],
   "category": "food",
@@ -15414,6 +15504,45 @@
   ],
   "ingredientKeywords": [],
   "description": "+100 Heavy Gun Crit Damage",
+  "obtainable": true
+ },
+ {
+  "id": "HIDE_ThrasherMeat_Cooked_ThrasherLeg",
+  "formId": "0x0090FBD1",
+  "name": "Thrasher Shock Shank",
+  "kind": "consumable",
+  "modifiers": [
+   {
+    "id": "0x0090FBD1:0",
+    "source": {
+     "kind": "consumable",
+     "formId": "0x0090FBD1",
+     "edid": "HIDE_ThrasherMeat_Cooked_ThrasherLeg",
+     "name": "Thrasher Shock Shank"
+    },
+    "bucket": "energyResistGain",
+    "op": "ADD",
+    "value": 60,
+    "conditions": []
+   }
+  ],
+  "notes": [
+   "HIDE_ThrasherMeat_Cooked_ThrasherLeg: condition: HasPerk(PA_RadScrubbers)=0",
+   "HIDE_ThrasherMeat_Cooked_ThrasherLeg: MGEF DamageRadiationEating: no route for AV Rads — needs mapping",
+   "HIDE_ThrasherMeat_Cooked_ThrasherLeg: MGEF SURV_DiseaseVector_Food_Effect: no route for AV SURV_Disease_FoodDrinkItemCard_CosmeticOnly — needs mapping",
+   "HIDE_ThrasherMeat_Cooked_ThrasherLeg: MGEF SURV_Food_Effect: no route for AV SURV_Hunger — needs mapping"
+  ],
+  "category": "food",
+  "dispelKeys": [
+   "FoodDispelEffect_ResistEnergy|FoodEffect|SURV_EffectTypeFoodBuff"
+  ],
+  "ingredientKeywords": [
+   "IngredientTypeMeat",
+   "MealTypeRaw"
+  ],
+  "foodScalableModifierIds": [
+   "0x0090FBD1:0"
+  ],
   "obtainable": true
  },
  {

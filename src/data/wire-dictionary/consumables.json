@@ -1,5 +1,5 @@
 {
-  "nextIndex": 403,
+  "nextIndex": 406,
   "ids": {
     "AC_SQ01_HellsEagles_SurlysBuffout": 0,
     "ATX_TeaWizard_LuckyLeaf": 1,
@@ -395,7 +395,10 @@
     "ToxicSootFlowerHerbCookedPaste": 399,
     "VegetableTastySoup": 400,
     "VegetableTastySoup_Cannery": 401,
-    "VenisonAndTatoStew_Stimpak": 402
+    "VenisonAndTatoStew_Stimpak": 402,
+    "HIDE_ThrasherMeat_Cooked_ThrasherLeg": 403,
+    "SeasonalFish_Meal_SpringBowl": 404,
+    "SeasonalFish_Meal_SpringCandy": 405
   },
   "acknowledgedRemovals": [
     "GHL_GlowingBobbleHead_Medicine_Potion",

@@ -1035,7 +1035,7 @@
    ]
   },
   "notes": [
-   "perk ArcherMaster01: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")"
+   "perk ArcherMaster01: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)"
   ]
  },
  {
@@ -1756,14 +1756,14 @@
   ],
   "maxRank": 1,
   "descriptions": [
-   "Gain Damage Resistance based on your STR. Doubled when not wearing armor."
+   "Gain Damage Reduction based on your STR while wielding a melee weapon."
   ],
   "ranks": [
    {
     "rank": 1,
     "modifiers": [
      {
-      "id": "0x00242E59:r1:1:0",
+      "id": "0x00242E59:r1:2:0",
       "source": {
        "kind": "perk",
        "formId": "0x00242E59",
@@ -1771,82 +1771,42 @@
        "name": "Barbarian",
        "rank": 1
       },
-      "bucket": "damageResistGain",
-      "op": "ADD",
+      "bucket": "incomingDamageMult",
+      "op": "MUL_ADD",
       "curve": {
        "input": "strength",
        "points": [
         {
          "x": 1,
-         "y": 18
+         "y": 0
         },
         {
          "x": 15,
-         "y": 61
+         "y": -0.09999999999999998
         },
         {
          "x": 30,
-         "y": 96
+         "y": -0.15000000000000002
         },
         {
          "x": 60,
-         "y": 131
+         "y": -0.18999999999999995
         },
         {
          "x": 100,
-         "y": 175
+         "y": -0.19999999999999996
         }
        ]
       },
       "curveScale": 1,
       "conditions": [
        {
-        "kind": "unarmored",
-        "value": false
-       }
-      ]
-     },
-     {
-      "id": "0x00242E59:r1:1:0:unarmored",
-      "source": {
-       "kind": "perk",
-       "formId": "0x00242E59",
-       "edid": "Barbarian",
-       "name": "Barbarian",
-       "rank": 1
-      },
-      "bucket": "damageResistGain",
-      "op": "ADD",
-      "curve": {
-       "input": "strength",
-       "points": [
-        {
-         "x": 1,
-         "y": 18
-        },
-        {
-         "x": 15,
-         "y": 61
-        },
-        {
-         "x": 30,
-         "y": 96
-        },
-        {
-         "x": 60,
-         "y": 131
-        },
-        {
-         "x": 100,
-         "y": 175
-        }
-       ]
-      },
-      "curveScale": 2,
-      "conditions": [
-       {
-        "kind": "unarmored",
-        "value": true
+        "kind": "weaponKeywordAny",
+        "keywords": [
+         "WeaponTypeMelee1H",
+         "WeaponTypeMelee2H",
+         "WeaponTypeUnarmed"
+        ]
        }
       ]
      }
@@ -1866,7 +1826,9 @@
     1
    ]
   },
-  "notes": []
+  "notes": [
+   "MGEF AbPerkBarbarian_Desc archetype Script — needs override"
+  ]
  },
  {
   "family": "Basher",
@@ -6589,21 +6551,15 @@
   "family": "DeadManSprinting",
   "name": "Dead Man Sprinting",
   "formIds": [
-   "0x003896EE",
-   "0x003896F4"
+   "0x003896EE"
   ],
-  "maxRank": 2,
+  "maxRank": 1,
   "descriptions": [
-   "Sprint 10% faster at increased AP cost when your health is below 40%.",
-   "Sprint 20% faster at increased AP cost when your health is below 50%."
+   "Gain +25% Evade Chance while sprinting. Double if you are under 20% HP. (No Power Armor)"
   ],
   "ranks": [
    {
     "rank": 1,
-    "modifiers": []
-   },
-   {
-    "rank": 2,
     "modifiers": []
    }
   ],
@@ -6611,15 +6567,13 @@
   "card": {
    "special": "Agility",
    "costs": [
-    1,
     2
    ],
    "minLevel": 8,
    "raceRestriction": null,
    "isLegendaryCard": false,
    "rankSources": [
-    1,
-    2
+    1
    ]
   },
   "notes": []
@@ -14684,150 +14638,6 @@
   ]
  },
  {
-  "family": "HIDE_AbDrifter_AbsorbingBallisticPerk",
-  "name": "Drifter Absorbtion Ballisitic Perk",
-  "formIds": [
-   "0x00838A57"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": [
-     {
-      "id": "0x00838A57:r1:2:0",
-      "source": {
-       "kind": "perk",
-       "formId": "0x00838A57",
-       "edid": "HIDE_AbDrifter_AbsorbingBallisticPerk",
-       "name": "Drifter Absorbtion Ballisitic Perk",
-       "rank": 1
-      },
-      "bucket": "incomingDamageMult",
-      "op": "SET",
-      "value": 0,
-      "conditions": [
-       {
-        "kind": "enemyTypeAny",
-        "keywordsOrRaces": [
-         "AmmoTypeBallistic",
-         "WeaponTypeBallistic"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_AbDrifter_AbsorbingEnergyPerk",
-  "name": "Drifter Absorbtion Energy Perk",
-  "formIds": [
-   "0x00838A5C"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_AbDrifter_AbsorbingFirePerk",
-  "name": "Drifter Absorbtion Fire Perk",
-  "formIds": [
-   "0x00838A59"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_AbDrifter_AbsorbingMeleePerk",
-  "name": "Drifter Absorbtion Melee Perk",
-  "formIds": [
-   "0x00838A58"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": [
-     {
-      "id": "0x00838A58:r1:2:0",
-      "source": {
-       "kind": "perk",
-       "formId": "0x00838A58",
-       "edid": "HIDE_AbDrifter_AbsorbingMeleePerk",
-       "name": "Drifter Absorbtion Melee Perk",
-       "rank": 1
-      },
-      "bucket": "incomingDamageMult",
-      "op": "SET",
-      "value": 0,
-      "conditions": [
-       {
-        "kind": "enemyTypeAny",
-        "keywordsOrRaces": [
-         "WeaponTypeUnarmed",
-         "WeaponTypeMelee1H",
-         "WeaponTypeMelee2H",
-         "WeaponTypeMeleeGeneral",
-         "WeaponTypeAutomaticMelee"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_AbDrifter_NoLimbCripplePerk",
-  "name": "Drifter Ability No Cripple",
-  "formIds": [
-   "0x00818BB4"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
   "family": "HIDE_AbDrifter_NoStaggerPerk",
   "name": "Drifter Ability No Stagger",
   "formIds": [
@@ -15070,118 +14880,6 @@
       ]
      }
     ]
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_SetBonus_SecretService_Drifter_ReflectivePerk",
-  "name": "Secret Settler Set Bonus Perk",
-  "formIds": [
-   "0x007FFF21"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_Weapon_crTempest_AddBleedPerk",
-  "name": "Tempest Add Bleed Perk",
-  "formIds": [
-   "0x00835A72"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_Weapon_Splinter_ConsecutiveHitsPerk",
-  "name": "Splinter Apply Consecutive Hits Perk",
-  "formIds": [
-   "0x00802199"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": [
-     {
-      "id": "0x00802199:r1:1:0",
-      "source": {
-       "kind": "perk",
-       "formId": "0x00802199",
-       "edid": "HIDE_Weapon_Splinter_ConsecutiveHitsPerk",
-       "name": "Splinter Apply Consecutive Hits Perk",
-       "rank": 1
-      },
-      "bucket": "onslaughtMaxStacks",
-      "op": "ADD",
-      "value": 10,
-      "conditions": []
-     }
-    ]
-   }
-  ],
-  "hasCard": false,
-  "notes": [
-   "entry point Mod Damage on Consecutive Hits uses Add Actor Value Mult — skipped"
-  ]
- },
- {
-  "family": "HIDE_Weapon_Splinter_StabilityPerk",
-  "name": "Splinter Apply Stability Perk",
-  "formIds": [
-   "0x0080219D"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "HIDE_Weapon_Tempest_AddBleedPerk",
-  "name": "Tempest Add Bleed Perk",
-  "formIds": [
-   "0x008021A0"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
    }
   ],
   "hasCard": false,
@@ -16923,7 +16621,7 @@
   ],
   "maxRank": 1,
   "descriptions": [
-   "You drop a live grenade from your inventory when you die."
+   "When downed, drop your grenade for a chance to revive per target hit based on LCK."
   ],
   "ranks": [
    {
@@ -17492,25 +17190,6 @@
       "conditions": []
      }
     ]
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "Legendary_PowerArmor_ChooChooPerk",
-  "name": "Choo-Choo's Power Armor Perk",
-  "formIds": [
-   "0x0079B227"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
    }
   ],
   "hasCard": false,
@@ -20310,10 +19989,10 @@
   ],
   "maxRank": 4,
   "descriptions": [
-   "While in Power Armor, Sprinting consumes 20% fewer Action Points.",
-   "While in Power Armor, Sprinting consumes 30% fewer Action Points.",
-   "While in Power Armor, Sprinting consumes 40% fewer Action Points.",
-   "While in Power Armor, Sprinting consumes 50% fewer Action Points."
+   "Sprinting in Power Armor costs 50% less.",
+   "Pain Train deals +30% increased damage.",
+   "Gain 20% Damage Reduction while Sprinting in Power Armor.",
+   "Kills with Pain Train recharge 2% of your Power Armor's Fusion Core."
   ],
   "ranks": [
    {
@@ -20322,15 +20001,87 @@
    },
    {
     "rank": 2,
-    "modifiers": []
+    "modifiers": [
+     {
+      "id": "0x005CBE81:r2:2:0",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005CBE81",
+       "edid": "LGN_PowerSprinter_Perk",
+       "name": "Power Sprinter",
+       "rank": 2
+      },
+      "bucket": "dbm",
+      "op": "ADD",
+      "value": 0.3,
+      "conditions": [
+       {
+        "kind": "inPowerArmor",
+        "value": true
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetIsID(PainTrainWeapon)=1"
+       }
+      ]
+     }
+    ]
    },
    {
     "rank": 3,
-    "modifiers": []
+    "modifiers": [
+     {
+      "id": "0x005CBE81:r3:2:0",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005CBE81",
+       "edid": "LGN_PowerSprinter_Perk",
+       "name": "Power Sprinter",
+       "rank": 3
+      },
+      "bucket": "dbm",
+      "op": "ADD",
+      "value": 0.3,
+      "conditions": [
+       {
+        "kind": "inPowerArmor",
+        "value": true
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetIsID(PainTrainWeapon)=1"
+       }
+      ]
+     }
+    ]
    },
    {
     "rank": 4,
-    "modifiers": []
+    "modifiers": [
+     {
+      "id": "0x005CBE81:r4:2:0",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005CBE81",
+       "edid": "LGN_PowerSprinter_Perk",
+       "name": "Power Sprinter",
+       "rank": 4
+      },
+      "bucket": "dbm",
+      "op": "ADD",
+      "value": 0.3,
+      "conditions": [
+       {
+        "kind": "inPowerArmor",
+        "value": true
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetIsID(PainTrainWeapon)=1"
+       }
+      ]
+     }
+    ]
    }
   ],
   "hasCard": true,
@@ -20408,10 +20159,10 @@
    ]
   },
   "notes": [
-   "perk LGN_Retribution_Perk01: Mod Power Attack Damage Select Spell — block-triggered sustain buff, not powerAttackBonus (docs/assumptions.md \"LGN Retribution\")",
-   "perk LGN_Retribution_Perk02: Mod Power Attack Damage Select Spell — block-triggered sustain buff, not powerAttackBonus (docs/assumptions.md \"LGN Retribution\")",
-   "perk LGN_Retribution_Perk03: Mod Power Attack Damage Select Spell — block-triggered sustain buff, not powerAttackBonus (docs/assumptions.md \"LGN Retribution\")",
-   "perk LGN_Retribution_Perk04: Mod Power Attack Damage Select Spell — block-triggered sustain buff, not powerAttackBonus (docs/assumptions.md \"LGN Retribution\")"
+   "perk LGN_Retribution_Perk01: Apply Block Spell Cast Spell — block-triggered spell",
+   "perk LGN_Retribution_Perk02: Apply Block Spell Cast Spell — block-triggered spell",
+   "perk LGN_Retribution_Perk03: Apply Block Spell Cast Spell — block-triggered spell",
+   "perk LGN_Retribution_Perk04: Apply Block Spell Cast Spell — block-triggered spell"
   ]
  },
  {
@@ -21853,7 +21604,7 @@
   ],
   "maxRank": 1,
   "descriptions": [
-   "30% Reduced chance to become diseased from food and drink"
+   "50% Reduced chance to become diseased from food and drink"
   ],
   "ranks": [
    {
@@ -24047,7 +23798,7 @@
   ],
   "hasCard": false,
   "notes": [
-   "perk mod_weapon_NitroPenetrating: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")"
+   "perk mod_weapon_NitroPenetrating: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)"
   ]
  },
  {
@@ -24068,7 +23819,7 @@
   ],
   "hasCard": false,
   "notes": [
-   "perk mod_weapon_NitroPenetrating_Explosive: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")"
+   "perk mod_weapon_NitroPenetrating_Explosive: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)"
   ]
  },
  {
@@ -24089,7 +23840,7 @@
   ],
   "hasCard": false,
   "notes": [
-   "perk mod_weapon_NitroPenetrating_Stagger: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")"
+   "perk mod_weapon_NitroPenetrating_Stagger: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)"
   ]
  },
  {
@@ -24317,9 +24068,9 @@
   ],
   "maxRank": 3,
   "descriptions": [
-   "Gain +5% chance to Evade while sprinting. (No Power Armor)",
-   "Gain +10% chance to Evade while sprinting. (No Power Armor)",
-   "Gain +15% chance to Evade while sprinting. (No Power Armor)"
+   "Gain +5% chance to Evade while moving. (No Power Armor)",
+   "Gain +10% chance to Evade while moving. (No Power Armor)",
+   "Gain +15% chance to Evade while moving. (No Power Armor)"
   ],
   "ranks": [
    {
@@ -26497,9 +26248,9 @@
   ],
   "hasCard": false,
   "notes": [
-   "perk Penetrator01: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")",
-   "perk Penetrator02: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")",
-   "perk Penetrator03: Mod VATS Penetration Min Visibility — VATS pierce-through visibility (up to 3 targets), not armorPen (docs/assumptions.md \"Penetrating (mod_weapon_penetrating)\")"
+   "perk Penetrator01: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)",
+   "perk Penetrator02: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)",
+   "perk Penetrator03: Set Weapon Penetrates Actors — projectile pierce-through (up to 3 targets)"
   ]
  },
  {
@@ -28124,145 +27875,7 @@
     "rank": 1,
     "modifiers": [
      {
-      "id": "0x0046C7CF:r1:5:0",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "WornHasKeyword(isUnstoppable_Grognak)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:5:1",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "WornHasKeyword(isUnstoppable_Inspector)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:5:2",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "WornHasKeyword(isUnstoppable_MantaMan)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:5:3",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "WornHasKeyword(isUnstoppable_MistressOfMystery)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:5:4",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "WornHasKeyword(isUnstoppable_SilverShroud)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:5:5",
-      "source": {
-       "kind": "perk",
-       "formId": "0x0046C7CF",
-       "edid": "PlayerPerk_Spotlight",
-       "name": "Spotlight Player Perk",
-       "rank": 1
-      },
-      "bucket": "maxHealth",
-      "op": "ADD",
-      "value": 15,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "OR-group[WornHasKeyword(isUnstoppable_Grognak)=1 | WornHasKeyword(isUnstoppable_Inspector)=1 | WornHasKeyword(isUnstoppable_MantaMan)=1 | WornHasKeyword(isUnstoppable_MistressOfMystery)=1 | WornHasKeyword(isUnstoppable_SilverShroud)=1]"
-       }
-      ]
-     },
-     {
-      "id": "0x0046C7CF:r1:10:6",
+      "id": "0x0046C7CF:r1:2:0",
       "source": {
        "kind": "perk",
        "formId": "0x0046C7CF",
@@ -28285,7 +27898,7 @@
       ]
      },
      {
-      "id": "0x0046C7CF:r1:10:7",
+      "id": "0x0046C7CF:r1:2:1",
       "source": {
        "kind": "perk",
        "formId": "0x0046C7CF",
@@ -28308,7 +27921,7 @@
       ]
      },
      {
-      "id": "0x0046C7CF:r1:10:8",
+      "id": "0x0046C7CF:r1:2:2",
       "source": {
        "kind": "perk",
        "formId": "0x0046C7CF",
@@ -28329,29 +27942,162 @@
         "raw": "GetGlobalValue(Spotlight_ShareTheLove)=1"
        }
       ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:3",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "WornHasKeyword(isUnstoppable_Grognak)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       }
+      ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:4",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "WornHasKeyword(isUnstoppable_Inspector)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       }
+      ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:5",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "WornHasKeyword(isUnstoppable_MantaMan)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       }
+      ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:6",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "WornHasKeyword(isUnstoppable_MistressOfMystery)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       }
+      ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:7",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "WornHasKeyword(isUnstoppable_SilverShroud)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       }
+      ]
+     },
+     {
+      "id": "0x0046C7CF:r1:9:8",
+      "source": {
+       "kind": "perk",
+       "formId": "0x0046C7CF",
+       "edid": "PlayerPerk_Spotlight",
+       "name": "Spotlight Player Perk",
+       "rank": 1
+      },
+      "bucket": "maxHealth",
+      "op": "ADD",
+      "value": 15,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetGlobalValue(Spotlight_Unstoppable)=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "OR-group[WornHasKeyword(isUnstoppable_Grognak)=1 | WornHasKeyword(isUnstoppable_Inspector)=1 | WornHasKeyword(isUnstoppable_MantaMan)=1 | WornHasKeyword(isUnstoppable_MistressOfMystery)=1 | WornHasKeyword(isUnstoppable_SilverShroud)=1]"
+       }
+      ]
      }
     ]
    }
   ],
   "hasCard": false,
   "notes": [
-   "condition: GetGlobalValue(Spotlight_SpringCleaning)=1",
-   "MGEF Spotlight_SpringCleaning_Desc archetype Script — needs override",
-   "condition: GetGlobalValue(Spotlight_DoubleXP)=1",
-   "MGEF Spotlight_DoubleXPEffect archetype Script — needs override",
-   "condition: GetWorldType()=2",
-   "condition: GetGlobalValue(Spotlight_DoubleXPSurvival)=1",
-   "condition: WornHasKeyword(isUnstoppable_Grognak)=1",
-   "condition: GetGlobalValue(Spotlight_Unstoppable)=1",
-   "condition: WornHasKeyword(isUnstoppable_Inspector)=1",
-   "condition: WornHasKeyword(isUnstoppable_MantaMan)=1",
-   "condition: WornHasKeyword(isUnstoppable_MistressOfMystery)=1",
-   "condition: WornHasKeyword(isUnstoppable_SilverShroud)=1",
-   "condition: OR-group[WornHasKeyword(isUnstoppable_Grognak)=1 | WornHasKeyword(isUnstoppable_Inspector)=1 | WornHasKeyword(isUnstoppable_MantaMan)=1 | WornHasKeyword(isUnstoppable_MistressOfMystery)=1 | WornHasKeyword(isUnstoppable_SilverShroud)=1]",
-   "condition: GetGlobalValue(Spotlight_TripleXP)=1",
-   "MGEF Spotlight_TripleXPEffect archetype Script — needs override",
    "condition: GetGlobalValue(Spotlight_LegendOfTheMothman)=1",
    "MGEF Spotlight_LegendOfTheMothmanEffect archetype Script — needs override",
+   "condition: GetGlobalValue(Spotlight_ShareTheLove)=1",
+   "MGEF Spotlight_ShareTheLove_15_Desc archetype Script — needs override",
+   "MGEF Spotlight_ShareTheLove_30_Desc archetype Script — needs override",
+   "MGEF Spotlight_ShareTheLove_45_Desc archetype Script — needs override",
+   "condition: GetGlobalValue(Spotlight_TripleXP)=1",
+   "MGEF Spotlight_TripleXPEffect archetype Script — needs override",
+   "condition: GetGlobalValue(Spotlight_DoubleXP)=1",
+   "MGEF Spotlight_DoubleXPEffect archetype Script — needs override",
+   "condition: GetGlobalValue(Spotlight_SpringCleaning)=1",
+   "MGEF Spotlight_SpringCleaning_Desc archetype Script — needs override",
    "condition: GetGlobalValue(Spotlight_ChildsPlay)=1",
    "condition: GetKeywordItemCount(ObjectTypeToy)=10",
    "condition: GetKeywordItemCount(ObjectTypeToy)=9",
@@ -28365,10 +28111,15 @@
    "condition: GetKeywordItemCount(ObjectTypeToy)=1",
    "condition: GetGlobalValue(Spotlight_TerrorInTheNight)=1",
    "condition: OR-group[GetGlobalValue(GameHour)=18 | GetGlobalValue(GameHour)=6]",
-   "condition: GetGlobalValue(Spotlight_ShareTheLove)=1",
-   "MGEF Spotlight_ShareTheLove_15_Desc archetype Script — needs override",
-   "MGEF Spotlight_ShareTheLove_30_Desc archetype Script — needs override",
-   "MGEF Spotlight_ShareTheLove_45_Desc archetype Script — needs override"
+   "condition: WornHasKeyword(isUnstoppable_Grognak)=1",
+   "condition: GetGlobalValue(Spotlight_Unstoppable)=1",
+   "condition: WornHasKeyword(isUnstoppable_Inspector)=1",
+   "condition: WornHasKeyword(isUnstoppable_MantaMan)=1",
+   "condition: WornHasKeyword(isUnstoppable_MistressOfMystery)=1",
+   "condition: WornHasKeyword(isUnstoppable_SilverShroud)=1",
+   "condition: OR-group[WornHasKeyword(isUnstoppable_Grognak)=1 | WornHasKeyword(isUnstoppable_Inspector)=1 | WornHasKeyword(isUnstoppable_MantaMan)=1 | WornHasKeyword(isUnstoppable_MistressOfMystery)=1 | WornHasKeyword(isUnstoppable_SilverShroud)=1]",
+   "condition: GetWorldType()=2",
+   "condition: GetGlobalValue(Spotlight_DoubleXPSurvival)=1"
   ]
  },
  {
@@ -29016,191 +28767,7 @@
     "rank": 1,
     "modifiers": [
      {
-      "id": "0x005B7584:r1:1:0",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialIntelligence",
-      "op": "ADD",
-      "value": 1,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=6"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:1:1",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialIntelligence",
-      "op": "ADD",
-      "value": 2,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=2"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=6"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:1:2",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialIntelligence",
-      "op": "ADD",
-      "value": 3,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=3"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=6"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:1:3",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialIntelligence",
-      "op": "ADD",
-      "value": 4,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=4"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=6"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:3:4",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialEndurance",
-      "op": "ADD",
-      "value": 1,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=1"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=4"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:3:5",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialEndurance",
-      "op": "ADD",
-      "value": 2,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=2"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=4"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:3:6",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialEndurance",
-      "op": "ADD",
-      "value": 3,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=3"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=4"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:3:7",
-      "source": {
-       "kind": "perk",
-       "formId": "0x005B7584",
-       "edid": "PT_PublicTeamBonuses_Perk",
-       "name": "Public Team Perk",
-       "rank": 1
-      },
-      "bucket": "specialEndurance",
-      "op": "ADD",
-      "value": 4,
-      "conditions": [
-       {
-        "kind": "unresolved",
-        "raw": "GetTeammateBondScore()=4"
-       },
-       {
-        "kind": "unresolved",
-        "raw": "GetTeamType()=4"
-       }
-      ]
-     },
-     {
-      "id": "0x005B7584:r1:4:8",
+      "id": "0x005B7584:r1:3:0",
       "source": {
        "kind": "perk",
        "formId": "0x005B7584",
@@ -29223,7 +28790,7 @@
       ]
      },
      {
-      "id": "0x005B7584:r1:4:9",
+      "id": "0x005B7584:r1:3:1",
       "source": {
        "kind": "perk",
        "formId": "0x005B7584",
@@ -29246,7 +28813,7 @@
       ]
      },
      {
-      "id": "0x005B7584:r1:4:10",
+      "id": "0x005B7584:r1:3:2",
       "source": {
        "kind": "perk",
        "formId": "0x005B7584",
@@ -29269,7 +28836,7 @@
       ]
      },
      {
-      "id": "0x005B7584:r1:4:11",
+      "id": "0x005B7584:r1:3:3",
       "source": {
        "kind": "perk",
        "formId": "0x005B7584",
@@ -29288,6 +28855,190 @@
        {
         "kind": "unresolved",
         "raw": "GetTeamType()=5"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:5:4",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialIntelligence",
+      "op": "ADD",
+      "value": 1,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=6"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:5:5",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialIntelligence",
+      "op": "ADD",
+      "value": 2,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=2"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=6"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:5:6",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialIntelligence",
+      "op": "ADD",
+      "value": 3,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=3"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=6"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:5:7",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialIntelligence",
+      "op": "ADD",
+      "value": 4,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=4"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=6"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:9:8",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialEndurance",
+      "op": "ADD",
+      "value": 1,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=1"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=4"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:9:9",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialEndurance",
+      "op": "ADD",
+      "value": 2,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=2"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=4"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:9:10",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialEndurance",
+      "op": "ADD",
+      "value": 3,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=3"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=4"
+       }
+      ]
+     },
+     {
+      "id": "0x005B7584:r1:9:11",
+      "source": {
+       "kind": "perk",
+       "formId": "0x005B7584",
+       "edid": "PT_PublicTeamBonuses_Perk",
+       "name": "Public Team Perk",
+       "rank": 1
+      },
+      "bucket": "specialEndurance",
+      "op": "ADD",
+      "value": 4,
+      "conditions": [
+       {
+        "kind": "unresolved",
+        "raw": "GetTeammateBondScore()=4"
+       },
+       {
+        "kind": "unresolved",
+        "raw": "GetTeamType()=4"
        }
       ]
      }
@@ -29296,45 +29047,18 @@
   ],
   "hasCard": false,
   "notes": [
-   "condition: GetTeammateBondScore()=1",
-   "condition: GetTeamType()=6",
-   "condition: GetTeammateBondScore()=2",
-   "condition: GetTeammateBondScore()=3",
-   "condition: GetTeammateBondScore()=4",
-   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=1",
-   "perk PT_Expediton_TeamBonusPerk: GetTeamType()=13",
-   "perk PT_Expediton_TeamBonusPerk: GetQuestFormType()=10",
-   "perk PT_Expediton_TeamBonusPerk: entry point Mod Exp — not modeled",
-   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=2",
-   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=3",
-   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=4",
-   "condition: GetTeamType()=13",
-   "condition: GetTeamType()=4",
-   "condition: GetTeamType()=5",
-   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=1",
-   "perk PT_DailyOpsTeamBonusPerk: GetTeamType()=12",
-   "perk PT_DailyOpsTeamBonusPerk: GetQuestFormType()=9",
-   "perk PT_DailyOpsTeamBonusPerk: entry point Mod Exp — not modeled",
-   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=2",
-   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=3",
-   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=4",
-   "condition: GetTeamType()=12",
-   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=1",
-   "perk PT_HuntingTeamBonusPerk: GetTeamType()=1",
-   "perk PT_HuntingTeamBonusPerk: HasPerk(EpicCreaturePerk)=1",
-   "perk PT_HuntingTeamBonusPerk: entry point Mod Exp — not modeled",
-   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=2",
-   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=3",
-   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=4",
-   "condition: GetTeamType()=1",
    "perk PT_EventTeamBonusPerk: GetTeammateBondScore()=1",
    "perk PT_EventTeamBonusPerk: GetTeamType()=3",
-   "perk PT_EventTeamBonusPerk: GetVATSValue(0)=1",
+   "perk PT_EventTeamBonusPerk: IsQuestFormEvent(0)=1",
    "perk PT_EventTeamBonusPerk: entry point Mod Exp — not modeled",
    "perk PT_EventTeamBonusPerk: GetTeammateBondScore()=2",
    "perk PT_EventTeamBonusPerk: GetTeammateBondScore()=3",
    "perk PT_EventTeamBonusPerk: GetTeammateBondScore()=4",
    "condition: GetTeamType()=3",
+   "condition: GetTeammateBondScore()=1",
+   "condition: GetTeammateBondScore()=2",
+   "condition: GetTeammateBondScore()=3",
+   "condition: GetTeammateBondScore()=4",
    "perk PT_RaidTeamBonusPerk: GetInCurrentLocationFormList(PT_RaidTeamBonusLocationCheck)=1",
    "perk PT_RaidTeamBonusPerk: GetTeammateBondScore()=1",
    "perk PT_RaidTeamBonusPerk: GetTeamType()=14",
@@ -29343,7 +29067,36 @@
    "perk PT_RaidTeamBonusPerk: GetTeammateBondScore()=2",
    "perk PT_RaidTeamBonusPerk: GetTeammateBondScore()=3",
    "perk PT_RaidTeamBonusPerk: GetTeammateBondScore()=4",
-   "condition: GetTeamType()=14"
+   "condition: GetTeamType()=14",
+   "condition: GetTeamType()=5",
+   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=1",
+   "perk PT_HuntingTeamBonusPerk: GetTeamType()=1",
+   "perk PT_HuntingTeamBonusPerk: HasPerk(EpicCreaturePerk)=1",
+   "perk PT_HuntingTeamBonusPerk: entry point Mod Exp — not modeled",
+   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=2",
+   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=3",
+   "perk PT_HuntingTeamBonusPerk: GetTeammateBondScore()=4",
+   "condition: GetTeamType()=1",
+   "condition: GetTeamType()=6",
+   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=1",
+   "perk PT_DailyOpsTeamBonusPerk: GetTeamType()=12",
+   "perk PT_DailyOpsTeamBonusPerk: GetQuestFormType()=9",
+   "perk PT_DailyOpsTeamBonusPerk: entry point Mod Exp — not modeled",
+   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=2",
+   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=3",
+   "perk PT_DailyOpsTeamBonusPerk: GetTeammateBondScore()=4",
+   "condition: GetTeamType()=12",
+   "condition: GetTeamType()=16",
+   "condition: GetTeamType()=15",
+   "condition: GetTeamType()=4",
+   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=1",
+   "perk PT_Expediton_TeamBonusPerk: GetTeamType()=13",
+   "perk PT_Expediton_TeamBonusPerk: GetQuestFormType()=10",
+   "perk PT_Expediton_TeamBonusPerk: entry point Mod Exp — not modeled",
+   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=2",
+   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=3",
+   "perk PT_Expediton_TeamBonusPerk: GetTeammateBondScore()=4",
+   "condition: GetTeamType()=13"
   ]
  },
  {
@@ -30206,6 +29959,25 @@
   "maxRank": 1,
   "descriptions": [
    "Breaks 50% Slower"
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "modifiers": []
+   }
+  ],
+  "hasCard": false,
+  "notes": []
+ },
+ {
+  "family": "Recharging_Perk",
+  "name": "Recharging",
+  "formIds": [
+   "0x009655C5"
+  ],
+  "maxRank": 1,
+  "descriptions": [
+   "20% chance energy damage will restore your AP and Health."
   ],
   "ranks": [
    {
@@ -31340,7 +31112,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "GetVatsTargetHeight()=1"
+        "raw": "IsCrippled()=1"
        }
       ]
      }
@@ -31792,7 +31564,7 @@
     "rank": 1,
     "modifiers": [
      {
-      "id": "0x008B2E58:r1:1:0",
+      "id": "0x008B2E58:r1:2:0",
       "source": {
        "kind": "perk",
        "formId": "0x008B2E58",
@@ -31815,11 +31587,11 @@
   ],
   "hasCard": false,
   "notes": [
+   "MGEF RTSV_BountyEffect_TimeCloak02 archetype Cloak — needs override",
    "condition: HasKeyword(MPE_NotSwiftFooted)=0",
    "MGEF RTSV_BountyEffect_TimeCloak03 archetype Cloak — needs override",
-   "MGEF RTSV_BountyEffect_TimeCloak04 archetype Cloak — needs override",
-   "MGEF RTSV_BountyEffect_TimeCloak02 archetype Cloak — needs override",
-   "MGEF RTSV_BountyEffect_TimeCloak01 archetype Cloak — needs override"
+   "MGEF RTSV_BountyEffect_TimeCloak01 archetype Cloak — needs override",
+   "MGEF RTSV_BountyEffect_TimeCloak04 archetype Cloak — needs override"
   ]
  },
  {
@@ -32526,6 +32298,40 @@
     1
    ]
   },
+  "notes": []
+ },
+ {
+  "family": "SeasonalFish_SpringBowl_ArmorPierce",
+  "name": "Piercing Food",
+  "formIds": [
+   "0x00984B65"
+  ],
+  "maxRank": 1,
+  "descriptions": [
+   "Ignore 20% of your target's armor"
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "modifiers": [
+     {
+      "id": "0x00984B65:r1:1:0",
+      "source": {
+       "kind": "perk",
+       "formId": "0x00984B65",
+       "edid": "SeasonalFish_SpringBowl_ArmorPierce",
+       "name": "Piercing Food",
+       "rank": 1
+      },
+      "bucket": "armorPen",
+      "op": "MUL_ADD",
+      "value": -0.19999999999999996,
+      "conditions": []
+     }
+    ]
+   }
+  ],
+  "hasCard": false,
   "notes": []
  },
  {
@@ -37693,11 +37499,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37716,11 +37522,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37739,11 +37545,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37762,11 +37568,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37785,11 +37591,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37808,11 +37614,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37831,7 +37637,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      },
@@ -37850,7 +37656,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      }
@@ -37889,11 +37695,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37912,11 +37718,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37935,11 +37741,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37958,11 +37764,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -37981,11 +37787,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38004,11 +37810,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38027,7 +37833,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      },
@@ -38046,7 +37852,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      }
@@ -38085,11 +37891,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38108,11 +37914,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38131,11 +37937,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38154,11 +37960,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38177,11 +37983,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38200,11 +38006,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38223,7 +38029,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      },
@@ -38242,7 +38048,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      }
@@ -38300,11 +38106,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38323,11 +38129,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38346,11 +38152,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38369,11 +38175,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38392,11 +38198,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38415,11 +38221,11 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        },
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=0"
+        "raw": "HasPlayerClaimedProgressionEntry()=0"
        }
       ]
      },
@@ -38438,7 +38244,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      },
@@ -38457,7 +38263,7 @@
       "conditions": [
        {
         "kind": "unresolved",
-        "raw": "942([object Object])=1"
+        "raw": "HasPlayerClaimedProgressionEntry()=1"
        }
       ]
      }
@@ -38637,25 +38443,6 @@
   "maxRank": 1,
   "descriptions": [
    "Detects if you get killed by a headshot"
-  ],
-  "ranks": [
-   {
-    "rank": 1,
-    "modifiers": []
-   }
-  ],
-  "hasCard": false,
-  "notes": []
- },
- {
-  "family": "ZZZ_HIDE_Legendary_Armor_OverLoadersPerk",
-  "name": "Over-Loader's Armor Perk",
-  "formIds": [
-   "0x00813223"
-  ],
-  "maxRank": 1,
-  "descriptions": [
-   ""
   ],
   "ranks": [
    {

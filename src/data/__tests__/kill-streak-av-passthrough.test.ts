@@ -4,10 +4,10 @@ import { classifyOmodDisplay } from '@/data/omods';
 
 /**
  * Pinning test for the AV pass-through extraction rule (mgef.ts, 2026-08-03,
- * issue #44): Barbarian and Mind Over Matter are zero-magnitude, curve-less
- * Peak Value Modifiers whose effect-level Actor Value is the kill-streak
- * counter (0x00000399) — the engine reads the SPECIAL bonus off that counter
- * at runtime. Guards against a future re-extract silently dropping the
+ * issue #44): Barbarian, Mind Over Matter and Corpse Stacker are
+ * zero-magnitude, curve-less Peak Value Modifiers whose effect-level Actor
+ * Value is the kill-streak counter (0x00000399) — the engine reads the bonus
+ * off that counter at runtime. Guards against a future re-extract silently dropping the
  * identity curve (mirrors move-speed-census.test.ts's role for SpeedMult).
  */
 
@@ -20,7 +20,7 @@ const KILL_STREAK_IDENTITY_CURVE = {
   ],
 } as const;
 
-describe('AV pass-through (kill-streak SPECIAL grants, live dataset)', () => {
+describe('AV pass-through (kill-streak grants, live dataset)', () => {
   it('Barbarian (3★ melee legendary) grants specialStrength via a killStreak identity curve, and is no longer badged inert', () => {
     const dataset = getDataset('pts');
     const omod = dataset.omods.find((o) => o.id === 'mod_Legendary_Weapon3_Melee_Barbarian');
@@ -63,6 +63,20 @@ describe('AV pass-through (kill-streak SPECIAL grants, live dataset)', () => {
         op: 'ADD',
         curve: KILL_STREAK_IDENTITY_CURVE,
         curveScale: 1,
+        conditions: [],
+      }),
+    ]);
+    expect(classifyOmodDisplay(omod!).badge).toBeUndefined();
+  });
+
+  it('Corpse Stacker grants +1% weak-point damage per kill via the same identity curve', () => {
+    const omod = getDataset('pts').omods.find((o) => o.id === 'mod_Custom_CorpseStacker');
+    expect(omod?.modifiers).toEqual([
+      expect.objectContaining({
+        bucket: 'weakpointBonus',
+        op: 'ADD',
+        curve: KILL_STREAK_IDENTITY_CURVE,
+        curveScale: 0.01,
         conditions: [],
       }),
     ]);

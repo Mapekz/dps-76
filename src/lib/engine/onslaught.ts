@@ -14,11 +14,9 @@ import { sustainTiming } from './sustain';
  * Max-stack contributors (docs/assumptions.md "Onslaught" for the source
  * table): Guerrilla Expert +3, Guerrilla Master +5, Gunslinger Expert +3,
  * Gunslinger Master +10 (reverse mode, see below), Furious +9, Pounder's
- * +10, Splinter's Special Effect +10 (P62 content, never shipped — modeled
- * but permanently hidden). Whacker Smacker grants a per-stack bonus but no
- * cap of its own.
+ * +10. Whacker Smacker grants a per-stack bonus but no cap of its own.
  *
- * Route B per-stack value: Furious/Pounder's/Splinter's EP189 reads
+ * Route B per-stack value: Furious/Pounder's EP189 reads
  * `Float × value(a private referenced AV)` — the private AV's Default Value
  * IS the real per-stack step, not the Float alone (Furious: Default 5.0, so
  * `0.01×5=0.05` → +5%/stack, confirmed in-game; the AVIF Maximum corroborates

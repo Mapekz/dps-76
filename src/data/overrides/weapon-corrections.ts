@@ -33,8 +33,8 @@ export const hiddenWeaponIds: ReadonlySet<string> = new Set<string>([
   'V96_1_SuppressionPipeSyringer', // Vault 96 staged Syringer dup of PipeSyringer
   // The Drifter's signature gear shipped with Hideouts: the 20261026 dump
   // renamed the P62_crTheDrifter* records to HIDE_crDrifter* NPC weapons
-  // (obtainable:false on their own), and players get Splinter / Chaos Engine
-  // / Tempest as base-weapon unique presets instead (omod-corrections.ts).
+  // (obtainable:false on their own), and players get Foxfire / Cauldron
+  // / Trencher as base-weapon unique presets instead (omod-corrections.ts).
   // Companion/robot attack records that pass obtainability via COBJ/GMRW
   // chains (2026-07-12 vetting pass): PharmaBot (Mister Handy) spray attacks,
   // display their raw edids as names.

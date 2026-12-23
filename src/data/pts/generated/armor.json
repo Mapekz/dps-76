@@ -1200,6 +1200,18 @@
   "obtainable": true
  },
  {
+  "id": "SCORE_S28_Headwear_BountyHunterHat",
+  "formId": "0x00960D50",
+  "name": "Bounty Hunter Hat",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Clothes_ARMO_Outfit_BountyHunterOutfit",
+  "formId": "0x00960D4F",
+  "name": "Bounty Hunter Outfit",
+  "obtainable": true
+ },
+ {
   "id": "WorldPets_Buff_Bounty_Sniffer",
   "formId": "0x0095F7AB",
   "name": "Bounty Sniffer",
@@ -1656,6 +1668,12 @@
   "obtainable": false
  },
  {
+  "id": "ATX_Clothes_CAMPPets_Dog_Neckwear_CaskCollar",
+  "formId": "0x0091C5B6",
+  "name": "Cask Collar (Dog)",
+  "obtainable": true
+ },
+ {
   "id": "Clothes_PrewarWomensCasual_Clean",
   "formId": "0x001410EC",
   "name": "Casual Outfit",
@@ -2079,18 +2097,6 @@
   "id": "Armor_PowerArmor_Communist_LegRight_DailyOps",
   "formId": "0x0061E034",
   "name": "Communist Right Leg",
-  "obtainable": false
- },
- {
-  "id": "SCORE_S14_Clothes_ARMO_Outfit_CommunistSpaceSuit",
-  "formId": "0x006C1F24",
-  "name": "Communist Space Suit",
-  "obtainable": true
- },
- {
-  "id": "SCORE_S14_ARMO_Headwear_CommunistSpaceSuit",
-  "formId": "0x006C1F25",
-  "name": "Communist Space Suit Helmet",
   "obtainable": false
  },
  {
@@ -2538,6 +2544,18 @@
   "obtainable": true
  },
  {
+  "id": "Armor_DeadDrop_Underarmor",
+  "formId": "0x009782F7",
+  "name": "Dead Drop Underarmor",
+  "obtainable": true
+ },
+ {
+  "id": "Armor_Headwear_DeadDrop_UnderarmorHelmet",
+  "formId": "0x0098619E",
+  "name": "Dead Drop Underarmor Cap",
+  "obtainable": false
+ },
+ {
   "id": "Headwear_DeathclawHunter_Hat",
   "formId": "0x005D2A0F",
   "name": "Deathclaw Hunter Hat",
@@ -2571,6 +2589,12 @@
   "id": "Burn_Armor_Outfit_DeathclawTamer",
   "formId": "0x007F543B",
   "name": "Deathclaw Tamer Outfit",
+  "obtainable": true
+ },
+ {
+  "id": "HIDE_Clothes_CAMPPets_Deathclaw_Outfit_UltracitePlating",
+  "formId": "0x00976BB1",
+  "name": "Deathclaw Ultracite Plating",
   "obtainable": true
  },
  {
@@ -2805,6 +2829,18 @@
   "id": "ATX_Clothes_ElderBattlecoat",
   "formId": "0x00544672",
   "name": "Elder's Battlecoat",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_ARMO_Headwear_Hunter_Stealth",
+  "formId": "0x0097BDF7",
+  "name": "Elite Hunter Gas Mask",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_Clothes_ARMO_Outfit_Hunter_Stealth",
+  "formId": "0x0097BDF8",
+  "name": "Elite Hunter Outfit",
   "obtainable": true
  },
  {
@@ -3150,6 +3186,12 @@
   "obtainable": true
  },
  {
+  "id": "ARMO_Headwear_FasnachtMask_Baby",
+  "formId": "0x0092916D",
+  "name": "Fasnacht Baby Mask",
+  "obtainable": true
+ },
+ {
   "id": "Headwear_Fasnacht_Beret",
   "formId": "0x003F5C49",
   "name": "Fasnacht Beret",
@@ -3231,6 +3273,12 @@
   "id": "Headwear_Fasnacht_Mask_Jester",
   "formId": "0x005F5FA1",
   "name": "Fasnacht Buffoon Mask",
+  "obtainable": true
+ },
+ {
+  "id": "ARMO_Headwear_FasnachtMask_Candle",
+  "formId": "0x00929172",
+  "name": "Fasnacht Candle Mask",
   "obtainable": true
  },
  {
@@ -3318,6 +3366,12 @@
   "obtainable": true
  },
  {
+  "id": "ARMO_Headwear_FasnachtMask_Baby_Glow",
+  "formId": "0x0092916E",
+  "name": "Fasnacht Glowing Baby Mask",
+  "obtainable": true
+ },
+ {
   "id": "Headwear_Fasnacht_Mask_Bigfoot_Glow",
   "formId": "0x007AC15A",
   "name": "Fasnacht Glowing Bigfoot Mask",
@@ -3339,6 +3393,12 @@
   "id": "ARMO_Headwear_FasnachtMask_Buffoon_Glow",
   "formId": "0x00825230",
   "name": "Fasnacht Glowing Buffoon Mask",
+  "obtainable": true
+ },
+ {
+  "id": "ARMO_Headwear_FasnachtMask_Candle_Glow",
+  "formId": "0x00929173",
+  "name": "Fasnacht Glowing Candle Mask",
   "obtainable": true
  },
  {
@@ -4188,9 +4248,21 @@
   "obtainable": false
  },
  {
+  "id": "ATX_Clothes_CAMPPets_Dog_Neckwear_FreeStatesCollarBlue",
+  "formId": "0x0094B643",
+  "name": "Free States Blue Bandana (Dog)",
+  "obtainable": true
+ },
+ {
   "id": "ATX_Headwear_Eyepatch_FreeStatesDUPLICATE000",
   "formId": "0x00595CB1",
   "name": "Free States Eyepatch",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_Clothes_CAMPPets_Dog_Neckwear_FreeStatesCollarRed",
+  "formId": "0x0094B645",
+  "name": "Free States Red Bandana (Dog)",
   "obtainable": true
  },
  {
@@ -5004,6 +5076,18 @@
   "obtainable": false
  },
  {
+  "id": "ATX_ARMO_Headwear_Hunter",
+  "formId": "0x0094917C",
+  "name": "Hunter Gas Mask",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_Clothes_ARMO_Outfit_Hunter",
+  "formId": "0x0094917D",
+  "name": "Hunter Outfit",
+  "obtainable": true
+ },
+ {
   "id": "ATX_Headwear_HunterSafetyVest2",
   "formId": "0x0041A50E",
   "name": "Hunter Safety Beige Hat",
@@ -5061,6 +5145,12 @@
   "id": "ATX_CAMPPets_Skin_Dog_HuntingDog",
   "formId": "0x008F4E0B",
   "name": "Hunting Dog",
+  "obtainable": false
+ },
+ {
+  "id": "ATX_CAMPPets_Skin_Dog_Husky",
+  "formId": "0x00945D34",
+  "name": "Husky",
   "obtainable": false
  },
  {
@@ -5310,6 +5400,18 @@
   "obtainable": true
  },
  {
+  "id": "SCORE_S28_Headwear_LawbringerOutfit",
+  "formId": "0x00951E7D",
+  "name": "Lawbringer Hat",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Clothes_ARMO_Outfit_LawBringerOutfit",
+  "formId": "0x0094F92B",
+  "name": "Lawbringer Outfit",
+  "obtainable": true
+ },
+ {
   "id": "ATX_Headwear_LeatherCap",
   "formId": "0x004501A2",
   "name": "Leather Cap",
@@ -5404,6 +5506,12 @@
   "formId": "0x001574C7",
   "name": "Letterman's Jacket and Jeans",
   "obtainable": true
+ },
+ {
+  "id": "ATX_CAMPPets_Skin_Dog_RoboPawFreeStates",
+  "formId": "0x0094B63E",
+  "name": "Liberated RoboPaw",
+  "obtainable": false
  },
  {
   "id": "ATX_Armor_PowerArmor_LibertyPrime_Helmet",
@@ -7674,6 +7782,24 @@
   "obtainable": true
  },
  {
+  "id": "ATX_ARMO_Headwear_Responders",
+  "formId": "0x0091ECBF",
+  "name": "Responders Cold Mountain Rescue Hat",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_ARMO_Headwear_Mask_Responders",
+  "formId": "0x0091ECBE",
+  "name": "Responders Cold Mountain Rescue Mask",
+  "obtainable": true
+ },
+ {
+  "id": "ATX_Clothes_ARMO_Outfit_Responders",
+  "formId": "0x0091ECC0",
+  "name": "Responders Cold Mountain Rescue Outfit",
+  "obtainable": true
+ },
+ {
   "id": "ATX_Headwear_Responders_Chief_Hat",
   "formId": "0x005A1C12",
   "name": "Responders Fire Chief Hat",
@@ -9696,6 +9822,42 @@
   "obtainable": true
  },
  {
+  "id": "SCORE_S28_Armor_Tempest_Torso",
+  "formId": "0x00755147",
+  "name": "Tempest Armor Chest Piece",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Headwear_Clothes_Tempest_Helmet",
+  "formId": "0x00755149",
+  "name": "Tempest Armor Helmet",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Armor_Tempest_ArmLeft",
+  "formId": "0x00755144",
+  "name": "Tempest Armor Left Arm",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Armor_Tempest_LegLeft",
+  "formId": "0x00755145",
+  "name": "Tempest Armor Left Leg",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Armor_Tempest_ArmRight",
+  "formId": "0x00755148",
+  "name": "Tempest Armor Right Arm",
+  "obtainable": true
+ },
+ {
+  "id": "SCORE_S28_Armor_Tempest_LegRight",
+  "formId": "0x00755146",
+  "name": "Tempest Armor Right Leg",
+  "obtainable": true
+ },
+ {
   "id": "Template_Armor_Backpack_Standard",
   "formId": "0x0047876A",
   "name": "TEMPLATE: Backpack",
@@ -10062,9 +10224,21 @@
   "obtainable": true
  },
  {
+  "id": "HIDE_Clothes_CAMPPets_Cat_Neckwear_UltraciteCollar",
+  "formId": "0x009768D8",
+  "name": "Ultracite Cat Collar",
+  "obtainable": true
+ },
+ {
   "id": "Armor_PowerArmor_Ultracite_Torso",
   "formId": "0x0032E19D",
   "name": "Ultracite Chest Piece",
+  "obtainable": true
+ },
+ {
+  "id": "HIDE_Clothes_CAMPPets_Dog_Neckwear_UltraciteBandana",
+  "formId": "0x009769A3",
+  "name": "Ultracite Dog Bandana",
   "obtainable": true
  },
  {
@@ -10083,6 +10257,12 @@
   "id": "Armor_PowerArmor_Ultracite_LegLeft",
   "formId": "0x0032E199",
   "name": "Ultracite Left Leg",
+  "obtainable": true
+ },
+ {
+  "id": "HIDE_Clothes_CAMPPets_Radhog_Headwear_UltraciteNosering",
+  "formId": "0x009769A7",
+  "name": "Ultracite Radhog Nose Ring",
   "obtainable": true
  },
  {
@@ -11134,5 +11314,11 @@
   "formId": "0x007AD412",
   "name": "Yellow Vault-Tec Hazmat Suit",
   "obtainable": true
+ },
+ {
+  "id": "ATX_CAMPPets_Skin_Dog_Yote",
+  "formId": "0x00944648",
+  "name": "Yote",
+  "obtainable": false
  }
 ]

@@ -392,10 +392,15 @@ player/weapon stat, overriding the flat magnitude. Extracted automatically
 - **AV pass-through** (issue #44): a zero-magnitude, curve-less effect
   whose Actor Value names a player counter reads its magnitude off that
   counter at runtime — Barbarian (STR) and Mind Over Matter (INT), both
-  "+1 per kill on a Kill Streak (Max 10)". Full FormIDs, the guard (must
-  route to a `special*` bucket), and the identity-curve synthesis: `mgef.ts`
+  "+1 per kill on a Kill Streak (Max 10)". Full FormIDs, the guard (only
+  buckets where the item text confirms one point per kill, and only when the
+  effect names no Curve Table), and the identity-curve synthesis: `mgef.ts`
   (`AV_PASSTHROUGH_DOMAINS`, the `effect.magnitude === 0` branch). Clamp-at-
   10 and decay behavior remain unverified — issue #56.
+- **Corpse Stacker's weak-point bonus uses the same pass-through** —
+  **INFERENCE**: its text and the official notes give +1% per kill (max 10),
+  but the record stores magnitude 0 and no curve. The bonus itself is
+  unmeasured, along with its cap and decay.
 
 | Effect | Input (X) | Curve | Notes |
 |---|---|---|---|
@@ -1118,6 +1123,12 @@ ESM-proven and documented at their respective extraction sites.
 - `extract-armor.ts` is grounding-only: `{id, formId, name, obtainable}`
   per ARMO record, feeding armor-OMOD obtainability. No resistances, no
   mod slots — later Phase 3 scope.
+- **Tempest Amplified arms each add 0.05 to an energy weapon's speed** —
+  **ASSUMPTION**: the record adds 5 to `weaponSpeedMult`, which other effects
+  write as a fraction (+500% if read the same way), and the OMOD text says
+  "+5%". The add is absolute, so a weapon with base speed 0.8 (V63 Laser
+  Carbine) gains 6.25% fire rate per arm, not 5%. Unmeasured;
+  `src/data/overrides/armor-values.ts`.
 
 ## Deliberate non-modeling
 - **Follow Through / Taking One for the Team** extract with empty
@@ -1126,13 +1137,22 @@ ESM-proven and documented at their respective extraction sites.
   Taking One for the Team's DR debuff IS modeled via `armorPenFlat` — see
   **Resist mitigation**.
 - **Limb targeting** is deferred by plan.
-- **Mod Incoming Weapon Damage self-targeted sources**: every current-dump
-  occurrence (`Mutation_EmpathPenalty_Perk`, `UnstoppableMonster_Perk`,
-  `Legendary_Armor_Heavyweight`, `BOUNTY_Legendary_Armor_LucidPerk`,
-  `PA_EmergencyProtocols`) fires directly on the perk holder — genuinely
+- **Weapon heat is not modeled, so three weapons read low** —
+  **USER-CONFIRMED** that overheating works in game (2026-12-22). A curve on
+  the WEAP multiplies damage as heat builds: ×2 from 75% heat on the V63 Laser
+  Carbine (on by default) and on the Plasma Caster with Melting Point, ×1.6 at
+  full heat on the Gauss Minigun, whose record lacks the overheating flag. Open:
+  the units of `Overheat Rate` up/down, cooling while firing, and the effect of
+  reaching 100%.
+- **Mod Incoming Weapon Damage self-targeted sources**: every occurrence the
+  extractor reaches (for example `PA_EmergencyProtocols`,
+  `Legendary_Armor_Heavyweight`, `Barbarian01`, `mod_Custom_Crybaby_Perk`)
+  fires directly on the perk holder — genuinely
   incoming/defensive, correctly stays "not modeled" (no player-defense
-  model exists), now extracted to an inert `incomingDamageMult` bucket
-  rather than dropped as `unresolved`. Distinct from Follow Through /
+  model exists). Those the extractor can translate land in the inert
+  `incomingDamageMult` bucket; an unsupported curve input or function
+  (Heavyweight, the Drifter torso bonus) stays a classified `unresolved`
+  entry. Distinct from Follow Through /
   Taking One for the Team, which redirect the same Entry Point to the
   struck actor — the offensive, `wholeDamage`-modeled half. Full FormID
   provenance and the routing rule for a future target-redirected

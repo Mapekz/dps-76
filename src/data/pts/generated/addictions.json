@@ -75,7 +75,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionAlcohol: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionBuffout",
@@ -115,7 +117,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionBuffout: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionCalmex",
@@ -152,7 +156,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionCalmex: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionDaddyO",
@@ -189,7 +195,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionDaddyO: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionDaytripper",
@@ -226,7 +234,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionDaytripper: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionFormulaP",
@@ -263,7 +273,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionFormulaP: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionFury",
@@ -300,7 +312,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionFury: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionMedX",
@@ -337,7 +351,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionMedX: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionMentats",
@@ -364,7 +380,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionMentats: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionOverdrive",
@@ -401,7 +419,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionOverdrive: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionPsycho",
@@ -440,7 +460,9 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionPsycho: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  },
  {
   "id": "AbAddictionXCell",
@@ -542,6 +564,8 @@
     "conditions": []
    }
   ],
-  "notes": []
+  "notes": [
+   "AbAddictionXCell: MGEF abAddictionWithdrawalCount: no route for AV AddictionActiveWithdrawalCount — needs mapping"
+  ]
  }
 ]

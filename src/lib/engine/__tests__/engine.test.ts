@@ -1962,7 +1962,7 @@ describe('foldOps (shared fold arithmetic)', () => {
   });
 });
 
-describe('negatable scenario/player condition gates (crit, vatsOnly, powerAttack, unarmored, standingStill)', () => {
+describe('negatable scenario/player condition gates (crit, vatsOnly, powerAttack, standingStill)', () => {
   const weapon = makeWeapon();
   const vats = {
     scenario: { isVats: true, isSneaking: false, isPowerAttack: false, isCrit: false },
@@ -1970,8 +1970,6 @@ describe('negatable scenario/player condition gates (crit, vatsOnly, powerAttack
   const powerAttack = {
     scenario: { isVats: false, isSneaking: false, isPowerAttack: true, isCrit: false },
   };
-  const armored = { player: { ...makeResolvedPlayer(), armorWorn: 'body' as const } };
-  const unarmored = { player: { ...makeResolvedPlayer(), armorWorn: 'none' as const } };
   const still = { player: { ...makeResolvedPlayer(), standingStill: true } };
   const manualAim = {};
 
@@ -2025,20 +2023,6 @@ describe('negatable scenario/player condition gates (crit, vatsOnly, powerAttack
       value: 0.5,
       active: [manualAim],
       inactive: [powerAttack],
-    },
-    {
-      name: 'unarmored condition (symmetric with powerAttack/vatsOnly): value:false applies only when wearing armor',
-      condition: { kind: 'unarmored', value: false },
-      value: 0.5,
-      active: [armored],
-      inactive: [unarmored],
-    },
-    {
-      name: 'unarmored condition: value:true applies only when NOT wearing armor',
-      condition: { kind: 'unarmored', value: true },
-      value: 0.5,
-      active: [unarmored],
-      inactive: [armored],
     },
     {
       name: 'standingStill condition (IsMoving()=0 — Steady, Rooted, Chameleon): value:true applies only when standing still',

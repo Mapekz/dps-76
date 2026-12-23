@@ -343,7 +343,7 @@ export type Bucket =
   /**
    * Flat ADD contributions to the shared Onslaught stack cap (Perk Entry
    * Point 190 "Mod Max Consecutive Hits Allowed" — Guerrilla/Gunslinger
-   * Expert+Master, Furious, Pounder's, Splinter's). Base 0 (no AVIF exists
+   * Expert+Master, Furious, Pounder's). Base 0 (no AVIF exists
    * for the raw counter — inferred, docs/assumptions.md "Onslaught").
    * Folded ONCE per scenario input (`scenarios.ts`) and carried on
    * `ResolveContext.onslaughtMaxStacks`, which both the `onslaught` stack
@@ -1200,7 +1200,7 @@ export const BUCKET_REGISTRY: Readonly<Record<Bucket, BucketRegimeEntry>> = {
     regime: 'playerStat',
     hasEngineEffect: true,
     foldedBy:
-      'player-stats.ts derivePlayerStats; folded onto the manual playerDamageResist knob (Barbarian STR→DR, Iron Fist DR→unarmed)',
+      'player-stats.ts derivePlayerStats; folded onto the manual playerDamageResist knob (chems, food, mutations; Iron Fist DR→unarmed)',
   },
   energyResistGain: {
     foldBase: 'unfolded',
@@ -1479,8 +1479,6 @@ export type Condition =
    * bonus — keeps pre-selector numbers unchanged).
    */
   | { kind: 'vatsTargetIndex'; min: number }
-  /** No armor piece worn at all (Barbarian's unarmored ×2 — symmetric with sneaking/powerAttack/crit/vatsOnly). */
-  | { kind: 'unarmored'; value: boolean }
   /** PLAYER health below pct. Absent/true ⇒ ≤ (Foundation's Vengeance: GetHealthPercentage ≤ 0.25); false ⇒ strict <. */
   | { kind: 'healthBelowPct'; pct: number; inclusive?: boolean }
   /** ENEMY health below pct (Executioner's: ≤40, threshold from GLOB LGND_ExecuteHealthThreshold). Absent/true ⇒ ≤; false ⇒ strict <. */

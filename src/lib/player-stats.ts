@@ -221,7 +221,7 @@ export interface DerivedPlayerStats {
   burningLegendaryCount: number;
   frozenLegendaryCount: number;
   toxicLegendaryCount: number;
-  /** Folded damageResistGain bucket (Barbarian STR→DR) — base is the manual playerDamageResist knob, not 0; feeds Iron Fist's curve input. */
+  /** Folded damageResistGain bucket — base is the manual playerDamageResist knob, not 0; feeds Iron Fist's curve input. */
   damageResistGain: number;
   /** Folded stimpakHealMult bucket (First Aid, Medicine Bobblehead) — base 0, percent points; feeds Medical Malpractice scaledBy. */
   stimpakHealMult: number;
