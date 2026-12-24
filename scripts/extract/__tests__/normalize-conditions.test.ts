@@ -444,7 +444,7 @@ describe('translateConditions (2026-07-11 condition kinds)', () => {
         'Parameter 1': null,
         'Comparison Value': 2500,
         Operator: 'Less Than',
-        'Run On': 'Potential Players',
+        'Run On': 'Player Teammates',
       },
     ];
     const { conditions, unresolved } = translateConditions(rows, { edidByFormId: new Map() });

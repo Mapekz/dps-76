@@ -643,9 +643,9 @@ function translateSingle(
       }
       return { kind: 'unresolved', raw: `GetPlayerTeammateCount ${cond.Operator} ${rawCmp}` };
     case 'GetDistance':
-      // Fencer's teammate-range rows (< 2500 units on Potential Players):
+      // Fencer's teammate-range rows (< 2500 units on Player Teammates):
       // consumed — teammates are assumed in range (docs/assumptions.md).
-      if (cond['Run On'] === 'Potential Players' && /^less than/i.test(cond.Operator ?? ''))
+      if (cond['Run On'] === 'Player Teammates' && /^less than/i.test(cond.Operator ?? ''))
         return null;
       return {
         kind: 'unresolved',

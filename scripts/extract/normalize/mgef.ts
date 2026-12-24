@@ -267,7 +267,7 @@ function isChemKeywordRow(row: RawCondition): boolean {
  * Routes EP29 "Mod Spell Magnitude" / EP30 "Mod Spell Duration" to
  * `stimpakHealMagMult`/`stimpakHealDurationMult` ONLY when every matching
  * keyword-gate row in this effect runs on Subject (excludes Field Surgeon's
- * heal-OTHERS effects, `Run On: Potential Players`) and at least one row
+ * heal-OTHERS effects, `Run On: Player Teammates`) and at least one row
  * names a stimpak-heal trigger keyword. Every other EP29/EP30 use (Class
  * Freak's generic mutation-penalty scaling, Carnivore/Herbivore food scaling,
  * WorldPets, Code Blue) returns null and falls through to the existing
